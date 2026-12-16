@@ -5,7 +5,13 @@
 export const DETERMINERS = new Set(['the', 'a', 'an', 'some', 'my', 'your', 'his', 'her', 'their', 'its', 'our', 'this', 'that', 'these', 'those']);
 
 /** Collection protocol prefixes used in EgoVerse task names (flagship tasks vs open ended capture). */
-export const PROTOCOL_PREFIXES = new Set(['freeform', 'flagship']);
+export const PROTOCOL_PREFIXES = new Set(['freeform', 'flagship', 'egowam']);
+
+/** Status words that some labels carry at the end; they describe the episode, not the task. */
+export const STATUS_TAGS = new Set(['failure', 'failed', 'success', 'successful', 'retired', 'deprecated', 'debug', 'test']);
+
+/** Verbs that only mark the phase of another action when a gerund follows ("continue assembling"). */
+export const ASPECT_VERBS = new Set(['continue', 'start', 'finish', 'begin', 'keep', 'resume', 'complete']);
 
 /** British spellings seen in task labels, mapped to the American form used as canonical. */
 export const SPELLING: Record<string, string> = {
@@ -59,6 +65,13 @@ export const VERBS = new Set([
   'declutter', 'reload', 'reshelve', 'disinfect', 'sanitize', 'sterilize', 'shovel', 'trowel', 'spackle', 'caulk', 'grout',
   'tile', 'upholster', 'varnish', 'stain', 'buff', 'hoover', 'launder', 'starch', 'steam', 'darn', 'patch', 'quilt', 'crochet',
   'maintain', 'construct', 'dispose', 'alter', 'weed', 'restore', 'skirt', 'stock', 'groom', 'shop', 'plan', 'stage', 'price', 'size',
+  'change', 'preserve', 'burnish', 'shell', 'pluck', 'proof', 'string', 'punch', 'plane', 'create', 'desolder', 'coat', 'dye',
+  'transport', 'stretch', 'repackage', 'mask', 'tear', 'deburr', 'tag', 'refine', 'modify', 'interact', 'defrost', 'frame', 'split',
+  'shrink', 'mold', 'manage', 'form', 'bevel', 'laminate', 'bead', 'sauté', 'unhang', 'hand',
+  'crumble', 'unmold', 'demold', 'tuft', 'score', 'bind', 'moisten', 'solve', 'unpick', 'restring', 'braise', 'transplant', 'hoe',
+  'shuck', 'husk', 'protect', 'shorten', 'burn', 'collate', 'insulate', 'unclog', 'airbrush', 'destem', 'mince', 'stick', 'stow',
+  'unwind', 'duplicate', 'froth', 'reseal', 'refurbish', 'sculpt', 'till', 'top', 'treat', 'tune', 'update', 'administer',
+  'butter', 'chisel', 'photograph', 'preheat', 'reinstall', 'crack', 'dice', 'julienne', 'zest', 'debone', 'devein', 'descale',
 ]);
 
 /** Gerunds and -s forms that are not reachable by simple suffix rules. */
@@ -170,7 +183,7 @@ export const NOMINALIZATIONS: Record<string, string> = {
   preparation: 'prepare', organization: 'organize', installation: 'install', inspection: 'inspect', assembly: 'assemble',
   decoration: 'decorate', arrangement: 'arrange', maintenance: 'maintain', repair: 'repair', construction: 'construct',
   replacement: 'replace', removal: 'remove', disposal: 'dispose', alteration: 'alter', calibration: 'calibrate',
-  cleanup: 'clean up', setup: 'set up', packaging: 'package',
+  cleanup: 'clean up', setup: 'set up', packaging: 'package', lamination: 'laminate', management: 'manage', handling: 'handle',
 };
 
 /** Closed compounds that name a verb and its object in one word. */

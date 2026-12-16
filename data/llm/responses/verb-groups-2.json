@@ -1,0 +1,1030 @@
+{
+ "heads": {
+  "clothes": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "hand"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "put"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "sew",
+     "verbs": [
+      "sew",
+      "stitch"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "item": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "unpack",
+     "verbs": [
+      "unpack",
+      "unbox"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "dough": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "mold",
+      "form"
+     ]
+    },
+    {
+     "canonical": "roll",
+     "verbs": [
+      "roll",
+      "roll out"
+     ]
+    },
+    {
+     "canonical": "flatten",
+     "verbs": [
+      "flatten",
+      "stretch"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bottle": {
+   "groups": [
+    {
+     "canonical": "throw",
+     "verbs": [
+      "throw",
+      "put"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "fill",
+     "verbs": [
+      "fill",
+      "refill"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "shorts": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "dishwasher": {
+   "groups": [
+    {
+     "canonical": "unload",
+     "verbs": [
+      "unload",
+      "empty"
+     ]
+    },
+    {
+     "canonical": "operate",
+     "verbs": [
+      "operate",
+      "start"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "top": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "card": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "table": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wipe"
+     ]
+    },
+    {
+     "canonical": "set",
+     "verbs": [
+      "set",
+      "set up"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "meat": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "coffee": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "fabric": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bean": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "carrot": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "grate",
+     "verbs": [
+      "grate",
+      "shred"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "glass": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "ball": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "form"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "jewelry": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "tomato": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bed": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "candy": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "luggage": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "tray": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "sponge": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "sandwich": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "toothpaste": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "desk": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy",
+      "tidy up",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cucumber": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "spring": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bead": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "string",
+     "verbs": [
+      "string",
+      "thread"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "drawer": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean out"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "screwdriver": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "sink": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "watch": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "breakfast": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bangle": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "upside": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "fry": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "underwear": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "basket": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "staple": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cabinet": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cap": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "tube": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "mug": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "chickpea": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "stove": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "material": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "chocolate": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cake": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "swab": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "apple": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "sausage": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "zucchini": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "panel": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cheese": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "pillow": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "slice": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "toilet": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "place": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "walnut": {
+   "groups": [
+    {
+     "canonical": "shell",
+     "verbs": [
+      "shell",
+      "crack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "socket": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "keychain": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "oatmeal": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bulb": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "avocado": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "pen": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "letter": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "lid": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "leather": {
+   "groups": [
+    {
+     "canonical": "stitch",
+     "verbs": [
+      "stitch",
+      "sew"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "charger": {
+   "groups": [
+    {
+     "canonical": "unpack",
+     "verbs": [
+      "unpack",
+      "unbox"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "peanut": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "peel",
+     "verbs": [
+      "peel",
+      "shell"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "glue": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "instrument": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bin": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "matchstick": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "portion": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "liquid": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "booklet": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "fan": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "headlight": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "car": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "model": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "create",
+      "construct",
+      "build"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "screen": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "craft": {
+   "groups": [
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "create"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bun": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "stair": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "steak": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "layer": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "olive": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "bacon": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "dessert": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "lemon": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "glassware": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "film": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cone": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "button": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "dog": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "cardigan": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites and different goals kept apart"
+  },
+  "capsicum": {
+   "groups": [],
+   "notes": "conservative; opposites and different goals kept apart"
+  }
+ }
+}

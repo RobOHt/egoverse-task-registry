@@ -1,0 +1,184 @@
+{
+ "neverMerge": [
+  [
+   "fold",
+   "stack"
+  ],
+  [
+   "fold",
+   "unfold"
+  ],
+  [
+   "wash",
+   "dry"
+  ],
+  [
+   "clean",
+   "dry"
+  ],
+  [
+   "load",
+   "unload"
+  ],
+  [
+   "pack",
+   "unpack"
+  ],
+  [
+   "open",
+   "close"
+  ],
+  [
+   "put on",
+   "take off"
+  ],
+  [
+   "hang",
+   "unhang"
+  ],
+  [
+   "tie",
+   "untie"
+  ],
+  [
+   "lock",
+   "unlock"
+  ],
+  [
+   "plug",
+   "unplug"
+  ],
+  [
+   "zip",
+   "unzip"
+  ],
+  [
+   "button",
+   "unbutton"
+  ],
+  [
+   "insert",
+   "remove"
+  ],
+  [
+   "put",
+   "remove"
+  ],
+  [
+   "place",
+   "remove"
+  ],
+  [
+   "put",
+   "take"
+  ],
+  [
+   "place",
+   "take"
+  ],
+  [
+   "attach",
+   "detach"
+  ],
+  [
+   "connect",
+   "disconnect"
+  ],
+  [
+   "prepare",
+   "cook"
+  ],
+  [
+   "cook",
+   "bake"
+  ],
+  [
+   "fry",
+   "bake"
+  ],
+  [
+   "wash",
+   "put away"
+  ],
+  [
+   "fill",
+   "empty"
+  ],
+  [
+   "screw",
+   "unscrew"
+  ],
+  [
+   "wrap",
+   "unwrap"
+  ],
+  [
+   "roll",
+   "unroll"
+  ],
+  [
+   "fold",
+   "iron"
+  ],
+  [
+   "fold",
+   "hang"
+  ],
+  [
+   "assemble",
+   "disassemble"
+  ],
+  [
+   "stack",
+   "unstack"
+  ],
+  [
+   "box",
+   "unbox"
+  ],
+  [
+   "cap",
+   "uncap"
+  ]
+ ],
+ "dropGroups": {
+  "utensil": [
+   "sort",
+   "place"
+  ],
+  "razor": [
+   "place"
+  ],
+  "slat": [
+   "organize"
+  ],
+  "soap": [
+   "prepare"
+  ],
+  "dumpling": [
+   "fill"
+  ],
+  "knot": [
+   "tie"
+  ],
+  "cup": [
+   "shape"
+  ],
+  "shoe": [
+   "tie"
+  ],
+  "wood": [
+   "mark"
+  ],
+  "garment": [
+   "mark"
+  ],
+  "scarf": [
+   "fold"
+  ]
+ },
+ "reasons": {
+  "neverMerge": "Opposite directions and different physical goals are different tasks under the rubric in PROMPTS.md, even when a compound label such as fold_and_stack names both verbs.",
+  "dropGroups": "Rejected on review because the verbs name different actions for that object: utensil sort = eat, utensil place = roll up = fold, razor place = organize = shave, slat organize = load, soap prepare = pour, dumpling fill = fold, knot tie = string, cup shape = smooth, shoe tie = lace (lacing is not tying), wood and garment mark = measure, scarf fold = organize."
+ }
+}

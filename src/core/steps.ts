@@ -40,13 +40,22 @@ function readSegment(tokens: string[]): Segment {
   return { verb, object, complement };
 }
 
+/** Nouns too generic to identify an object on their own: "kitchen area" is about the kitchen. */
+const GENERIC_HEADS = new Set(['area', 'space', 'zone', 'section', 'region', 'spot']);
+
+function headOf(object: string[]): string | null {
+  if (!object.length) return null;
+  const last = object[object.length - 1];
+  return GENERIC_HEADS.has(last) && object.length > 1 ? object[object.length - 2] : last;
+}
+
 function toStep(s: Segment): Step {
   const object = s.object.join(' ');
   const complement = s.complement.join(' ');
   return {
     verb: s.verb,
     object,
-    head: s.object.length ? s.object[s.object.length - 1] : null,
+    head: headOf(s.object),
     complement,
     text: [s.verb, object, complement].filter(Boolean).join(' '),
   };

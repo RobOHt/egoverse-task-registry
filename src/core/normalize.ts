@@ -1,10 +1,11 @@
 import pluralize from 'pluralize';
 import {
-  COMPOUND_NOMINALS, COMPOUND_VERBS, DETERMINERS, NOMINALIZATIONS, PLURALIA_TANTUM, PREPOSITIONS, PROTOCOL_PREFIXES, SINGULAR_S,
-  SPELLING, STEP_SPLITTERS, VERBS, VERB_FORMS,
+  ASPECT_VERBS, COMPOUND_NOMINALS, COMPOUND_VERBS, DETERMINERS, NOMINALIZATIONS, PLURALIA_TANTUM, PREPOSITIONS, PROTOCOL_PREFIXES,
+  SINGULAR_S, SPELLING, STATUS_TAGS, STEP_SPLITTERS, VERBS, VERB_FORMS,
 } from './lexicon';
 
-export type Protocol = 'freeform' | 'flagship';
+/** Collection protocol prefix, e.g. "freeform", "flagship" or "egowam". */
+export type Protocol = string;
 
 export interface NormalizedLabel {
   /** The label exactly as stored. */
@@ -14,6 +15,8 @@ export interface NormalizedLabel {
   tokens: string[];
   /** Collection protocol prefix that was stripped from the label, if any. */
   protocol: Protocol | null;
+  /** Status words that were stripped from the end of the label, e.g. ["retired"]. */
+  tags: string[];
   /** Human readable list of the rewrites that were applied, for explaining a mapping. */
   steps: string[];
 }
@@ -92,10 +95,21 @@ export function normalizeLabel(raw: string): NormalizedLabel {
 
   let protocol: Protocol | null = null;
   if (tokens.length > 1 && PROTOCOL_PREFIXES.has(tokens[0])) {
-    protocol = tokens[0] as Protocol;
+    protocol = tokens[0];
     tokens = tokens.slice(1);
     steps.push(`protocol prefix "${protocol}" moved to a tag`);
   }
+  const tags: string[] = [];
+  while (tokens.length > 1 && STATUS_TAGS.has(tokens[tokens.length - 1])) {
+    tags.unshift(tokens.pop() as string);
+  }
+  if (tags.length) steps.push(`status ${tags.map((t) => `"${t}"`).join(', ')} moved to a tag`);
+  // "continue assembling bottles" is the assembling step.
+  tokens = tokens.filter((t, i) => {
+    const drop = ASPECT_VERBS.has(t) && (i === 0 || STEP_SPLITTERS.has(tokens[i - 1])) && !!tokens[i + 1]?.endsWith('ing') && !!verbLemma(tokens[i + 1]);
+    if (drop) steps.push(`dropped "${t}"`);
+    return !drop;
+  });
 
   const dropped = tokens.filter((t) => DETERMINERS.has(t));
   if (dropped.length) steps.push(`dropped ${[...new Set(dropped)].map((d) => `"${d}"`).join(', ')}`);
@@ -144,7 +158,7 @@ export function normalizeLabel(raw: string): NormalizedLabel {
   while (out.length && STEP_SPLITTERS.has(out[out.length - 1])) out.pop();
   while (out.length && STEP_SPLITTERS.has(out[0])) out.shift();
   const verbal = verbalizeNominals(out, steps);
-  return { raw, key: verbal.join(' '), tokens: verbal, protocol, steps };
+  return { raw, key: verbal.join(' '), tokens: verbal, protocol, tags, steps };
 }
 
 /**

@@ -1,0 +1,1727 @@
+{
+ "commonTasks": [
+  "wash dish",
+  "fold clothes",
+  "prepare food",
+  "fold laundry",
+  "iron clothes",
+  "prepare vegetable",
+  "pack green pepper",
+  "prepare onion",
+  "pack",
+  "prepare meal",
+  "clean kitchen",
+  "sort lego into container by color",
+  "prepare salad",
+  "prepare potato",
+  "insert wireless bluetooth earbud into charging case",
+  "untangle cable",
+  "prepare ingredient",
+  "fold towel",
+  "pack student bag",
+  "prepare sauce",
+  "put credit card into card holder",
+  "put key on keyring",
+  "prepare dough",
+  "sort stationery into container",
+  "prepare coffee",
+  "organize clothes",
+  "unload dishwasher",
+  "prepare rice",
+  "write sentence on whiteboard",
+  "clean shoe",
+  "iron",
+  "bag groceries",
+  "organize kitchen item",
+  "prepare chicken",
+  "vacuum floor",
+  "place tshirt on hanger",
+  "load dishwasher",
+  "hang laundry",
+  "put object in container",
+  "prepare stuffed grape leaf",
+  "take fake fruit out of plastic bag",
+  "sweep floor",
+  "prepare pasta",
+  "roll tie",
+  "remove tank top from hanger",
+  "wrap gift",
+  "prepare dough for baking",
+  "remove trousers from hanger",
+  "organize stationery",
+  "prepare ingredient for cooking",
+  "prepare dough ball",
+  "pack suitcase for trip",
+  "repair electrical",
+  "prepare soup",
+  "unpack grocery bag",
+  "repair electronics",
+  "throw plastic bottle in bin",
+  "load battery into remote control",
+  "stock shelf",
+  "install large spring",
+  "cook vegetable",
+  "stitch",
+  "place shorts on hanger",
+  "make bed",
+  "take beverage out of canvas bag",
+  "take personal care product out of canvas bag",
+  "unlock padlock with key",
+  "clean",
+  "prepare carrot",
+  "prepare tea",
+  "put screwdriver in bin",
+  "clean kitchen counter",
+  "take credit card out of card holder",
+  "pack snack into plastic bag",
+  "remove tshirt from hanger",
+  "clean floor",
+  "zip up jacket",
+  "prepare flatbread",
+  "repair optical",
+  "hang laundry on drying rack",
+  "pack gift box",
+  "iron shirt",
+  "repair motor",
+  "repair watch",
+  "prepare sandwich",
+  "prepare tomato",
+  "pack luggage",
+  "set dinner table for one person",
+  "prepare garlic",
+  "repair appliance",
+  "lock with key",
+  "place personal care product into canvas bag",
+  "prepare breakfast",
+  "remove phone from phone stand",
+  "cook food",
+  "clean kitchen item",
+  "place glass into tray",
+  "repair vehicle",
+  "pull plug off socket",
+  "sort utensil",
+  "remove shorts from hanger",
+  "peel potato",
+  "place coffee filter in dripper",
+  "skirt table",
+  "pull plug from switch port",
+  "wrap headphones",
+  "prepare noodle",
+  "insert plug",
+  "wash clothes",
+  "assemble cardboard box",
+  "attach microphone to stand",
+  "spell xdof",
+  "place phone on phone stand",
+  "prepare salad ingredient",
+  "take wine bottle off wine rack",
+  "remove shirt from hanger",
+  "take phone out of phone case",
+  "remove skirt from hanger",
+  "pack decorative item",
+  "take snack out of paper bag",
+  "place tank top on hanger",
+  "take fake bread out of paper bag",
+  "prepare herb",
+  "remove brooch from garment",
+  "put plastic bottle in bin",
+  "make jewelry",
+  "prepare green bean",
+  "clean kitchen area",
+  "place wine glass upside down on wine glass rack",
+  "clean dish",
+  "paint",
+  "cook food in pan",
+  "unload battery from remote control",
+  "cook pancake",
+  "set up pet tent",
+  "prepare meat",
+  "sort tool into container",
+  "organize desk",
+  "remove underwear clipped to hanger",
+  "prepare toast",
+  "put photo into frame",
+  "prepare cucumber",
+  "assemble electrical component",
+  "erase whiteboard",
+  "repair mobile",
+  "fold sock",
+  "pot plant",
+  "dry dish",
+  "tie shoe",
+  "organize laundry"
+ ],
+ "items": [
+  {
+   "text": "cup on saucer",
+   "episodes": 7170,
+   "examples": [
+    "cup_on_saucer",
+    "EgoWAM_cup_on_saucer",
+    "cup_on_saucer_failure"
+   ]
+  },
+  {
+   "text": "carpentry",
+   "episodes": 3019,
+   "examples": [
+    "carpentry"
+   ]
+  },
+  {
+   "text": "metalwork",
+   "episodes": 2213,
+   "examples": [
+    "metalwork"
+   ]
+  },
+  {
+   "text": "optical manufacturing",
+   "episodes": 1738,
+   "examples": [
+    "optical_manufacturing"
+   ]
+  },
+  {
+   "text": "bakery work",
+   "episodes": 1433,
+   "examples": [
+    "bakery_work"
+   ]
+  },
+  {
+   "text": "tailoring",
+   "episodes": 1344,
+   "examples": [
+    "tailoring"
+   ]
+  },
+  {
+   "text": "electrical work",
+   "episodes": 1172,
+   "examples": [
+    "electrical_work"
+   ]
+  },
+  {
+   "text": "mechanical work",
+   "episodes": 1128,
+   "examples": [
+    "mechanical_work"
+   ]
+  },
+  {
+   "text": "fruit",
+   "episodes": 1100,
+   "examples": [
+    "fruit_and_vegetable_handling"
+   ]
+  },
+  {
+   "text": "goldsmithing",
+   "episodes": 964,
+   "examples": [
+    "goldsmithing"
+   ]
+  },
+  {
+   "text": "woodworking",
+   "episodes": 925,
+   "examples": [
+    "woodworking"
+   ]
+  },
+  {
+   "text": "paper craft",
+   "episodes": 773,
+   "examples": [
+    "paper_craft"
+   ]
+  },
+  {
+   "text": "wireless earbud",
+   "episodes": 676,
+   "examples": [
+    "wireless_earbuds",
+    "wireless_earbuds_retired"
+   ]
+  },
+  {
+   "text": "basket weaving basketry",
+   "episodes": 670,
+   "examples": [
+    "basket_weaving_basketry"
+   ]
+  },
+  {
+   "text": "embroidery",
+   "episodes": 621,
+   "examples": [
+    "embroidery"
+   ]
+  },
+  {
+   "text": "laundry",
+   "episodes": 355,
+   "examples": [
+    "laundry",
+    "laundry_and_folding",
+    "laundry and folding"
+   ]
+  },
+  {
+   "text": "bottling perfume",
+   "episodes": 355,
+   "examples": [
+    "bottling_perfumes",
+    "bottling_perfume"
+   ]
+  },
+  {
+   "text": "domestic task",
+   "episodes": 251,
+   "examples": [
+    "domestic_tasks",
+    "domestic_task"
+   ]
+  },
+  {
+   "text": "object in container",
+   "episodes": 225,
+   "examples": [
+    "object_in_container"
+   ]
+  },
+  {
+   "text": "laundry cycle",
+   "episodes": 198,
+   "examples": [
+    "freeform_laundry_cycle"
+   ]
+  },
+  {
+   "text": "crafting flower",
+   "episodes": 191,
+   "examples": [
+    "crafting_flowers"
+   ]
+  },
+  {
+   "text": "food service",
+   "episodes": 186,
+   "examples": [
+    "food_service"
+   ]
+  },
+  {
+   "text": "crafting",
+   "episodes": 74,
+   "examples": [
+    "crafting"
+   ]
+  },
+  {
+   "text": "vegetable cut",
+   "episodes": 73,
+   "examples": [
+    "vegetables_cut"
+   ]
+  },
+  {
+   "text": "manufacturing",
+   "episodes": 67,
+   "examples": [
+    "manufacturing"
+   ]
+  },
+  {
+   "text": "construction work",
+   "episodes": 59,
+   "examples": [
+    "construction_work"
+   ]
+  },
+  {
+   "text": "snack",
+   "episodes": 58,
+   "examples": [
+    "snack_and_candy_shelf_stocking",
+    "snack_and_coffee_display_stocking"
+   ]
+  },
+  {
+   "text": "cup on saucer failure 1",
+   "episodes": 56,
+   "examples": [
+    "cup_on_saucer_failure_1"
+   ]
+  },
+  {
+   "text": "kitchen activity",
+   "episodes": 48,
+   "examples": [
+    "kitchen_activities",
+    "kitchen_activity",
+    "kitchen activities"
+   ]
+  },
+  {
+   "text": "maintenance",
+   "episodes": 47,
+   "examples": [
+    "maintenance"
+   ]
+  },
+  {
+   "text": "bathroom tidy routine",
+   "episodes": 46,
+   "examples": [
+    "freeform_bathroom_tidy_routine"
+   ]
+  },
+  {
+   "text": "handicraft",
+   "episodes": 43,
+   "examples": [
+    "handicrafts"
+   ]
+  },
+  {
+   "text": "shirt",
+   "episodes": 40,
+   "examples": [
+    "shirt_and_fabric_ironing"
+   ]
+  },
+  {
+   "text": "bottling liquid",
+   "episodes": 36,
+   "examples": [
+    "bottling_liquids",
+    "bottling_liquid"
+   ]
+  },
+  {
+   "text": "from cutting fabric by hand to crafting flawless seam with sewing machine",
+   "episodes": 35,
+   "examples": [
+    "from_cutting_fabric_by_hand_to_crafting_flawless_seams_with_the_sewing_machine"
+   ]
+  },
+  {
+   "text": "lamination",
+   "episodes": 35,
+   "examples": [
+    "lamination"
+   ]
+  },
+  {
+   "text": "lamination binding",
+   "episodes": 35,
+   "examples": [
+    "lamination_binding"
+   ]
+  },
+  {
+   "text": "retail",
+   "episodes": 35,
+   "examples": [
+    "retail"
+   ]
+  },
+  {
+   "text": "object in container indomain",
+   "episodes": 32,
+   "examples": [
+    "object_in_container_indomain"
+   ]
+  },
+  {
+   "text": "bread zucchini slice",
+   "episodes": 31,
+   "examples": [
+    "bread_zucchini_slices"
+   ]
+  },
+  {
+   "text": "handloom",
+   "episodes": 31,
+   "examples": [
+    "handloom"
+   ]
+  },
+  {
+   "text": "beadwork",
+   "episodes": 30,
+   "examples": [
+    "beadwork"
+   ]
+  },
+  {
+   "text": "shoe cobbler",
+   "episodes": 30,
+   "examples": [
+    "shoe_cobbler"
+   ]
+  },
+  {
+   "text": "apparel specialty good",
+   "episodes": 27,
+   "examples": [
+    "apparel_specialty_goods"
+   ]
+  },
+  {
+   "text": "kitchen work",
+   "episodes": 26,
+   "examples": [
+    "kitchen_work"
+   ]
+  },
+  {
+   "text": "cobbler",
+   "episodes": 25,
+   "examples": [
+    "cobbler"
+   ]
+  },
+  {
+   "text": "from cutting fabric by hand to crafting flawless jeans with sewing machine",
+   "episodes": 25,
+   "examples": [
+    "from_cutting_fabric_by_hands_to_crafting_flawless_jeans_with_the_sewing_machine"
+   ]
+  },
+  {
+   "text": "crumble cheese",
+   "episodes": 24,
+   "examples": [
+    "crumble_cheese"
+   ]
+  },
+  {
+   "text": "cup on saucer static cam",
+   "episodes": 24,
+   "examples": [
+    "cup_on_saucer_static_cam"
+   ]
+  },
+  {
+   "text": "diagnosing electronics",
+   "episodes": 23,
+   "examples": [
+    "diagnosing_electronics"
+   ]
+  },
+  {
+   "text": "unmold chocolate",
+   "episodes": 23,
+   "examples": [
+    "unmold_chocolate",
+    "unmold_chocolates"
+   ]
+  },
+  {
+   "text": "assembly work",
+   "episodes": 22,
+   "examples": [
+    "assembly_work"
+   ]
+  },
+  {
+   "text": "cup on saucer in domain",
+   "episodes": 20,
+   "examples": [
+    "cup_on_saucer_in_domain"
+   ]
+  },
+  {
+   "text": "tufting rug",
+   "episodes": 20,
+   "examples": [
+    "tufting_rugs"
+   ]
+  },
+  {
+   "text": "crafting pipe cleaner flower",
+   "episodes": 19,
+   "examples": [
+    "crafting_pipe_cleaner_flowers"
+   ]
+  },
+  {
+   "text": "optical work",
+   "episodes": 19,
+   "examples": [
+    "optical_work"
+   ]
+  },
+  {
+   "text": "score bread dough",
+   "episodes": 19,
+   "examples": [
+    "score_bread_dough"
+   ]
+  },
+  {
+   "text": "shoemaking",
+   "episodes": 19,
+   "examples": [
+    "shoemaking"
+   ]
+  },
+  {
+   "text": "bind paper stack",
+   "episodes": 19,
+   "examples": [
+    "bind_paper_stack",
+    "bind_paper_stacks"
+   ]
+  },
+  {
+   "text": "embroidery textile work",
+   "episodes": 18,
+   "examples": [
+    "embroidery_textile_work"
+   ]
+  },
+  {
+   "text": "lint rolling clothes",
+   "episodes": 18,
+   "examples": [
+    "lint_rolling_clothes"
+   ]
+  },
+  {
+   "text": "spectacle",
+   "episodes": 18,
+   "examples": [
+    "spectacle"
+   ]
+  },
+  {
+   "text": "veterinary",
+   "episodes": 18,
+   "examples": [
+    "veterinary"
+   ]
+  },
+  {
+   "text": "assembly",
+   "episodes": 17,
+   "examples": [
+    "assembly"
+   ]
+  },
+  {
+   "text": "collate",
+   "episodes": 16,
+   "examples": [
+    "collate_and_stack_booklets"
+   ]
+  },
+  {
+   "text": "crafting candle",
+   "episodes": 16,
+   "examples": [
+    "crafting_candles"
+   ]
+  },
+  {
+   "text": "disassembly",
+   "episodes": 15,
+   "examples": [
+    "disassembly"
+   ]
+  },
+  {
+   "text": "other kitchen",
+   "episodes": 15,
+   "examples": [
+    "other_kitchen"
+   ]
+  },
+  {
+   "text": "quick service fast food",
+   "episodes": 15,
+   "examples": [
+    "quick_service_fast_food"
+   ]
+  },
+  {
+   "text": "vegetable",
+   "episodes": 15,
+   "examples": [
+    "vegetable_and_grain_preparation"
+   ]
+  },
+  {
+   "text": "wood furniture",
+   "episodes": 15,
+   "examples": [
+    "wood_furniture"
+   ]
+  },
+  {
+   "text": "plumbing",
+   "episodes": 14,
+   "examples": [
+    "plumbing"
+   ]
+  },
+  {
+   "text": "final stir",
+   "episodes": 14,
+   "examples": [
+    "final_stir_and_seasoning",
+    "final_stir_and_cover",
+    "final_stir"
+   ]
+  },
+  {
+   "text": "gardening",
+   "episodes": 13,
+   "examples": [
+    "gardening"
+   ]
+  },
+  {
+   "text": "moisten dough loaf",
+   "episodes": 13,
+   "examples": [
+    "moisten_dough_loaves"
+   ]
+  },
+  {
+   "text": "other",
+   "episodes": 13,
+   "examples": [
+    "other"
+   ]
+  },
+  {
+   "text": "solve rubik scube",
+   "episodes": 12,
+   "examples": [
+    "freeform_solve_a_rubik_s_cube"
+   ]
+  },
+  {
+   "text": "horticulture nursery",
+   "episodes": 12,
+   "examples": [
+    "horticulture_nursery"
+   ]
+  },
+  {
+   "text": "other optical lens worker",
+   "episodes": 12,
+   "examples": [
+    "other_optical_lens_workers"
+   ]
+  },
+  {
+   "text": "cobbling",
+   "episodes": 11,
+   "examples": [
+    "cobbling"
+   ]
+  },
+  {
+   "text": "crafting bow",
+   "episodes": 11,
+   "examples": [
+    "crafting_bows"
+   ]
+  },
+  {
+   "text": "crafting toy",
+   "episodes": 11,
+   "examples": [
+    "crafting_toys"
+   ]
+  },
+  {
+   "text": "house hold work",
+   "episodes": 11,
+   "examples": [
+    "house_hold_work"
+   ]
+  },
+  {
+   "text": "quick service fast food cafeteria canteen line",
+   "episodes": 11,
+   "examples": [
+    "quick_service_fast_food_cafeteria_canteen_line"
+   ]
+  },
+  {
+   "text": "unpicking stitch",
+   "episodes": 11,
+   "examples": [
+    "unpicking_stitches"
+   ]
+  },
+  {
+   "text": "bread meat",
+   "episodes": 11,
+   "examples": [
+    "bread_meat",
+    "bread_the_meat"
+   ]
+  },
+  {
+   "text": "agriculture farming",
+   "episodes": 10,
+   "examples": [
+    "agriculture_farming"
+   ]
+  },
+  {
+   "text": "embroidery tassel",
+   "episodes": 10,
+   "examples": [
+    "embroidery_tassel"
+   ]
+  },
+  {
+   "text": "nan",
+   "episodes": 10,
+   "examples": [
+    "freeform_nan"
+   ]
+  },
+  {
+   "text": "other optical lens",
+   "episodes": 10,
+   "examples": [
+    "other_optical_lens"
+   ]
+  },
+  {
+   "text": "restringing guitar",
+   "episodes": 10,
+   "examples": [
+    "restringing_guitars"
+   ]
+  },
+  {
+   "text": "sweing cloth",
+   "episodes": 10,
+   "examples": [
+    "sweing_cloth"
+   ]
+  },
+  {
+   "text": "textile apparel sewing tailor",
+   "episodes": 10,
+   "examples": [
+    "textile_apparel_sewing_tailors_and_dress_maker_s"
+   ]
+  },
+  {
+   "text": "animal care",
+   "episodes": 9,
+   "examples": [
+    "animal_care"
+   ]
+  },
+  {
+   "text": "braise fish",
+   "episodes": 9,
+   "examples": [
+    "braise_fish"
+   ]
+  },
+  {
+   "text": "crafting metal wire with pliers",
+   "episodes": 9,
+   "examples": [
+    "crafting_metal_wire_with_pliers"
+   ]
+  },
+  {
+   "text": "crafting pipe cleaner",
+   "episodes": 9,
+   "examples": [
+    "crafting_pipe_cleaners"
+   ]
+  },
+  {
+   "text": "crafting wooden object",
+   "episodes": 9,
+   "examples": [
+    "crafting_wooden_object"
+   ]
+  },
+  {
+   "text": "household work",
+   "episodes": 9,
+   "examples": [
+    "household_work"
+   ]
+  },
+  {
+   "text": "shoemaker",
+   "episodes": 9,
+   "examples": [
+    "shoemaker"
+   ]
+  },
+  {
+   "text": "tassel",
+   "episodes": 9,
+   "examples": [
+    "tassel"
+   ]
+  },
+  {
+   "text": "transplanting seedling",
+   "episodes": 9,
+   "examples": [
+    "transplanting_seedlings"
+   ]
+  },
+  {
+   "text": "quality control",
+   "episodes": 9,
+   "examples": [
+    "Quality_control_and_packaging_of_chocolate_bars",
+    "quality_control_and_weighing_of_tubes"
+   ]
+  },
+  {
+   "text": "organization",
+   "episodes": 9,
+   "examples": [
+    "organization",
+    "laundry_and_organization",
+    "laundry and organization"
+   ]
+  },
+  {
+   "text": "cushion crafting",
+   "episodes": 8,
+   "examples": [
+    "cushion_crafting"
+   ]
+  },
+  {
+   "text": "edge banding of wooden panel",
+   "episodes": 8,
+   "examples": [
+    "edge_banding_of_wooden_panels"
+   ]
+  },
+  {
+   "text": "finely chop garlic",
+   "episodes": 8,
+   "examples": [
+    "finely_chop_garlic"
+   ]
+  },
+  {
+   "text": "hoeing soil",
+   "episodes": 8,
+   "examples": [
+    "hoeing_soil"
+   ]
+  },
+  {
+   "text": "kitchen organize",
+   "episodes": 8,
+   "examples": [
+    "kitchen_organise"
+   ]
+  },
+  {
+   "text": "reparing ironbox",
+   "episodes": 8,
+   "examples": [
+    "reparing_ironbox"
+   ]
+  },
+  {
+   "text": "shuck corn",
+   "episodes": 8,
+   "examples": [
+    "shuck_corn"
+   ]
+  },
+  {
+   "text": "protect bicycle part with bubble wrap",
+   "episodes": 8,
+   "examples": [
+    "Protect_bicycle_parts_with_bubble_wrap",
+    "protect_bicycle_parts_with_bubble_wrap"
+   ]
+  },
+  {
+   "text": "crafting with red fabric",
+   "episodes": 7,
+   "examples": [
+    "crafting_with_red_fabric"
+   ]
+  },
+  {
+   "text": "garment care",
+   "episodes": 7,
+   "examples": [
+    "garment_care"
+   ]
+  },
+  {
+   "text": "it service",
+   "episodes": 7,
+   "examples": [
+    "it_services"
+   ]
+  },
+  {
+   "text": "kitchen task",
+   "episodes": 7,
+   "examples": [
+    "kitchen_tasks"
+   ]
+  },
+  {
+   "text": "metal work",
+   "episodes": 7,
+   "examples": [
+    "metal_works"
+   ]
+  },
+  {
+   "text": "shorten jeans",
+   "episodes": 7,
+   "examples": [
+    "shorten_jeans"
+   ]
+  },
+  {
+   "text": "assist with packaging",
+   "episodes": 6,
+   "examples": [
+    "assist_with_packaging"
+   ]
+  },
+  {
+   "text": "burn leather edge",
+   "episodes": 6,
+   "examples": [
+    "burn_leather_edges"
+   ]
+  },
+  {
+   "text": "collating paper",
+   "episodes": 6,
+   "examples": [
+    "collating_papers"
+   ]
+  },
+  {
+   "text": "doing laundry",
+   "episodes": 6,
+   "examples": [
+    "doing_laundry"
+   ]
+  },
+  {
+   "text": "insulate copper coil",
+   "episodes": 6,
+   "examples": [
+    "insulate_copper_coil"
+   ]
+  },
+  {
+   "text": "interview",
+   "episodes": 6,
+   "examples": [
+    "interview"
+   ]
+  },
+  {
+   "text": "joint wood plank",
+   "episodes": 6,
+   "examples": [
+    "joint_wood_plank"
+   ]
+  },
+  {
+   "text": "lint roll clothing",
+   "episodes": 6,
+   "examples": [
+    "lint_roll_clothing"
+   ]
+  },
+  {
+   "text": "mixer operation",
+   "episodes": 6,
+   "examples": [
+    "mixer_operation"
+   ]
+  },
+  {
+   "text": "nursering",
+   "episodes": 6,
+   "examples": [
+    "nursering"
+   ]
+  },
+  {
+   "text": "shorten pants",
+   "episodes": 6,
+   "examples": [
+    "shorten_pants"
+   ]
+  },
+  {
+   "text": "stich sandal",
+   "episodes": 6,
+   "examples": [
+    "stich_sandal"
+   ]
+  },
+  {
+   "text": "person fill container with packing peanut using both hand",
+   "episodes": 6,
+   "examples": [
+    "the_person_fills_a_container_with_packing_peanuts_using_both_hands"
+   ]
+  },
+  {
+   "text": "work with hand tool",
+   "episodes": 6,
+   "examples": [
+    "work_with_hand_tools"
+   ]
+  },
+  {
+   "text": "working on dental mold",
+   "episodes": 6,
+   "examples": [
+    "working_on_dental_molds",
+    "working_on_dental_mold"
+   ]
+  },
+  {
+   "text": "care for plant",
+   "episodes": 6,
+   "examples": [
+    "care_for_plants",
+    "care_for_plant"
+   ]
+  },
+  {
+   "text": "unclog sink",
+   "episodes": 6,
+   "examples": [
+    "unclog_sink",
+    "unclog_the_sink"
+   ]
+  },
+  {
+   "text": "accessorizing bouquet",
+   "episodes": 5,
+   "examples": [
+    "accessorizing_bouquets"
+   ]
+  },
+  {
+   "text": "airbrushing model",
+   "episodes": 5,
+   "examples": [
+    "airbrushing_models"
+   ]
+  },
+  {
+   "text": "assembly lock mechanism",
+   "episodes": 5,
+   "examples": [
+    "assembly_lock_mechanism"
+   ]
+  },
+  {
+   "text": "bottling beverage",
+   "episodes": 5,
+   "examples": [
+    "bottling_beverages"
+   ]
+  },
+  {
+   "text": "browsing clothes",
+   "episodes": 5,
+   "examples": [
+    "browsing_clothes"
+   ]
+  },
+  {
+   "text": "crafting model",
+   "episodes": 5,
+   "examples": [
+    "crafting_models"
+   ]
+  },
+  {
+   "text": "crafting ribbon",
+   "episodes": 5,
+   "examples": [
+    "crafting_ribbons"
+   ]
+  },
+  {
+   "text": "crafting with plastic strip",
+   "episodes": 5,
+   "examples": [
+    "crafting_with_plastic_strips"
+   ]
+  },
+  {
+   "text": "destemming chily",
+   "episodes": 5,
+   "examples": [
+    "destemming_chilies"
+   ]
+  },
+  {
+   "text": "destemming pepper",
+   "episodes": 5,
+   "examples": [
+    "destemming_peppers"
+   ]
+  },
+  {
+   "text": "electric work",
+   "episodes": 5,
+   "examples": [
+    "electric_works"
+   ]
+  },
+  {
+   "text": "mechanic",
+   "episodes": 5,
+   "examples": [
+    "mechanic"
+   ]
+  },
+  {
+   "text": "mechanical",
+   "episodes": 5,
+   "examples": [
+    "mechanical"
+   ]
+  },
+  {
+   "text": "milking",
+   "episodes": 5,
+   "examples": [
+    "milking"
+   ]
+  },
+  {
+   "text": "mincing garlic",
+   "episodes": 5,
+   "examples": [
+    "mincing_garlic"
+   ]
+  },
+  {
+   "text": "stick red dot on paper",
+   "episodes": 5,
+   "examples": [
+    "stick_red_dots_on_paper"
+   ]
+  },
+  {
+   "text": "stow vacuum cleaner",
+   "episodes": 5,
+   "examples": [
+    "stow_vacuum_cleaner"
+   ]
+  },
+  {
+   "text": "table",
+   "episodes": 5,
+   "examples": [
+    "table_and_case_cleaning"
+   ]
+  },
+  {
+   "text": "unwinding wire",
+   "episodes": 5,
+   "examples": [
+    "unwinding_wires"
+   ]
+  },
+  {
+   "text": "machine operation",
+   "episodes": 5,
+   "examples": [
+    "machine_operation",
+    "Machine_operation_and_part_inspection",
+    "machine_operation_and_part_processing"
+   ]
+  },
+  {
+   "text": "arrenging clothes",
+   "episodes": 4,
+   "examples": [
+    "arrenging_clothes"
+   ]
+  },
+  {
+   "text": "binding calendar",
+   "episodes": 4,
+   "examples": [
+    "binding_calendars"
+   ]
+  },
+  {
+   "text": "bread chicken",
+   "episodes": 4,
+   "examples": [
+    "bread_chicken"
+   ]
+  },
+  {
+   "text": "bubble wrap yellow box",
+   "episodes": 4,
+   "examples": [
+    "bubble_wrap_yellow_box"
+   ]
+  },
+  {
+   "text": "carpenter",
+   "episodes": 4,
+   "examples": [
+    "carpenter"
+   ]
+  },
+  {
+   "text": "configure",
+   "episodes": 4,
+   "examples": [
+    "configure_and_assist_welding"
+   ]
+  },
+  {
+   "text": "continue edge banding wood panel",
+   "episodes": 4,
+   "examples": [
+    "continue_edge_banding_wood_panels"
+   ]
+  },
+  {
+   "text": "demold pink candle piece",
+   "episodes": 4,
+   "examples": [
+    "demold_pink_candle_pieces"
+   ]
+  },
+  {
+   "text": "duplicate key",
+   "episodes": 4,
+   "examples": [
+    "duplicate_keys"
+   ]
+  },
+  {
+   "text": "edge banding wooden board",
+   "episodes": 4,
+   "examples": [
+    "edge_banding_wooden_boards"
+   ]
+  },
+  {
+   "text": "final fabric adjustment",
+   "episodes": 4,
+   "examples": [
+    "final_fabric_adjustment"
+   ]
+  },
+  {
+   "text": "finalize order",
+   "episodes": 4,
+   "examples": [
+    "finalize_order_and_prepare_boxes"
+   ]
+  },
+  {
+   "text": "floding cloth",
+   "episodes": 4,
+   "examples": [
+    "floding_cloth"
+   ]
+  },
+  {
+   "text": "froth milk",
+   "episodes": 4,
+   "examples": [
+    "froth_milk"
+   ]
+  },
+  {
+   "text": "laser mark metal component",
+   "episodes": 4,
+   "examples": [
+    "laser_mark_metal_components"
+   ]
+  },
+  {
+   "text": "pet care",
+   "episodes": 4,
+   "examples": [
+    "pet_care"
+   ]
+  },
+  {
+   "text": "power drill",
+   "episodes": 4,
+   "examples": [
+    "power_drill"
+   ]
+  },
+  {
+   "text": "quality check",
+   "episodes": 4,
+   "examples": [
+    "quality_check_and_pack_bars"
+   ]
+  },
+  {
+   "text": "quality check tube",
+   "episodes": 4,
+   "examples": [
+    "quality_check_tubes"
+   ]
+  },
+  {
+   "text": "re seal package",
+   "episodes": 4,
+   "examples": [
+    "re-seal_package"
+   ]
+  },
+  {
+   "text": "refurbish metal shelf",
+   "episodes": 4,
+   "examples": [
+    "refurbish_metal_shelf"
+   ]
+  },
+  {
+   "text": "retail clothing",
+   "episodes": 4,
+   "examples": [
+    "retail_clothing"
+   ]
+  },
+  {
+   "text": "sculpting clay",
+   "episodes": 4,
+   "examples": [
+    "sculpting_clay"
+   ]
+  },
+  {
+   "text": "shoe cobling",
+   "episodes": 4,
+   "examples": [
+    "shoe_cobling"
+   ]
+  },
+  {
+   "text": "tailoring clothes",
+   "episodes": 4,
+   "examples": [
+    "tailoring_clothes"
+   ]
+  },
+  {
+   "text": "tilling soil",
+   "episodes": 4,
+   "examples": [
+    "tilling_soil"
+   ]
+  },
+  {
+   "text": "top pizza with vegetable",
+   "episodes": 4,
+   "examples": [
+    "top_pizza_with_vegetables"
+   ]
+  },
+  {
+   "text": "treat stain on clothes",
+   "episodes": 4,
+   "examples": [
+    "treat_stains_on_clothes"
+   ]
+  },
+  {
+   "text": "tuning guitar",
+   "episodes": 4,
+   "examples": [
+    "tuning_guitars"
+   ]
+  },
+  {
+   "text": "update price tag",
+   "episodes": 4,
+   "examples": [
+    "update_price_tags"
+   ]
+  },
+  {
+   "text": "watch disassembly",
+   "episodes": 4,
+   "examples": [
+    "watch_disassembly"
+   ]
+  },
+  {
+   "text": "work at desk",
+   "episodes": 4,
+   "examples": [
+    "work_at_desk"
+   ]
+  },
+  {
+   "text": "inventory",
+   "episodes": 4,
+   "examples": [
+    "inventory_and_restock_juice",
+    "Inventory_and_organize_parts"
+   ]
+  },
+  {
+   "text": "record",
+   "episodes": 4,
+   "examples": [
+    "record_and_prepare_packaging",
+    "Record_and_inspect_metal_parts"
+   ]
+  },
+  {
+   "text": "unwind cable",
+   "episodes": 4,
+   "examples": [
+    "unwind_cable",
+    "unwind cable"
+   ]
+  },
+  {
+   "text": "bread",
+   "episodes": 4,
+   "examples": [
+    "bread_and_add_more_chicken",
+    "bread_and_fry_chicken"
+   ]
+  },
+  {
+   "text": "box",
+   "episodes": 4,
+   "examples": [
+    "box_and_cut_pizzas",
+    "box_and_garnish_pizza",
+    "box_and_label_packaged_goods"
+   ]
+  },
+  {
+   "text": "administer medicine to children",
+   "episodes": 3,
+   "examples": [
+    "administer_medicine_to_children"
+   ]
+  },
+  {
+   "text": "ball of dough by filling folding sealing",
+   "episodes": 3,
+   "examples": [
+    "ball_of_dough_by_filling_folding_sealing_and_placing"
+   ]
+  },
+  {
+   "text": "barista",
+   "episodes": 3,
+   "examples": [
+    "barista"
+   ]
+  },
+  {
+   "text": "bind book with thread",
+   "episodes": 3,
+   "examples": [
+    "bind_book_with_thread"
+   ]
+  },
+  {
+   "text": "bread food item",
+   "episodes": 3,
+   "examples": [
+    "bread_food_items"
+   ]
+  },
+  {
+   "text": "butter flatbread",
+   "episodes": 3,
+   "examples": [
+    "butter_flatbread"
+   ]
+  },
+  {
+   "text": "chisel hole in wall",
+   "episodes": 3,
+   "examples": [
+    "chisel_holes_in_wall"
+   ]
+  },
+  {
+   "text": "chisel wall for pipe installation",
+   "episodes": 3,
+   "examples": [
+    "chisel_wall_for_pipe_installation"
+   ]
+  },
+  {
+   "text": "crafting artificial flower",
+   "episodes": 3,
+   "examples": [
+    "crafting_artificial_flowers"
+   ]
+  },
+  {
+   "text": "crafting flower stem",
+   "episodes": 3,
+   "examples": [
+    "crafting_flower_stems"
+   ]
+  },
+  {
+   "text": "crafting jewelry",
+   "episodes": 3,
+   "examples": [
+    "crafting_jewelry"
+   ]
+  },
+  {
+   "text": "crafting paper star",
+   "episodes": 3,
+   "examples": [
+    "crafting_paper_stars"
+   ]
+  },
+  {
+   "text": "crafting with pipe cleaner",
+   "episodes": 3,
+   "examples": [
+    "crafting_with_pipe_cleaners"
+   ]
+  },
+  {
+   "text": "crafting with styrofoam",
+   "episodes": 3,
+   "examples": [
+    "crafting_with_styrofoam"
+   ]
+  },
+  {
+   "text": "deep clean kitchen counter",
+   "episodes": 3,
+   "examples": [
+    "deep_clean_kitchen_counter"
+   ]
+  },
+  {
+   "text": "detailing model",
+   "episodes": 3,
+   "examples": [
+    "detailing_models"
+   ]
+  },
+  {
+   "text": "doughing",
+   "episodes": 3,
+   "examples": [
+    "doughing"
+   ]
+  },
+  {
+   "text": "final sanding pass",
+   "episodes": 3,
+   "examples": [
+    "final_sanding_pass"
+   ]
+  },
+  {
+   "text": "final sauce adjustment",
+   "episodes": 3,
+   "examples": [
+    "final_sauce_adjustment"
+   ]
+  },
+  {
+   "text": "final tandoor check",
+   "episodes": 3,
+   "examples": [
+    "final_tandoor_check_and_serving"
+   ]
+  },
+  {
+   "text": "husk corn",
+   "episodes": 3,
+   "examples": [
+    "husk_corn"
+   ]
+  },
+  {
+   "text": "inventory book",
+   "episodes": 3,
+   "examples": [
+    "inventory_books"
+   ]
+  },
+  {
+   "text": "photograph watch",
+   "episodes": 3,
+   "examples": [
+    "photograph_watch"
+   ]
+  },
+  {
+   "text": "preheat oven",
+   "episodes": 3,
+   "examples": [
+    "preheat_oven"
+   ]
+  },
+  {
+   "text": "quality check cup",
+   "episodes": 3,
+   "examples": [
+    "quality_check_cups"
+   ]
+  },
+  {
+   "text": "reinstall air filter cover",
+   "episodes": 3,
+   "examples": [
+    "reinstall_air_filter_cover"
+   ]
+  },
+  {
+   "text": "reinstalling motherboard",
+   "episodes": 3,
+   "examples": [
+    "reinstalling_motherboards"
+   ]
+  },
+  {
+   "text": "restaurant service",
+   "episodes": 3,
+   "examples": [
+    "restaurant_service"
+   ]
+  }
+ ]
+}

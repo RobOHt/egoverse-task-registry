@@ -1,0 +1,1090 @@
+{
+ "heads": {
+  "dish": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "do",
+      "clean up",
+      "scrub"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "store"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "box": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "make"
+     ]
+    },
+    {
+     "canonical": "move",
+     "verbs": [
+      "move",
+      "transfer"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "tshirt": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "stack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "shirt": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "stack"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "kitchen": {
+   "groups": [
+    {
+     "canonical": "tidy up",
+     "verbs": [
+      "tidy up",
+      "clean up",
+      "tidy"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "potato": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "rice": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "salad": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "trousers": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "stack"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "skirt": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "stack"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "leaf": {
+   "groups": [
+    {
+     "canonical": "pluck",
+     "verbs": [
+      "pluck",
+      "strip",
+      "pick"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "sweep",
+     "verbs": [
+      "sweep",
+      "rake"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "piece": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "key": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "plug": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "toy": {
+   "groups": [
+    {
+     "canonical": "clean up",
+     "verbs": [
+      "clean up",
+      "tidy up"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "shelf": {
+   "groups": [
+    {
+     "canonical": "stock",
+     "verbs": [
+      "stock",
+      "restock"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "egg": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "counter": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    },
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "clean up"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "machine": {
+   "groups": [
+    {
+     "canonical": "repair",
+     "verbs": [
+      "repair",
+      "fix"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "suitcase": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "flower": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "gift": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pan": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "scrub"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "vehicle": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pot": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "scrub"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "mixture": {
+   "groups": [
+    {
+     "canonical": "whisk",
+     "verbs": [
+      "whisk",
+      "stir"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "grain": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "electrical": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "jacket": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pancake": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "paper": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "cloth": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "cutlery": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "store"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "plant": {
+   "groups": [
+    {
+     "canonical": "arrange",
+     "verbs": [
+      "arrange",
+      "rearrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pile": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "stack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "kitchenware": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "store",
+     "verbs": [
+      "store",
+      "put away"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "supply": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "package": {
+   "groups": [
+    {
+     "canonical": "unbox",
+     "verbs": [
+      "unbox",
+      "unpack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "chily": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "bag"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "brooch": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "jeans": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "powder": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "perfume": {
+   "groups": [
+    {
+     "canonical": "mix",
+     "verbs": [
+      "mix",
+      "blend"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "curry": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "cooky": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pastry": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "file": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "book": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "cover": {
+   "groups": [
+    {
+     "canonical": "put on",
+     "verbs": [
+      "put on",
+      "put"
+     ]
+    },
+    {
+     "canonical": "replace",
+     "verbs": [
+      "replace",
+      "change"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "wood": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "saw"
+     ]
+    },
+    {
+     "canonical": "mark",
+     "verbs": [
+      "mark",
+      "measure"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "lettuce": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pack": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "milk": {
+   "groups": [
+    {
+     "canonical": "heat",
+     "verbs": [
+      "heat",
+      "boil"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "base": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "hanger": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "wrap": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "patty": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "bumper": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "envelope": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "trash": {
+   "groups": [
+    {
+     "canonical": "take out",
+     "verbs": [
+      "take out",
+      "dispose"
+     ]
+    },
+    {
+     "canonical": "pick up",
+     "verbs": [
+      "pick up",
+      "collect"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "gourd": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "lollipop": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "tape": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "rack": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "store",
+     "verbs": [
+      "store",
+      "put away"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "document": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "water": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "magnet": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "structure": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "build",
+      "construct"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "meatball": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "spinach": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "watermelon": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "melon": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "rod": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "butter": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "grape": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "produce": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "connector": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "plantain": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "bedroom": {
+   "groups": [
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "tidy up"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "almond": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "thread": {
+   "groups": [
+    {
+     "canonical": "trim",
+     "verbs": [
+      "trim",
+      "cut"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "coaster": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "lamp": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pair": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "skewer": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "inventory": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "body": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "pineapple": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "shaker": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "shrimp": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "dispenser": {
+   "groups": [
+    {
+     "canonical": "refill",
+     "verbs": [
+      "refill",
+      "fill"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "cooker": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "paratha": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "seedling": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "soil": {
+   "groups": [],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  },
+  "protector": {
+   "groups": [
+    {
+     "canonical": "inspect",
+     "verbs": [
+      "inspect",
+      "examine"
+     ]
+    }
+   ],
+   "notes": "conservative; opposites, preparation vs cooking and distinct physical goals kept apart"
+  }
+ }
+}

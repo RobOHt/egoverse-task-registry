@@ -1,0 +1,164 @@
+{
+  "targets": {
+    "fold-laundry": {
+      "S": [
+        "Fold laundry",
+        "Fold_laundry",
+        "Fold_laundry_from_drying_rack",
+        "fold dark laundry",
+        "fold laundry",
+        "fold laundry on bed",
+        "fold more laundry",
+        "fold white laundry",
+        "fold_dark_laundry",
+        "fold_laundry",
+        "fold_laundry_on_bed",
+        "fold_laundry_on_sofa",
+        "fold_more_laundry",
+        "fold_white_laundry",
+        "folding laundry",
+        "folding_laundry",
+        "laundry_folding"
+      ],
+      "C": [
+        "Empty_dryer_and_fold_laundry",
+        "clean_table_and_fold_laundry",
+        "collect and fold laundry",
+        "collect_and_fold_laundry",
+        "fold and hang laundry",
+        "fold and organize laundry",
+        "fold and put away laundry",
+        "fold and sort laundry",
+        "fold and stack the mixed laundry pile",
+        "fold and store laundry",
+        "fold_and_arrange_laundry",
+        "fold_and_collect_laundry",
+        "fold_and_hang_laundry",
+        "fold_and_organize_laundry",
+        "fold_and_pack_laundry",
+        "fold_and_put_away_laundry",
+        "fold_and_sort_laundry",
+        "fold_and_store_laundry",
+        "inspect_and_fold_laundry",
+        "iron_and_fold_laundry",
+        "laundry_and_folding",
+        "organize_and_fold_laundry",
+        "organize_desk_and_fold_laundry",
+        "organize_snacks_and_fold_laundry",
+        "remove_and_fold_laundry",
+        "remove_laundry_from_rack_and_fold",
+        "sort and fold laundry",
+        "sort_and_fold_laundry",
+        "unhang_and_fold_laundry",
+        "unload and fold laundry",
+        "unload_and_fold_laundry"
+      ]
+    },
+    "sort-stationery": {
+      "S": [
+        "organise_stationary",
+        "organize stationery",
+        "organize_stationary",
+        "organize_stationary_retired",
+        "organize_stationery",
+        "organize_stationery_box",
+        "organize_stationery_items",
+        "organizing_stationery",
+        "sort the stationery into containers",
+        "sort_the_stationery_into_containers",
+        "sorting_stationery"
+      ],
+      "C": [
+        "organize_stationery_and_stickers",
+        "organize_tools_and_stationery"
+      ]
+    },
+    "earbuds-in-case": {
+      "S": [
+        "freeform_plug_earbuds_into_charging_case",
+        "insert the wireless bluetooth earbuds into the charging case",
+        "insert wireless bluetooth earbuds into charging case",
+        "insert_the_wireless_bluetooth_earbuds_into_the_charging_case"
+      ],
+      "C": []
+    },
+    "cards-out-of-holder": {
+      "S": [
+        "take the credit cards out of the card holder",
+        "take_the_credit_cards_out_of_the_card_holder"
+      ],
+      "C": []
+    },
+    "vacuum-floor": {
+      "S": [
+        "Vacuum kitchen floor",
+        "Vacuum_kitchen_floor",
+        "clean floor with vacuum",
+        "clean_floor_with_vacuum",
+        "finish_vacuuming",
+        "vacuum floor",
+        "vacuum floors",
+        "vacuum kitchen floor",
+        "vacuum room",
+        "vacuum the carpet",
+        "vacuum the floor",
+        "vacuum the office floor",
+        "vacuum the room",
+        "vacuum_floor",
+        "vacuum_floors",
+        "vacuum_kitchen_floor",
+        "vacuum_living_room",
+        "vacuum_room",
+        "vacuum_the_bathroom_floor",
+        "vacuum_the_carpet",
+        "vacuum_the_floor",
+        "vacuum_the_hallway",
+        "vacuum_the_office_floor",
+        "vacuum_the_room",
+        "vacuum_the_rug",
+        "vacuuming",
+        "vacuuming_floor",
+        "vacuuming_the_room"
+      ],
+      "C": [
+        "vacuum furniture and floor",
+        "vacuum_floor_and_wipe_surfaces",
+        "vacuum_furniture_and_floor"
+      ]
+    },
+    "whiteboard-sentence": {
+      "S": [
+        "write a sentence on the whiteboard",
+        "write_a_sentence_on_the_whiteboard"
+      ],
+      "C": []
+    },
+    "sort-legos": {
+      "S": [
+        "Sort LEGOs into containers by color",
+        "sort_the_legos_into_containers_by_color"
+      ],
+      "C": []
+    },
+    "roll-ties": {
+      "S": [
+        "roll the ties",
+        "roll_the_ties"
+      ],
+      "C": []
+    },
+    "pack-suitcase": {
+      "S": [
+        "freeform_pack_a_suitcase_for_a_trip",
+        "pack clothes into suitcase",
+        "pack suitcase",
+        "pack the luggage",
+        "pack_clothes_in_suitcase",
+        "pack_clothes_into_suitcase",
+        "pack_items_into_suitcase",
+        "pack_suitcase"
+      ],
+      "C": []
+    }
+  }
+}

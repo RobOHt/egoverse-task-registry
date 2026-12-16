@@ -1,0 +1,7935 @@
+{
+ "heads": [
+  {
+   "head": "laundry",
+   "episodes": 27786,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 17983,
+     "examples": [
+      "fold_laundry",
+      "fold laundry"
+     ]
+    },
+    {
+     "verb": "hang",
+     "episodes": 3708,
+     "examples": [
+      "hang_laundry",
+      "hang laundry"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 2880,
+     "examples": [
+      "fold_and_organize_laundry",
+      "fold and organize laundry"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 1103,
+     "examples": [
+      "sort_laundry",
+      "sort laundry"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 536,
+     "examples": [
+      "fold_and_store_laundry",
+      "fold and store laundry"
+     ]
+    },
+    {
+     "verb": "do",
+     "episodes": 295,
+     "examples": [
+      "do_laundry",
+      "do laundry"
+     ]
+    },
+    {
+     "verb": "collect",
+     "episodes": 255,
+     "examples": [
+      "collect_and_fold_laundry",
+      "collect_laundry_from_drying_rack"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 240,
+     "examples": [
+      "put_away_laundry",
+      "put away laundry"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 136,
+     "examples": [
+      "wash_and_hang_laundry",
+      "sort_and_wash_laundry"
+     ]
+    },
+    {
+     "verb": "unload",
+     "episodes": 106,
+     "examples": [
+      "unload and fold laundry",
+      "unload_and_fold_laundry"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 65,
+     "examples": [
+      "iron_and_fold_laundry",
+      "iron_laundry"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 59,
+     "examples": [
+      "prepare_laundry",
+      "prepare_laundry_for_drying"
+     ]
+    },
+    {
+     "verb": "manage",
+     "episodes": 57,
+     "examples": [
+      "laundry_management",
+      "laundry management"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 54,
+     "examples": [
+      "transfer_laundry_to_dryer",
+      "transfer_laundry_from_washer_to_dryer"
+     ]
+    },
+    {
+     "verb": "unhang",
+     "episodes": 52,
+     "examples": [
+      "unhang_and_fold_laundry",
+      "unhang_laundry"
+     ]
+    },
+    {
+     "verb": "load",
+     "episodes": 47,
+     "examples": [
+      "sort_and_load_laundry",
+      "sort and load laundry"
+     ]
+    },
+    {
+     "verb": "remove",
+     "episodes": 47,
+     "examples": [
+      "remove_and_fold_laundry",
+      "remove and fold laundry"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 27,
+     "examples": [
+      "hang_and_dry_laundry",
+      "hang and dry laundry"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 25,
+     "examples": [
+      "inspect_and_fold_laundry",
+      "inspect and fold laundry"
+     ]
+    },
+    {
+     "verb": "put",
+     "episodes": 21,
+     "examples": [
+      "put_laundry_in_washing_machine",
+      "put laundry in washing machine"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 19,
+     "examples": [
+      "fold_and_pack_laundry",
+      "Sort_and_pack_laundry"
+     ]
+    },
+    {
+     "verb": "start",
+     "episodes": 13,
+     "examples": [
+      "start_laundry",
+      "add_detergent_and_start_laundry"
+     ]
+    },
+    {
+     "verb": "rinse",
+     "episodes": 12,
+     "examples": [
+      "rinse_laundry"
+     ]
+    },
+    {
+     "verb": "tag",
+     "episodes": 6,
+     "examples": [
+      "process_and_tag_laundry",
+      "sort_and_tag_laundry"
+     ]
+    },
+    {
+     "verb": "move",
+     "episodes": 6,
+     "examples": [
+      "move laundry to bedroom",
+      "move_laundry_to_bedroom"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 5,
+     "examples": [
+      "process_and_tag_laundry"
+     ]
+    },
+    {
+     "verb": "take",
+     "episodes": 5,
+     "examples": [
+      "take_laundry_off_clothesline",
+      "take laundry off clothesline"
+     ]
+    },
+    {
+     "verb": "gather",
+     "episodes": 5,
+     "examples": [
+      "gather laundry from bed",
+      "gather_laundry_from_bed"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "bag",
+   "episodes": 16095,
+   "verbs": [
+    {
+     "verb": "pack",
+     "episodes": 3147,
+     "examples": [
+      "Pack the student bag",
+      "pack the student bag"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 2853,
+     "examples": [
+      "Place food in a zip-top bag and seal it",
+      "sealing_bags"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 2569,
+     "examples": [
+      "place_and_organize_the_pasta_boxes_and_bags_onto_the_shelf",
+      "place_and_organize_the_chips_bags_onto_the_shelf"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 1522,
+     "examples": [
+      "freeform_unpack_grocery_bag",
+      "freeform_unpack_grocery_bag_and_put_items_into_fridge"
+     ]
+    },
+    {
+     "verb": "place",
+     "episodes": 1212,
+     "examples": [
+      "place_and_organize_the_chips_bags_onto_the_shelf",
+      "place_and_organize_the_candy_bags_onto_the_shelf"
+     ]
+    },
+    {
+     "verb": "tie",
+     "episodes": 1045,
+     "examples": [
+      "place_the_food_into_the_grocery_bag_and_tie_it",
+      "place_the_mixed_food_into_the_grocery_bags_and_tie_them"
+     ]
+    },
+    {
+     "verb": "unzip",
+     "episodes": 668,
+     "examples": [
+      "unzip_the_laundry_bag_and_remove_the_bra",
+      "unzip the laundry bag and remove the bra"
+     ]
+    },
+    {
+     "verb": "open",
+     "episodes": 578,
+     "examples": [
+      "open_the_zip_top_bag_and_remove_the_fake_food",
+      "open_yellow_bags_with_utility_knife"
+     ]
+    },
+    {
+     "verb": "put",
+     "episodes": 562,
+     "examples": [
+      "put_the_trash_bags_into_the_trash_bin",
+      "put the trash bags into the trash bin"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 377,
+     "examples": [
+      "filling_bags",
+      "fill_small_plastic_bags"
+     ]
+    },
+    {
+     "verb": "replace",
+     "episodes": 367,
+     "examples": [
+      "replace_trash_bag",
+      "replace trash bag"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 262,
+     "examples": [
+      "prepare_gift_bags",
+      "prepare_piping_bag"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 111,
+     "examples": [
+      "label_and_sort_produce_bags",
+      "label_and_organize_chili_bags"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 109,
+     "examples": [
+      "folding_bags",
+      "folding_paper_bags"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 103,
+     "examples": [
+      "making_paper_bags",
+      "making_bags"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 81,
+     "examples": [
+      "assembling_bags",
+      "assembling_paper_bags"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 56,
+     "examples": [
+      "weigh_and_seal_powder_bags",
+      "weigh_and_organize_pepper_bags"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 47,
+     "examples": [
+      "label_and_sort_produce_bags",
+      "labeling_and_sorting_produce_bags"
+     ]
+    },
+    {
+     "verb": "empty",
+     "episodes": 45,
+     "examples": [
+      "empty_and_replace_trash_bag",
+      "empty and replace trash bag"
+     ]
+    },
+    {
+     "verb": "change",
+     "episodes": 43,
+     "examples": [
+      "change_trash_bag",
+      "change trash bag"
+     ]
+    },
+    {
+     "verb": "pipe",
+     "episodes": 41,
+     "examples": [
+      "prepare_piping_bag",
+      "prepare_piping_bags"
+     ]
+    },
+    {
+     "verb": "glue",
+     "episodes": 39,
+     "examples": [
+      "gluing_bags",
+      "gluing_paper_bags"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 30,
+     "examples": [
+      "packaging_bags",
+      "package_puffed_rice_bags_into_boxes"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 27,
+     "examples": [
+      "cleaning_bags",
+      "clean_and_replace_trash_bag"
+     ]
+    },
+    {
+     "verb": "shop",
+     "episodes": 20,
+     "examples": [
+      "organize_shopping_bags",
+      "unpack_shopping_bag"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 17,
+     "examples": [
+      "wrap_plastic_bags_with_plastic_wrap",
+      "wrap_candy_bags_in_decorative_mesh"
+     ]
+    },
+    {
+     "verb": "twist",
+     "episodes": 15,
+     "examples": [
+      "freeform_twist_tie_a_produce_bag"
+     ]
+    },
+    {
+     "verb": "count",
+     "episodes": 15,
+     "examples": [
+      "organize_and_count_bags",
+      "counting_paper_bags"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 12,
+     "examples": [
+      "organize_and_stack_bags",
+      "organize_and_stack_plastic_bags"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 11,
+     "examples": [
+      "wash_plastic_bag",
+      "wash_bag"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pepper",
+   "episodes": 10663,
+   "verbs": [
+    {
+     "verb": "pack",
+     "episodes": 8480,
+     "examples": [
+      "pack_green_peppers",
+      "pack green peppers"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 1141,
+     "examples": [
+      "prepare_peppers",
+      "prepare_green_peppers"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 407,
+     "examples": [
+      "package_green_peppers",
+      "package green peppers"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 290,
+     "examples": [
+      "pack_and_weigh_green_peppers",
+      "weigh_and_pack_green_peppers"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 74,
+     "examples": [
+      "cut_green_bell_pepper",
+      "cut_peppers"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 63,
+     "examples": [
+      "chop green peppers",
+      "chop_green_pepper"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 55,
+     "examples": [
+      "sort green peppers",
+      "sort_green_peppers"
+     ]
+    },
+    {
+     "verb": "stuff",
+     "episodes": 44,
+     "examples": [
+      "stuff_peppers",
+      "stuff peppers"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 38,
+     "examples": [
+      "cook_pancakes_and_peppers",
+      "cook_sausage_and_peppers"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 18,
+     "examples": [
+      "fry peppers",
+      "fry_peppers"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 11,
+     "examples": [
+      "sort_and_clean_peppers",
+      "sort and clean peppers"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 7,
+     "examples": [
+      "bag red peppers",
+      "bag_red_peppers"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 7,
+     "examples": [
+      "wash_green_peppers",
+      "wash green peppers"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 5,
+     "examples": [
+      "organize peppers",
+      "organize_peppers"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "towel",
+   "episodes": 7791,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 3859,
+     "examples": [
+      "fold_towels",
+      "freeform_towel_folding"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 1149,
+     "examples": [
+      "place_and_organize_the_paper_towels_onto_the_shelf",
+      "place and organize the paper towels onto the shelf"
+     ]
+    },
+    {
+     "verb": "place",
+     "episodes": 1057,
+     "examples": [
+      "place_and_organize_the_paper_towels_onto_the_shelf",
+      "place and organize the paper towels onto the shelf"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 980,
+     "examples": [
+      "fold_and_stack_the_towels",
+      "fold and stack the towels"
+     ]
+    },
+    {
+     "verb": "roll",
+     "episodes": 567,
+     "examples": [
+      "roll_the_towels"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 94,
+     "examples": [
+      "iron_and_fold_towels",
+      "ironing towels"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 31,
+     "examples": [
+      "fold_and_store_towels",
+      "fold and store towels"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 12,
+     "examples": [
+      "packaging_towels"
+     ]
+    },
+    {
+     "verb": "hang",
+     "episodes": 11,
+     "examples": [
+      "hang towel",
+      "hang_towel"
+     ]
+    },
+    {
+     "verb": "get",
+     "episodes": 7,
+     "examples": [
+      "get_paper_towel",
+      "get paper towel"
+     ]
+    },
+    {
+     "verb": "tie",
+     "episodes": 6,
+     "examples": [
+      "fold_and_tie_towel",
+      "fold and tie towel"
+     ]
+    },
+    {
+     "verb": "replace",
+     "episodes": 5,
+     "examples": [
+      "replace_paper_towel",
+      "replace paper towel"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "ingredient",
+   "episodes": 7311,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 6190,
+     "examples": [
+      "prepare_ingredients",
+      "prepare ingredients"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 311,
+     "examples": [
+      "cook_ingredients",
+      "prepare_cooking_ingredients"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 221,
+     "examples": [
+      "mix_ingredients",
+      "mixing_ingredients"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 179,
+     "examples": [
+      "add_ingredients_to_pot",
+      "add_ingredients_to_pan"
+     ]
+    },
+    {
+     "verb": "blend",
+     "episodes": 69,
+     "examples": [
+      "blend_ingredients",
+      "blending_ingredients"
+     ]
+    },
+    {
+     "verb": "grind",
+     "episodes": 58,
+     "examples": [
+      "grind_ingredients",
+      "grinding_ingredients"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 39,
+     "examples": [
+      "measure_and_mix_ingredients",
+      "measure_ingredients"
+     ]
+    },
+    {
+     "verb": "gather",
+     "episodes": 32,
+     "examples": [
+      "gather_ingredients",
+      "gather_ingredients_from_fridge"
+     ]
+    },
+    {
+     "verb": "get",
+     "episodes": 30,
+     "examples": [
+      "get_ingredients_from_fridge",
+      "get_ingredients_from_refrigerator"
+     ]
+    },
+    {
+     "verb": "retrieve",
+     "episodes": 25,
+     "examples": [
+      "retrieve_ingredients_from_fridge",
+      "retrieve_and_prepare_ingredients"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 15,
+     "examples": [
+      "weighing_ingredients",
+      "clean_and_weigh_ingredients"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 13,
+     "examples": [
+      "organize_ingredients_and_prepare_salad",
+      "organize_ingredients_and_clean_station"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 12,
+     "examples": [
+      "chopping_ingredients",
+      "chopping_and_adding_ingredients"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 11,
+     "examples": [
+      "cutting_ingredients"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 10,
+     "examples": [
+      "fry_ingredients"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 10,
+     "examples": [
+      "pack_ingredients_into_plastic_bags",
+      "packing_powder_ingredients"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 8,
+     "examples": [
+      "packaging_ingredients",
+      "packaging_tea_ingredients"
+     ]
+    },
+    {
+     "verb": "stir",
+     "episodes": 8,
+     "examples": [
+      "stir_fry_ingredients",
+      "stir_and_prepare_ingredients"
+     ]
+    },
+    {
+     "verb": "open",
+     "episodes": 7,
+     "examples": [
+      "open_and_add_ingredients"
+     ]
+    },
+    {
+     "verb": "restock",
+     "episodes": 6,
+     "examples": [
+      "restock_ingredients"
+     ]
+    },
+    {
+     "verb": "whisk",
+     "episodes": 6,
+     "examples": [
+      "whisk_ingredients_in_bowl"
+     ]
+    },
+    {
+     "verb": "check",
+     "episodes": 5,
+     "examples": [
+      "check_recipe_and_ingredients"
+     ]
+    },
+    {
+     "verb": "bake",
+     "episodes": 5,
+     "examples": [
+      "prepare_baking_ingredients",
+      "gather_baking_ingredients"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 5,
+     "examples": [
+      "season_and_mix_ingredients",
+      "season_ingredients"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "utensil",
+   "episodes": 5701,
+   "verbs": [
+    {
+     "verb": "place",
+     "episodes": 1984,
+     "examples": [
+      "place_the_utensils_on_the_paper_napkin_and_roll_it_up",
+      "fold_the_napkin_into_a_case_and_place_the_utensils_inside"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 1397,
+     "examples": [
+      "flagship_sort_utensils",
+      "sort_the_eating_utensils_into_containers"
+     ]
+    },
+    {
+     "verb": "roll up",
+     "episodes": 679,
+     "examples": [
+      "fold_the_napkin_place_the_utensils_inside_and_roll_it_up",
+      "fold the napkin, place the utensils inside, and roll it up"
+     ]
+    },
+    {
+     "verb": "eat",
+     "episodes": 455,
+     "examples": [
+      "sort_the_eating_utensils_into_containers",
+      "sort the eating utensils into containers"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 441,
+     "examples": [
+      "fold_the_napkin_place_the_utensils_inside_and_roll_it_up"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 357,
+     "examples": [
+      "wash_kitchen_utensils",
+      "wash kitchen utensils"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 190,
+     "examples": [
+      "clean_kitchen_utensils",
+      "clean kitchen utensils"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 98,
+     "examples": [
+      "organize_kitchen_utensils",
+      "organizing_utensils"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 27,
+     "examples": [
+      "package_plastic_utensils",
+      "packaging_utensils"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 20,
+     "examples": [
+      "dry_and_organize_kitchen_utensils",
+      "dry_utensils"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 17,
+     "examples": [
+      "wash_and_store_utensils",
+      "clean_and_store_utensils"
+     ]
+    },
+    {
+     "verb": "rinse",
+     "episodes": 5,
+     "examples": [
+      "rinsing_utensils",
+      "rinse_and_organize_utensils"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 5,
+     "examples": [
+      "put_away_kitchen_utensils",
+      "put away kitchen utensils"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 5,
+     "examples": [
+      "prepare_cooking_utensils",
+      "prepare_cooking_utensils_and_ingredients"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "snack",
+   "episodes": 5075,
+   "verbs": [
+    {
+     "verb": "pack",
+     "episodes": 1951,
+     "examples": [
+      "pack_snacks_into_plastic_bags",
+      "pack snacks into plastic bags"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 935,
+     "examples": [
+      "prepare_snack",
+      "prepare snack"
+     ]
+    },
+    {
+     "verb": "take",
+     "episodes": 817,
+     "examples": [
+      "take_the_snacks_out_of_the_paper_bag"
+     ]
+    },
+    {
+     "verb": "place",
+     "episodes": 536,
+     "examples": [
+      "place_the_snacks_into_the_paper_bag"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 352,
+     "examples": [
+      "packaging_snacks",
+      "snack_packaging"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 291,
+     "examples": [
+      "sort_and_pack_snacks",
+      "sort and pack snacks"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 70,
+     "examples": [
+      "organize_snacks",
+      "sort_and_organize_snacks"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 23,
+     "examples": [
+      "arrange_snacks_in_box",
+      "sort_and_arrange_colorful_snacks"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 17,
+     "examples": [
+      "sort_and_bag_snacks",
+      "bagging_snacks"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 13,
+     "examples": [
+      "snack_sealing",
+      "sealing_snacks"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 11,
+     "examples": [
+      "weighing_and_packaging_snacks",
+      "bagging_and_weighing_snacks"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 9,
+     "examples": [
+      "clean_and_organize_snacks",
+      "cleaning_snacks"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 7,
+     "examples": [
+      "fry_snacks"
+     ]
+    },
+    {
+     "verb": "portion",
+     "episodes": 7,
+     "examples": [
+      "portioning_and_packaging_snacks",
+      "portioning_snacks"
+     ]
+    },
+    {
+     "verb": "eat",
+     "episodes": 7,
+     "examples": [
+      "eat_snack",
+      "prepare_and_eat_snack"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 6,
+     "examples": [
+      "prepare_and_serve_coffee_and_snacks",
+      "serve_tea_and_snacks"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "chicken",
+   "episodes": 4535,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 2954,
+     "examples": [
+      "prepare_chicken",
+      "prepare chicken"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 1046,
+     "examples": [
+      "cook_chicken",
+      "cook chicken"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 168,
+     "examples": [
+      "fry_chicken",
+      "fry_breaded_chicken"
+     ]
+    },
+    {
+     "verb": "shred",
+     "episodes": 128,
+     "examples": [
+      "shred_cooked_chicken",
+      "shred_chicken"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 79,
+     "examples": [
+      "season_chicken",
+      "season_boiling_chicken"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 32,
+     "examples": [
+      "cook_and_serve_rice_and_chicken",
+      "serve_chicken"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 26,
+     "examples": [
+      "wash_chicken",
+      "wash_raw_chicken"
+     ]
+    },
+    {
+     "verb": "marinate",
+     "episodes": 19,
+     "examples": [
+      "marinate_chicken"
+     ]
+    },
+    {
+     "verb": "boil",
+     "episodes": 12,
+     "examples": [
+      "season_boiling_chicken",
+      "boil_chicken"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 12,
+     "examples": [
+      "transfer_chicken_to_air_fryer",
+      "transfer_chicken"
+     ]
+    },
+    {
+     "verb": "check",
+     "episodes": 10,
+     "examples": [
+      "check_chicken_and_plate_potatoes",
+      "check_chicken_in_air_fryer"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 7,
+     "examples": [
+      "cut_chicken",
+      "cut_cooked_chicken"
+     ]
+    },
+    {
+     "verb": "blend",
+     "episodes": 5,
+     "examples": [
+      "add_ingredients_and_blend_chicken"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 5,
+     "examples": [
+      "finish_chicken"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 5,
+     "examples": [
+      "add_chicken_to_pan",
+      "bread_and_add_more_chicken"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "stationery",
+   "episodes": 4169,
+   "verbs": [
+    {
+     "verb": "sort",
+     "episodes": 2563,
+     "examples": [
+      "sort the stationery into containers",
+      "sort_the_stationery_into_containers"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 1527,
+     "examples": [
+      "organize_stationary",
+      "organize_stationary_retired"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 78,
+     "examples": [
+      "stationery_packing_and_shelving",
+      "stationery_packing"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 1,
+     "examples": [
+      "cleaning_stationery"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "phone",
+   "episodes": 3853,
+   "verbs": [
+    {
+     "verb": "remove",
+     "episodes": 1006,
+     "examples": [
+      "remove_the_phone_from_the_phone_stand",
+      "remove the phone from the phone stand"
+     ]
+    },
+    {
+     "verb": "place",
+     "episodes": 859,
+     "examples": [
+      "place_the_phone_on_the_phone_stand",
+      "place the phone on the phone stand"
+     ]
+    },
+    {
+     "verb": "take",
+     "episodes": 844,
+     "examples": [
+      "take_the_phone_out_of_the_phone_case",
+      "take the phone out of the phone case"
+     ]
+    },
+    {
+     "verb": "put",
+     "episodes": 451,
+     "examples": [
+      "put_the_phone_into_the_phone_case",
+      "put_phone_in_case"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 372,
+     "examples": [
+      "repairing_phones",
+      "repair_mobile_phone"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 146,
+     "examples": [
+      "disassembling_phone",
+      "disassembling_phones"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 83,
+     "examples": [
+      "assembling_phone",
+      "assembling_phones"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 25,
+     "examples": [
+      "cleaning_phones",
+      "cleaning_phone"
+     ]
+    },
+    {
+     "verb": "check",
+     "episodes": 14,
+     "examples": [
+      "check_phone_and_manage_inventory",
+      "operate_stove_and_check_phone"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 11,
+     "examples": [
+      "inspecting_phones",
+      "inspect_and_clean_phone"
+     ]
+    },
+    {
+     "verb": "unscrew",
+     "episodes": 7,
+     "examples": [
+      "unscrewing_phones"
+     ]
+    },
+    {
+     "verb": "reassemble",
+     "episodes": 7,
+     "examples": [
+      "reassembling_phones",
+      "reassembling_phone"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 6,
+     "examples": [
+      "prepare_phone_for_repair",
+      "inspect_and_prepare_phone_for_repair"
+     ]
+    },
+    {
+     "verb": "unbox",
+     "episodes": 5,
+     "examples": [
+      "Unbox_and_inspect_new_phone",
+      "unboxing_a_phone"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "sock",
+   "episodes": 3438,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 1172,
+     "examples": [
+      "fold_socks",
+      "fold socks"
+     ]
+    },
+    {
+     "verb": "clip",
+     "episodes": 684,
+     "examples": [
+      "clip_the_socks_to_the_hanger",
+      "clip the socks to the hanger"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 450,
+     "examples": [
+      "fold_and_pack_socks",
+      "pack_socks_into_plastic_bags"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 338,
+     "examples": [
+      "organize_socks",
+      "fold_and_organize_socks"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 288,
+     "examples": [
+      "iron_socks",
+      "iron socks"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 248,
+     "examples": [
+      "sort_and_pair_socks",
+      "sort_and_fold_socks"
+     ]
+    },
+    {
+     "verb": "pair",
+     "episodes": 157,
+     "examples": [
+      "sort_and_pair_socks",
+      "pair_socks"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 39,
+     "examples": [
+      "package_socks",
+      "packaging_socks"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 18,
+     "examples": [
+      "wash_shoes_and_socks"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 8,
+     "examples": [
+      "unpack_and_organize_socks"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 8,
+     "examples": [
+      "fold_and_put_away_socks",
+      "sort_and_put_away_socks"
+     ]
+    },
+    {
+     "verb": "collect",
+     "episodes": 6,
+     "examples": [
+      "collect_and_pair_socks"
+     ]
+    },
+    {
+     "verb": "hang",
+     "episodes": 5,
+     "examples": [
+      "hang socks on hanger",
+      "hang sock on rack"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pasta",
+   "episodes": 3320,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 2030,
+     "examples": [
+      "prepare_pasta",
+      "prepare pasta"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 829,
+     "examples": [
+      "cook_pasta",
+      "cook pasta"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 89,
+     "examples": [
+      "serve_pasta",
+      "prepare_and_serve_pasta"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 58,
+     "examples": [
+      "pack_yellow_pasta_into_plastic_bags",
+      "sort_and_pack_pasta"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 54,
+     "examples": [
+      "sort_and_arrange_pasta",
+      "sort_and_pack_pasta"
+     ]
+    },
+    {
+     "verb": "boil",
+     "episodes": 52,
+     "examples": [
+      "boil_pasta",
+      "fry_cutlets_and_boil_pasta"
+     ]
+    },
+    {
+     "verb": "drain",
+     "episodes": 42,
+     "examples": [
+      "drain_pasta",
+      "drain_and_mix_pasta"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 30,
+     "examples": [
+      "sort_and_arrange_pasta",
+      "sort and arrange pasta"
+     ]
+    },
+    {
+     "verb": "combine",
+     "episodes": 22,
+     "examples": [
+      "combine_pasta_and_sauce"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 22,
+     "examples": [
+      "store_leftover_pasta",
+      "portion_and_store_pasta"
+     ]
+    },
+    {
+     "verb": "portion",
+     "episodes": 20,
+     "examples": [
+      "portion_and_pack_pasta",
+      "portion_and_store_pasta"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 16,
+     "examples": [
+      "drain_and_mix_pasta",
+      "mix_pasta_with_sauce"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 13,
+     "examples": [
+      "make_pasta"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 7,
+     "examples": [
+      "transfer_pasta_to_container",
+      "transfer_pasta_to_colander"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 5,
+     "examples": [
+      "add_pasta_to_sauce",
+      "add_pasta_to_pan"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "cup",
+   "episodes": 3207,
+   "verbs": [
+    {
+     "verb": "place",
+     "episodes": 672,
+     "examples": [
+      "place_the_cup_by_the_coaster",
+      "place the cup by the coaster"
+     ]
+    },
+    {
+     "verb": "put",
+     "episodes": 558,
+     "examples": [
+      "flagship_put_cup_on_saucer",
+      "freeform_put_cup_on_saucer"
+     ]
+    },
+    {
+     "verb": "load",
+     "episodes": 537,
+     "examples": [
+      "load_the_cups_into_the_dish_rack"
+     ]
+    },
+    {
+     "verb": "unload",
+     "episodes": 460,
+     "examples": [
+      "unload_the_cups_from_the_dish_rack",
+      "unload the cups from the dish rack"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 205,
+     "examples": [
+      "pack_paper_cups_into_plastic_bags",
+      "pack_paper_cups"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 128,
+     "examples": [
+      "prepare_a_cup_of_tea",
+      "prepare_dessert_cups"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 93,
+     "examples": [
+      "organize_paper_cups",
+      "organize_and_pack_paper_cups"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 87,
+     "examples": [
+      "decorate_wooden_cups",
+      "decorate_small_cup"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 81,
+     "examples": [
+      "Organize_laundry_and_wash_cup",
+      "wash_a_cup"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 74,
+     "examples": [
+      "clean_and_decorate_glass_cups",
+      "clean_and_wrap_cups"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 59,
+     "examples": [
+      "package_paper_cups",
+      "package_finished_cups"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 32,
+     "examples": [
+      "clean_and_wrap_cups",
+      "wrap_candy_cups_in_tulle"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 27,
+     "examples": [
+      "seal_gift_cups"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 26,
+     "examples": [
+      "filling_cups",
+      "fill_cups_with_toys"
+     ]
+    },
+    {
+     "verb": "shape",
+     "episodes": 25,
+     "examples": [
+      "shape_and_smooth_clay_cup",
+      "shape_clay_cup"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 22,
+     "examples": [
+      "paint_ceramic_cup",
+      "paint_ceramic_cup_and_lid"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 18,
+     "examples": [
+      "bag_paper_cups",
+      "Final_cup_bagging"
+     ]
+    },
+    {
+     "verb": "smooth",
+     "episodes": 15,
+     "examples": [
+      "shape_and_smooth_clay_cup"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 14,
+     "examples": [
+      "stack_and_pack_paper_cups",
+      "inspect_and_stack_paper_cups"
+     ]
+    },
+    {
+     "verb": "hold",
+     "episodes": 9,
+     "examples": [
+      "paint_pipe_with_paintbrush_dipping_and_holding_cup"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 9,
+     "examples": [
+      "clean_and_dry_cups",
+      "drying_cups"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 8,
+     "examples": [
+      "inspect_and_stack_paper_cups",
+      "inspect_and_package_paper_cups"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 8,
+     "examples": [
+      "unpack_and_pack_metal_cup",
+      "unpack_brass_cup"
+     ]
+    },
+    {
+     "verb": "refine",
+     "episodes": 7,
+     "examples": [
+      "refine_clay_cup"
+     ]
+    },
+    {
+     "verb": "rinse",
+     "episodes": 6,
+     "examples": [
+      "rinsing_cups",
+      "rinse_cup"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "container",
+   "episodes": 2941,
+   "verbs": [
+    {
+     "verb": "wash",
+     "episodes": 541,
+     "examples": [
+      "wash_plastic_container",
+      "wash_plastic_containers"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 427,
+     "examples": [
+      "label_food_containers",
+      "label_and_pack_containers"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 391,
+     "examples": [
+      "organize_food_containers",
+      "organize_plastic_containers"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 366,
+     "examples": [
+      "filling_containers",
+      "fill_containers_with_toys"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 286,
+     "examples": [
+      "clean_plastic_container",
+      "cleaning_containers"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 250,
+     "examples": [
+      "prepare_food_container",
+      "prepare food container"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 179,
+     "examples": [
+      "label_and_pack_containers",
+      "label and pack containers"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 104,
+     "examples": [
+      "package_food_containers",
+      "package food containers"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 77,
+     "examples": [
+      "assemble_toy_containers",
+      "assemble toy containers"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 54,
+     "examples": [
+      "seal_plastic_containers",
+      "seal plastic containers"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 54,
+     "examples": [
+      "wrap food containers",
+      "wrap_container_in_mesh_fabric"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 31,
+     "examples": [
+      "dry_and_store_containers",
+      "dry_and_organize_containers"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 28,
+     "examples": [
+      "store_fand_clean_food_containers",
+      "dry_and_store_containers"
+     ]
+    },
+    {
+     "verb": "refill",
+     "episodes": 24,
+     "examples": [
+      "refill_sauce_containers",
+      "refill_rice_container"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 23,
+     "examples": [
+      "sort_blueberry_containers",
+      "sort_food_containers"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 14,
+     "examples": [
+      "inspect_and_open_containers",
+      "inspect_and_sort_plastic_containers"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 12,
+     "examples": [
+      "weigh_and_label_fruit_containers",
+      "weigh_and_organize_plum_containers"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 12,
+     "examples": [
+      "decorate_plastic_containers",
+      "decorate_a_container"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 8,
+     "examples": [
+      "clean_up_and_prepare_container",
+      "clean_up_food_containers"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 7,
+     "examples": [
+      "unpack_glass_containers",
+      "unpack_new_containers"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 7,
+     "examples": [
+      "put away containers",
+      "put_away_containers"
+     ]
+    },
+    {
+     "verb": "retrieve",
+     "episodes": 6,
+     "examples": [
+      "clean_workspace_and_retrieve_container",
+      "Retrieve_and_organize_food_containers"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "flatbread",
+   "episodes": 2590,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 1509,
+     "examples": [
+      "prepare_flatbread",
+      "prepare flatbread"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 1003,
+     "examples": [
+      "cook_flatbread",
+      "cook flatbread"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 21,
+     "examples": [
+      "Prepare_and_package_flatbread",
+      "cook_and_package_flatbread"
+     ]
+    },
+    {
+     "verb": "roll",
+     "episodes": 18,
+     "examples": [
+      "roll_and_cook_flatbread"
+     ]
+    },
+    {
+     "verb": "bake",
+     "episodes": 14,
+     "examples": [
+      "prepare_and_bake_flatbread",
+      "bake_flatbread"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 14,
+     "examples": [
+      "prepare_and_serve_flatbread",
+      "serve_flatbread"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 3,
+     "examples": [
+      "clean_and_stack_flatbread",
+      "prepare_and_stack_flatbread"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 3,
+     "examples": [
+      "cut_and_serve_flatbread",
+      "prepare_and_cut_flatbread"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "part",
+   "episodes": 2482,
+   "verbs": [
+    {
+     "verb": "clean",
+     "episodes": 782,
+     "examples": [
+      "cleaning_parts",
+      "clean_metal_parts"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 281,
+     "examples": [
+      "assemble_furniture_parts",
+      "assemble_plastic_parts"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 203,
+     "examples": [
+      "sand_car_part",
+      "sand_metal_parts"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 181,
+     "examples": [
+      "organize_small_parts",
+      "organize_hardware_parts"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 150,
+     "examples": [
+      "trim_plastic_parts",
+      "trimming_and_preparing_composite_part"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 119,
+     "examples": [
+      "sorting_parts",
+      "sort_metal_parts"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 89,
+     "examples": [
+      "wash_refrigerator_parts",
+      "wash_stove_parts"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 87,
+     "examples": [
+      "inspect_and_pack_plastic_parts",
+      "sort_and_inspect_small_metal_parts"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 84,
+     "examples": [
+      "prepare_carbon_fiber_part",
+      "prepare_composite_part_for_vacuum_bagging"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 73,
+     "examples": [
+      "cut_plastic_parts",
+      "cut_plastic_parts_from_sprue"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 49,
+     "examples": [
+      "inspect_and_pack_plastic_parts",
+      "pack_plastic_parts"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 45,
+     "examples": [
+      "wrap_bicycle_parts",
+      "wrap_bicycle_parts_with_bubble_wrap"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 44,
+     "examples": [
+      "repair_plastic_part",
+      "repairing_parts"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 30,
+     "examples": [
+      "package_bicycle_parts",
+      "packaging_parts"
+     ]
+    },
+    {
+     "verb": "deburr",
+     "episodes": 24,
+     "examples": [
+      "deburr_metal_parts",
+      "inspect_and_deburr_metal_parts"
+     ]
+    },
+    {
+     "verb": "upholster",
+     "episodes": 20,
+     "examples": [
+      "upholster_furniture_part"
+     ]
+    },
+    {
+     "verb": "unbox",
+     "episodes": 17,
+     "examples": [
+      "unboxing_and_preparing_chair_parts",
+      "unboxing_furniture_parts"
+     ]
+    },
+    {
+     "verb": "grind",
+     "episodes": 15,
+     "examples": [
+      "grind_metal_part",
+      "grind_metal_parts"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 15,
+     "examples": [
+      "disassemble_mechanical_part",
+      "disassemble_motor_part"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 14,
+     "examples": [
+      "paint_car_part",
+      "painting_furniture_parts"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 14,
+     "examples": [
+      "dry_and_replace_stove_parts",
+      "dry_coffee_machine_parts"
+     ]
+    },
+    {
+     "verb": "scrape",
+     "episodes": 13,
+     "examples": [
+      "scraping_engine_parts",
+      "scraping_parts"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 12,
+     "examples": [
+      "unpack_and_organize_metal_parts",
+      "unpack_furniture_parts"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 11,
+     "examples": [
+      "mark_composite_part",
+      "inspect_and_mark_metal_parts"
+     ]
+    },
+    {
+     "verb": "brush",
+     "episodes": 10,
+     "examples": [
+      "brushing_metal_parts",
+      "brushing_motorcycle_parts"
+     ]
+    },
+    {
+     "verb": "scrub",
+     "episodes": 8,
+     "examples": [
+      "scrubbing_bottle_parts",
+      "scrubbing_metal_parts"
+     ]
+    },
+    {
+     "verb": "replace",
+     "episodes": 7,
+     "examples": [
+      "dry_and_replace_stove_parts",
+      "dry and replace stove parts"
+     ]
+    },
+    {
+     "verb": "file",
+     "episodes": 7,
+     "examples": [
+      "filing_metal_parts",
+      "filing_motorcycle_parts"
+     ]
+    },
+    {
+     "verb": "lubricate",
+     "episodes": 7,
+     "examples": [
+      "lubricate_engine_parts",
+      "lubricate_machine_parts"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 7,
+     "examples": [
+      "Process_laser_cut_parts",
+      "machine_operation_and_part_processing"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "bowl",
+   "episodes": 2268,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 616,
+     "examples": [
+      "prepare_yogurt_bowl",
+      "prepare_fruit_bowl"
+     ]
+    },
+    {
+     "verb": "load",
+     "episodes": 426,
+     "examples": [
+      "load_the_bowls_into_the_dish_rack",
+      "load the bowls into the dish rack"
+     ]
+    },
+    {
+     "verb": "unload",
+     "episodes": 425,
+     "examples": [
+      "unload_the_bowls_from_the_dish_rack",
+      "unload the bowls from the dish rack"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 264,
+     "examples": [
+      "clean_bowl",
+      "clean_and_pack_bowls"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 248,
+     "examples": [
+      "wash_bowl",
+      "wash bowl"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 45,
+     "examples": [
+      "packaging_bowls",
+      "package_decorative_bowls"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 41,
+     "examples": [
+      "unpack_brass_bowl",
+      "unpack_and_clean_metal_bowl"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 29,
+     "examples": [
+      "organize_metal_bowls",
+      "organize_small_metal_bowls"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 25,
+     "examples": [
+      "clean_and_pack_bowls",
+      "inspect_and_pack_bowls"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 19,
+     "examples": [
+      "Decorate_clay_bowls",
+      "clean_and_decorate_clay_bowls"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 19,
+     "examples": [
+      "wrap_bowl_in_newspaper",
+      "Wrap_bowl_in_newspaper"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 16,
+     "examples": [
+      "wash_mixing_bowl",
+      "Prepare_mixing_bowl_and_ingredients"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 12,
+     "examples": [
+      "fill_bowls_with_soup",
+      "fill_bowls_with_food"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 9,
+     "examples": [
+      "wash_and_store_bowl",
+      "store_bowl_in_fridge"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 9,
+     "examples": [
+      "wash_cutting_board_and_bowl",
+      "clean_cutting_board_and_bowl"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 9,
+     "examples": [
+      "wash_and_dry_bowl",
+      "dry_mugs_and_bowl"
+     ]
+    },
+    {
+     "verb": "wipe",
+     "episodes": 7,
+     "examples": [
+      "wiping_bowls",
+      "wiping_bowl"
+     ]
+    },
+    {
+     "verb": "rinse",
+     "episodes": 6,
+     "examples": [
+      "rinsing_bowls",
+      "rinse_bowl"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 5,
+     "examples": [
+      "assemble_sushi_bowl",
+      "assembling_bowls"
+     ]
+    },
+    {
+     "verb": "refill",
+     "episodes": 5,
+     "examples": [
+      "clean_and_refill_pet_bowls",
+      "refill_pet_water_bowl"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "soup",
+   "episodes": 2020,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 1566,
+     "examples": [
+      "prepare_soup",
+      "prepare soup"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 359,
+     "examples": [
+      "cook_soup",
+      "cook soup"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 28,
+     "examples": [
+      "serve_soup",
+      "serve_and_clean_up_soup"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 19,
+     "examples": [
+      "season_soup",
+      "season_and_stir_soup"
+     ]
+    },
+    {
+     "verb": "stir",
+     "episodes": 11,
+     "examples": [
+      "season_and_stir_soup",
+      "stir_soup"
+     ]
+    },
+    {
+     "verb": "heat",
+     "episodes": 9,
+     "examples": [
+      "heat_soup_and_weigh_food"
+     ]
+    },
+    {
+     "verb": "blend",
+     "episodes": 8,
+     "examples": [
+      "blend_soup"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 5,
+     "examples": [
+      "serve_and_clean_up_soup"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "electronics",
+   "episodes": 1905,
+   "verbs": [
+    {
+     "verb": "repair",
+     "episodes": 1373,
+     "examples": [
+      "electronics_repair",
+      "repairing_electronics"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 137,
+     "examples": [
+      "cleaning_electronics",
+      "clean_desk_and_electronics"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 78,
+     "examples": [
+      "organize_cables_and_electronics",
+      "organizing_electronics"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 57,
+     "examples": [
+      "assembling_electronics",
+      "assembling_and_packaging_electronics"
+     ]
+    },
+    {
+     "verb": "solder",
+     "episodes": 50,
+     "examples": [
+      "soldering_electronics"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 38,
+     "examples": [
+      "disassembling_electronics"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 34,
+     "examples": [
+      "packing_electronics",
+      "pack_electronics_into_boxes"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 28,
+     "examples": [
+      "packaging_electronics",
+      "assembling_and_packaging_electronics"
+     ]
+    },
+    {
+     "verb": "test",
+     "episodes": 24,
+     "examples": [
+      "testing_electronics"
+     ]
+    },
+    {
+     "verb": "desolder",
+     "episodes": 23,
+     "examples": [
+      "desoldering_electronics"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 20,
+     "examples": [
+      "inspecting_electronics"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 8,
+     "examples": [
+      "labeling_electronics"
+     ]
+    },
+    {
+     "verb": "manage",
+     "episodes": 7,
+     "examples": [
+      "manage_electronics_and_decor",
+      "manage_electronics"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "garlic",
+   "episodes": 1776,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 1333,
+     "examples": [
+      "prepare_garlic",
+      "prepare garlic"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 227,
+     "examples": [
+      "peel_garlic",
+      "peeling_garlic"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 103,
+     "examples": [
+      "chop_garlic",
+      "chopping_garlic"
+     ]
+    },
+    {
+     "verb": "sauté",
+     "episodes": 23,
+     "examples": [
+      "sauté_garlic",
+      "prepare_and_sauté_garlic"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 17,
+     "examples": [
+      "cook_garlic",
+      "cook_garlic_and_potatoes"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 13,
+     "examples": [
+      "pack_and_label_garlic",
+      "pack_garlic_into_bags"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 11,
+     "examples": [
+      "fry_garlic",
+      "fry_onions_and_garlic"
+     ]
+    },
+    {
+     "verb": "grate",
+     "episodes": 10,
+     "examples": [
+      "grate_garlic",
+      "wash_hands_and_grate_garlic"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 9,
+     "examples": [
+      "slice_garlic",
+      "slicing_garlic"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 7,
+     "examples": [
+      "pack_and_label_garlic"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "board",
+   "episodes": 1708,
+   "verbs": [
+    {
+     "verb": "cut",
+     "episodes": 374,
+     "examples": [
+      "clean_cutting_board",
+      "clean cutting board"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 317,
+     "examples": [
+      "sand_wooden_board",
+      "sand_white_board"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 262,
+     "examples": [
+      "clean_cutting_board",
+      "clean cutting board"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 132,
+     "examples": [
+      "prepare_wooden_board",
+      "prepare_and_clean_white_boards"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 95,
+     "examples": [
+      "wash_cutting_board",
+      "wash cutting board"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 77,
+     "examples": [
+      "paint_wooden_board",
+      "paint_wooden_boards"
+     ]
+    },
+    {
+     "verb": "upholster",
+     "episodes": 46,
+     "examples": [
+      "upholster_wooden_board",
+      "upholster_board_with_yellow_fabric"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 43,
+     "examples": [
+      "assemble_wooden_boards",
+      "assemble_backgammon_board"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 37,
+     "examples": [
+      "clean_and_mark_board",
+      "prepare_and_mark_wooden_boards"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 35,
+     "examples": [
+      "organize_wooden_boards_on_conveyor",
+      "clean_and_organize_cutting_boards"
+     ]
+    },
+    {
+     "verb": "plane",
+     "episodes": 33,
+     "examples": [
+      "plane_wood_board"
+     ]
+    },
+    {
+     "verb": "test",
+     "episodes": 27,
+     "examples": [
+      "testing_circuit_boards"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 26,
+     "examples": [
+      "measure_and_cut_insulation_board",
+      "measure_and_mark_board"
+     ]
+    },
+    {
+     "verb": "attach",
+     "episodes": 21,
+     "examples": [
+      "attach_wooden_board_to_piano_frame",
+      "attach_wooden_board_to_pallet"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 16,
+     "examples": [
+      "pack_wooden_board"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 15,
+     "examples": [
+      "process_wooden_boards",
+      "process_wooden_boards_with_edge_bander"
+     ]
+    },
+    {
+     "verb": "solder",
+     "episodes": 14,
+     "examples": [
+      "soldering_circuit_boards",
+      "soldering_circuit_board"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 13,
+     "examples": [
+      "stack_wooden_boards",
+      "stack_boards_on_cart"
+     ]
+    },
+    {
+     "verb": "glue",
+     "episodes": 13,
+     "examples": [
+      "cut_and_glue_foam_board",
+      "glue_and_tape_wooden_boards"
+     ]
+    },
+    {
+     "verb": "install",
+     "episodes": 12,
+     "examples": [
+      "Install_fascia_board",
+      "install_trim_board"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 11,
+     "examples": [
+      "Prepare_and_finish_wooden_board",
+      "trim_and_finish_boards"
+     ]
+    },
+    {
+     "verb": "hold",
+     "episodes": 10,
+     "examples": [
+      "hold_electric_board_and_loosen_and_tighten_screws_with_screw_driver"
+     ]
+    },
+    {
+     "verb": "drill",
+     "episodes": 10,
+     "examples": [
+      "prepare_and_drill_wooden_boards",
+      "drill_and_cut_wood_board"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 10,
+     "examples": [
+      "clean_and_trim_wooden_board",
+      "trim_and_finish_boards"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 7,
+     "examples": [
+      "inspecting_circuit_boards",
+      "organize_and_inspect_boards"
+     ]
+    },
+    {
+     "verb": "varnish",
+     "episodes": 6,
+     "examples": [
+      "varnish_wooden_board"
+     ]
+    },
+    {
+     "verb": "desolder",
+     "episodes": 5,
+     "examples": [
+      "desoldering_circuit_boards"
+     ]
+    },
+    {
+     "verb": "tape",
+     "episodes": 5,
+     "examples": [
+      "glue_and_tape_wooden_boards",
+      "marking_and_taping_boards"
+     ]
+    },
+    {
+     "verb": "move",
+     "episodes": 5,
+     "examples": [
+      "move_board",
+      "move_cutting_board"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "room",
+   "episodes": 1580,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 579,
+     "examples": [
+      "organize_room",
+      "organize room"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 503,
+     "examples": [
+      "clean_the_room",
+      "clean the room"
+     ]
+    },
+    {
+     "verb": "tidy up",
+     "episodes": 235,
+     "examples": [
+      "tidy_up_room",
+      "tidy_up_the_room"
+     ]
+    },
+    {
+     "verb": "tidy",
+     "episodes": 136,
+     "examples": [
+      "tidy_room",
+      "tidy_living_room"
+     ]
+    },
+    {
+     "verb": "vacuum",
+     "episodes": 76,
+     "examples": [
+      "vacuum_the_room",
+      "vacuum the room"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 45,
+     "examples": [
+      "clean_up_room",
+      "clean_up_living_room"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 3,
+     "examples": [
+      "prepare_room_for_vacuuming",
+      "prepare room for vacuuming"
+     ]
+    },
+    {
+     "verb": "manage",
+     "episodes": 2,
+     "examples": [
+      "manage_keg_room"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "knot",
+   "episodes": 1493,
+   "verbs": [
+    {
+     "verb": "untie",
+     "episodes": 819,
+     "examples": [
+      "untie_the_knot_of_the_plastic_bag_and_take_out_the_fruit",
+      "untie_the_knot_of_the_grocery_bags_and_take_out_the_mixed_food"
+     ]
+    },
+    {
+     "verb": "tie",
+     "episodes": 673,
+     "examples": [
+      "place_the_fake_fruits_into_the_plastic_bag_and_tie_a_complex_knot",
+      "freeform_tie_shoelaces_or_rope_knot"
+     ]
+    },
+    {
+     "verb": "string",
+     "episodes": 1,
+     "examples": [
+      "tying_string_knots"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "packet",
+   "episodes": 1424,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 704,
+     "examples": [
+      "organize small packets",
+      "organize_small_packets"
+     ]
+    },
+    {
+     "verb": "open",
+     "episodes": 134,
+     "examples": [
+      "organize_and_open_packets",
+      "organize and open packets"
+     ]
+    },
+    {
+     "verb": "scan",
+     "episodes": 128,
+     "examples": [
+      "scan_and_sort_packets",
+      "scan_packets"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 120,
+     "examples": [
+      "scan_and_sort_packets",
+      "sort_and_organize_lens_packets"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 115,
+     "examples": [
+      "pack_small_packets_into_box",
+      "Scan_and_pack_packets"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 64,
+     "examples": [
+      "fill_packets_with_liquid",
+      "filling_packets"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 58,
+     "examples": [
+      "seal_plastic_packets",
+      "sealing_packets"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 35,
+     "examples": [
+      "clean_snack_packets",
+      "clean_biscuit_packets"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 14,
+     "examples": [
+      "unpacking_and_sorting_small_packets",
+      "unpacking_small_packets"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 12,
+     "examples": [
+      "prepare_candy_packets",
+      "prepare_small_food_packets"
+     ]
+    },
+    {
+     "verb": "stock",
+     "episodes": 8,
+     "examples": [
+      "stock_spice_packets"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 6,
+     "examples": [
+      "arranging_packets",
+      "arranging_food_packets"
+     ]
+    },
+    {
+     "verb": "empty",
+     "episodes": 5,
+     "examples": [
+      "open_and_empty_packets",
+      "empty_small_packets_into_larger_bag"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "garment",
+   "episodes": 1343,
+   "verbs": [
+    {
+     "verb": "inspect",
+     "episodes": 315,
+     "examples": [
+      "inspect_and_trim_garment",
+      "inspect_and_fold_garment"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 201,
+     "examples": [
+      "fold_black_garment",
+      "inspect_and_fold_garment"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 166,
+     "examples": [
+      "iron_pink_garment",
+      "ironing_brown_garment"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 160,
+     "examples": [
+      "inspect_and_trim_garment",
+      "inspect_and_trim_garments"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 113,
+     "examples": [
+      "fold_and_pack_black_garment",
+      "pack_black_garment"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 67,
+     "examples": [
+      "prepare_and_pack_black_garment",
+      "prepare_garment_for_packing"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 64,
+     "examples": [
+      "package_and_iron_garment",
+      "package_garment"
+     ]
+    },
+    {
+     "verb": "sew",
+     "episodes": 40,
+     "examples": [
+      "sewing_garments",
+      "sewing_a_garment"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 37,
+     "examples": [
+      "organize_and_inspect_garments",
+      "organize_and_inspect_black_garments"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 29,
+     "examples": [
+      "mark_and_measure_second_garment",
+      "measure_and_mark_garment"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 28,
+     "examples": [
+      "mark_and_measure_second_garment",
+      "measure_and_mark_garment"
+     ]
+    },
+    {
+     "verb": "alter",
+     "episodes": 23,
+     "examples": [
+      "alter_garment",
+      "altering_garments"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 18,
+     "examples": [
+      "unpack_and_inspect_black_garment"
+     ]
+    },
+    {
+     "verb": "tag",
+     "episodes": 11,
+     "examples": [
+      "inspect_and_tag_garment",
+      "tagging_garments"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 10,
+     "examples": [
+      "inspect_and_repair_garment",
+      "repair_black_garment"
+     ]
+    },
+    {
+     "verb": "hand",
+     "episodes": 9,
+     "examples": [
+      "hand_wash_black_garment",
+      "hand_sewing_garments"
+     ]
+    },
+    {
+     "verb": "repack",
+     "episodes": 7,
+     "examples": [
+      "fold_and_repack_black_garment"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 7,
+     "examples": [
+      "clean_garment",
+      "cleaning_garments"
+     ]
+    },
+    {
+     "verb": "steam",
+     "episodes": 5,
+     "examples": [
+      "steam_red_garment",
+      "steam_and_bundle_garments"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 5,
+     "examples": [
+      "inspect_and_sort_purple_garments",
+      "sort_and_inspect_garments"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 5,
+     "examples": [
+      "process_black_garments",
+      "process_garments"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "batter",
+   "episodes": 1251,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 1115,
+     "examples": [
+      "prepare_batter",
+      "prepare_cake_batter"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 48,
+     "examples": [
+      "mixing_batter",
+      "mix_batter"
+     ]
+    },
+    {
+     "verb": "pour",
+     "episodes": 20,
+     "examples": [
+      "pour_batter_into_tray",
+      "mix_and_pour_batter"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 19,
+     "examples": [
+      "cook_batter_in_pot"
+     ]
+    },
+    {
+     "verb": "portion",
+     "episodes": 12,
+     "examples": [
+      "portion_batter",
+      "portion_batter_into_tin"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 11,
+     "examples": [
+      "transfer_batter_to_pan",
+      "transfer_batter_to_dish"
+     ]
+    },
+    {
+     "verb": "pipe",
+     "episodes": 9,
+     "examples": [
+      "pipe_batter_onto_tray",
+      "pipe_purple_batter"
+     ]
+    },
+    {
+     "verb": "stir",
+     "episodes": 6,
+     "examples": [
+      "stirring_batter"
+     ]
+    },
+    {
+     "verb": "blend",
+     "episodes": 5,
+     "examples": [
+      "blend_batter"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "toast",
+   "episodes": 1205,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 1198,
+     "examples": [
+      "prepare_toast",
+      "prepare toast"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 3,
+     "examples": [
+      "cook_eggs_and_toast",
+      "cook_toast"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 2,
+     "examples": [
+      "make_tea_and_toast"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 2,
+     "examples": [
+      "serve_toast"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "herb",
+   "episodes": 1190,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 959,
+     "examples": [
+      "prepare_herbs",
+      "prepare herbs"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 55,
+     "examples": [
+      "sorting_herbs",
+      "sort_and_clean_dried_herbs"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 37,
+     "examples": [
+      "chop_herbs",
+      "chop_green_herbs"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 36,
+     "examples": [
+      "package_dried_herbs",
+      "prepare_and_package_herbs"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 28,
+     "examples": [
+      "sort_and_clean_dried_herbs",
+      "clean_and_sort_dried_herbs"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 17,
+     "examples": [
+      "wash_and_dry_herbs",
+      "wash_and_prepare_herbs"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 13,
+     "examples": [
+      "prepare_and_store_herbs",
+      "clean_and_store_herbs"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 13,
+     "examples": [
+      "add_condiments_and_herbs",
+      "add_herbs_to_pan"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 10,
+     "examples": [
+      "wash_and_dry_herbs"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "mushroom",
+   "episodes": 1128,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 722,
+     "examples": [
+      "prepare_mushrooms",
+      "prepare mushrooms"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 176,
+     "examples": [
+      "cook_mushrooms",
+      "cook mushrooms"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 66,
+     "examples": [
+      "wash_mushrooms",
+      "wash mushrooms"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 50,
+     "examples": [
+      "cleaning_mushrooms",
+      "clean_mushrooms"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 36,
+     "examples": [
+      "slice_mushrooms",
+      "peel_and_slice_mushrooms"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 16,
+     "examples": [
+      "peel_and_slice_mushrooms",
+      "peel_mushrooms"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 10,
+     "examples": [
+      "season_mushrooms"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 10,
+     "examples": [
+      "cleaning_and_packaging_mushrooms",
+      "package_mushrooms"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 8,
+     "examples": [
+      "clean_and_chop_mushrooms",
+      "chop_mushrooms"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 7,
+     "examples": [
+      "process_cooked_mushrooms"
+     ]
+    },
+    {
+     "verb": "roll",
+     "episodes": 6,
+     "examples": [
+      "roll_enoki_mushrooms_in_meat_slices"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "appliance",
+   "episodes": 1107,
+   "verbs": [
+    {
+     "verb": "repair",
+     "episodes": 1019,
+     "examples": [
+      "appliance_repair",
+      "repairing_appliances"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 47,
+     "examples": [
+      "clean_kitchen_appliances",
+      "clean_kitchen_counter_and_appliances"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 10,
+     "examples": [
+      "Assemble_kitchen_appliance",
+      "assemble_kitchen_appliance"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 8,
+     "examples": [
+      "disassembling_appliances",
+      "clean_and_disassemble_appliance"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 5,
+     "examples": [
+      "pack_kitchen_appliance"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 4,
+     "examples": [
+      "unpack_kitchen_appliance",
+      "unpack_and_inspect_kitchen_appliance"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 3,
+     "examples": [
+      "organize_kitchen_appliances"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 3,
+     "examples": [
+      "put away kitchen appliances",
+      "put_away_kitchen_appliances"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "photo",
+   "episodes": 1026,
+   "verbs": [
+    {
+     "verb": "put",
+     "episodes": 737,
+     "examples": [
+      "put the photo into the frame",
+      "put_the_photo_into_the_frame"
+     ]
+    },
+    {
+     "verb": "take",
+     "episodes": 240,
+     "examples": [
+      "take_the_photo_out_of_the_frame",
+      "take the photo out of the frame"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 21,
+     "examples": [
+      "cut_and_fold_photos"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 21,
+     "examples": [
+      "cut_and_fold_photos"
+     ]
+    },
+    {
+     "verb": "mount",
+     "episodes": 3,
+     "examples": [
+      "mount_photo_to_wood_board"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 3,
+     "examples": [
+      "prepare_photo_for_mounting"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 1,
+     "examples": [
+      "mark_folded_photos"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "frame",
+   "episodes": 1011,
+   "verbs": [
+    {
+     "verb": "assemble",
+     "episodes": 445,
+     "examples": [
+      "assemble_wooden_frame",
+      "assemble_bed_frame"
+     ]
+    },
+    {
+     "verb": "upholster",
+     "episodes": 97,
+     "examples": [
+      "upholster_sofa_frame",
+      "upholster_furniture_frame"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 76,
+     "examples": [
+      "Prepare_and_upholster_furniture_frame",
+      "prepare_wooden_frame"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 76,
+     "examples": [
+      "clean_and_sand_metal_frame",
+      "cleaning_frames"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 59,
+     "examples": [
+      "clean_and_sand_metal_frame",
+      "sand_metal_frame"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 42,
+     "examples": [
+      "wrap_bicycle_frame",
+      "wrap_bicycle_frame_with_bubble_wrap"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 33,
+     "examples": [
+      "repair_door_frame",
+      "repair_window_screen_frame"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 26,
+     "examples": [
+      "organize_art_prints_and_frames",
+      "clean_and_organize_photo_frames"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 22,
+     "examples": [
+      "paint_metal_frame",
+      "paint_bike_frame"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 17,
+     "examples": [
+      "mark_and_tape_frame",
+      "Mark_and_prepare_sofa_frame"
+     ]
+    },
+    {
+     "verb": "weave",
+     "episodes": 16,
+     "examples": [
+      "assemble_weaving_frame"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 12,
+     "examples": [
+      "unpack_and_prepare_frames",
+      "unpack_picture_frames"
+     ]
+    },
+    {
+     "verb": "tape",
+     "episodes": 9,
+     "examples": [
+      "mark_and_tape_frame",
+      "tape_and_mark_frame"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 8,
+     "examples": [
+      "package_bicycle_frame"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 8,
+     "examples": [
+      "Assemble_and_finish_wooden_frame",
+      "finish_wooden_frame"
+     ]
+    },
+    {
+     "verb": "grind",
+     "episodes": 8,
+     "examples": [
+      "grind_metal_frame",
+      "grind_and_inspect_wooden_frame"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 8,
+     "examples": [
+      "grind_and_inspect_wooden_frame",
+      "inspect_door_frame"
+     ]
+    },
+    {
+     "verb": "unbox",
+     "episodes": 7,
+     "examples": [
+      "unboxing_and_preparing_toilet_frame"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 6,
+     "examples": [
+      "disassemble_bed_frame",
+      "disassemble_monitor_panel_frame"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 6,
+     "examples": [
+      "measure_and_mark_frame",
+      "mark_and_measure_wooden_frame"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "cabbage",
+   "episodes": 974,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 673,
+     "examples": [
+      "prepare_cabbage",
+      "prepare cabbage"
+     ]
+    },
+    {
+     "verb": "shred",
+     "episodes": 93,
+     "examples": [
+      "shred_cabbage",
+      "shredding_cabbage"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 68,
+     "examples": [
+      "wrap_cabbage_in_plastic_film",
+      "wrap_chinese_cabbage"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 57,
+     "examples": [
+      "cook_red_cabbage",
+      "cook red cabbage"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 15,
+     "examples": [
+      "cut_cabbage",
+      "cutting_cabbage"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 10,
+     "examples": [
+      "mix_shredded_cabbage"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 10,
+     "examples": [
+      "season_cabbage_and_meat",
+      "season_cabbage"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 9,
+     "examples": [
+      "wash_cabbage",
+      "wash_red_cabbage"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 9,
+     "examples": [
+      "process_cabbages",
+      "process_cabbage_with_machine"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 8,
+     "examples": [
+      "trim_and_sort_cabbages"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 8,
+     "examples": [
+      "trim_and_sort_cabbages"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 7,
+     "examples": [
+      "chop_cabbage",
+      "chopping_cabbage"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "roll",
+   "episodes": 946,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 807,
+     "examples": [
+      "prepare_spring_rolls",
+      "prepare spring rolls"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 43,
+     "examples": [
+      "making_spring_rolls",
+      "make_shrimp_tempura_roll"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 21,
+     "examples": [
+      "fry_spring_rolls",
+      "prepare_and_fry_spring_rolls"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 18,
+     "examples": [
+      "wrap_and_seal_fabric_rolls",
+      "wrap_brown_roll_in_plastic"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 15,
+     "examples": [
+      "assemble_spring_rolls",
+      "assemble_spring_roll"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 8,
+     "examples": [
+      "prepare_and_pack_bread_rolls",
+      "pack_white_rolls"
+     ]
+    },
+    {
+     "verb": "roll",
+     "episodes": 4,
+     "examples": [
+      "roll_spring_rolls"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 4,
+     "examples": [
+      "wrap_and_seal_fabric_rolls"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "nut",
+   "episodes": 866,
+   "verbs": [
+    {
+     "verb": "sort",
+     "episodes": 439,
+     "examples": [
+      "sort_the_screws_and_nuts_into_containers",
+      "sort_screws_and_nuts"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 134,
+     "examples": [
+      "packaging_nuts",
+      "package_grains_and_nuts"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 117,
+     "examples": [
+      "pack_nuts_into_small_cups",
+      "weigh_and_pack_nuts"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 38,
+     "examples": [
+      "prepare_nuts",
+      "prepare_plantain_and_nuts"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 35,
+     "examples": [
+      "peeling_nuts",
+      "crack_and_peel_nuts"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 27,
+     "examples": [
+      "weigh_and_pack_nuts"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 15,
+     "examples": [
+      "assembling_screws_and_nuts",
+      "assembling_bolts_and_nuts"
+     ]
+    },
+    {
+     "verb": "crack",
+     "episodes": 13,
+     "examples": [
+      "crack_and_peel_nuts",
+      "crack_nuts"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 10,
+     "examples": [
+      "sorting_and_cleaning_nuts",
+      "clean_bolts_and_nuts"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 7,
+     "examples": [
+      "bagging_nuts"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 7,
+     "examples": [
+      "chop_nuts",
+      "chopping_nuts"
+     ]
+    },
+    {
+     "verb": "open",
+     "episodes": 5,
+     "examples": [
+      "open_and_sort_packaged_nuts"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "block",
+   "episodes": 810,
+   "verbs": [
+    {
+     "verb": "sand",
+     "episodes": 185,
+     "examples": [
+      "sand_blue_block",
+      "sand_wooden_blocks"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 173,
+     "examples": [
+      "pack_wooden_blocks",
+      "pack_wooden_blocks_into_boxes"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 115,
+     "examples": [
+      "package_wooden_blocks",
+      "packaging_wooden_blocks"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 100,
+     "examples": [
+      "assemble_toy_blocks",
+      "assembling_toy_blocks"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 44,
+     "examples": [
+      "organize_toy_blocks",
+      "organize_building_blocks"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 30,
+     "examples": [
+      "stack_wooden_blocks",
+      "stack_wooden_blocks_into_tower"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 25,
+     "examples": [
+      "process_manufactured_blocks"
+     ]
+    },
+    {
+     "verb": "tie",
+     "episodes": 23,
+     "examples": [
+      "tie_wooden_blocks",
+      "tie wooden blocks"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 13,
+     "examples": [
+      "slice_cheese_blocks",
+      "slicing_blocks"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 12,
+     "examples": [
+      "arrange_wooden_blocks_in_a_line",
+      "arranging_wood_blocks"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 11,
+     "examples": [
+      "prepare_and_sand_foam_block",
+      "prepare_cheese_block"
+     ]
+    },
+    {
+     "verb": "build",
+     "episodes": 9,
+     "examples": [
+      "organize_building_blocks"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 9,
+     "examples": [
+      "Trim_paper_blocks"
+     ]
+    },
+    {
+     "verb": "install",
+     "episodes": 8,
+     "examples": [
+      "install_wooden_blocks",
+      "install_wooden_blocks_on_wall"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 7,
+     "examples": [
+      "decorate_wooden_block",
+      "Decorate_wooden_block"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 6,
+     "examples": [
+      "unpack_and_stack_wooden_blocks",
+      "unpack_wooden_blocks"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 6,
+     "examples": [
+      "clean_blue_blocks",
+      "clean_blue_block"
+     ]
+    },
+    {
+     "verb": "shape",
+     "episodes": 6,
+     "examples": [
+      "sand_and_shape_block",
+      "sand_and_shape_blue_block"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 6,
+     "examples": [
+      "wrap_wooden_block_in_plastic",
+      "wrap_wooden_blocks_with_ribbon"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 5,
+     "examples": [
+      "disassemble_wooden_block",
+      "disassemble_engine_block"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "equipment",
+   "episodes": 791,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 419,
+     "examples": [
+      "organize_the_chemistry_lab_equipment",
+      "disassemble_and_organize_music_equipment"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 191,
+     "examples": [
+      "clean_kitchen_equipment",
+      "clean kitchen equipment"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 57,
+     "examples": [
+      "wash_kitchen_equipment",
+      "wash kitchen equipment"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 26,
+     "examples": [
+      "disassemble_and_organize_music_equipment"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 21,
+     "examples": [
+      "prepare_ingredients_and_equipment",
+      "prepare_cooking_equipment"
+     ]
+    },
+    {
+     "verb": "interact",
+     "episodes": 15,
+     "examples": [
+      "interact_with_colleagues_and_equipment"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 9,
+     "examples": [
+      "prepare_cooking_equipment",
+      "clean_cooking_equipment"
+     ]
+    },
+    {
+     "verb": "put away",
+     "episodes": 5,
+     "examples": [
+      "put_away_laundry_equipment",
+      "put away laundry equipment"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "knife",
+   "episodes": 738,
+   "verbs": [
+    {
+     "verb": "sharpen",
+     "episodes": 625,
+     "examples": [
+      "sharpening_knives",
+      "sharpen_knife"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 39,
+     "examples": [
+      "clean_knife",
+      "cleaning_knives"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 22,
+     "examples": [
+      "wash_knife",
+      "wash_kitchen_knives"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 19,
+     "examples": [
+      "sort plastic knives",
+      "sort_plastic_knives"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 15,
+     "examples": [
+      "wash_cutting_board_and_knife",
+      "clean_cutting_board_and_knife"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 6,
+     "examples": [
+      "package_plastic_knives"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 4,
+     "examples": [
+      "organizing_knives",
+      "organize_knives"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 4,
+     "examples": [
+      "prepare_knife_and_flask",
+      "clean_and_prepare_putty_knife"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "sweater",
+   "episodes": 713,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 295,
+     "examples": [
+      "fold_and_pack_sweater",
+      "inspect_and_fold_sweater"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 146,
+     "examples": [
+      "fold_and_pack_sweater",
+      "fold and pack sweater"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 96,
+     "examples": [
+      "iron_and_fold_sweater",
+      "iron and fold sweater"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 59,
+     "examples": [
+      "inspect_and_fold_sweater",
+      "inspect_and_tag_sweater"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 46,
+     "examples": [
+      "prepare_fifteenth_grey_sweater",
+      "prepare_fifth_grey_sweater"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 41,
+     "examples": [
+      "package_grey_sweater",
+      "package_a_sweater"
+     ]
+    },
+    {
+     "verb": "tag",
+     "episodes": 13,
+     "examples": [
+      "inspect_and_tag_sweater"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 6,
+     "examples": [
+      "clean_black_sweater_with_lint_roller",
+      "clean_sweater_with_lint_roller"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 5,
+     "examples": [
+      "organize_and_pack_sweaters"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pouch",
+   "episodes": 652,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 342,
+     "examples": [
+      "prepare_sterilization_pouches",
+      "prepare sterilization pouches"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 101,
+     "examples": [
+      "seal_sterilization_pouches",
+      "seal_medical_pouches"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 55,
+     "examples": [
+      "fill_silver_pouch_with_rice",
+      "fill_silver_pouch_with_white_flakes"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 43,
+     "examples": [
+      "organize_and_pack_small_pouches",
+      "organize_sterilization_pouches"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 34,
+     "examples": [
+      "organize_and_pack_small_pouches",
+      "pack_small_pouches_into_box"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 21,
+     "examples": [
+      "packaging_pouches",
+      "prepare_packaging_pouch"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 18,
+     "examples": [
+      "cut_sterilization_pouches"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 9,
+     "examples": [
+      "decorate_fifth_gift_pouch",
+      "decorate_fourth_gift_pouch"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 8,
+     "examples": [
+      "assemble_leather_pouch",
+      "assemble_decorative_pouch"
+     ]
+    },
+    {
+     "verb": "zip",
+     "episodes": 5,
+     "examples": [
+      "zipping_pouch"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "omelette",
+   "episodes": 650,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 422,
+     "examples": [
+      "prepare_omelette",
+      "prepare omelette"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 219,
+     "examples": [
+      "cook_omelette",
+      "cook omelette"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 7,
+     "examples": [
+      "serve_omelette"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 2,
+     "examples": [
+      "finish_omelette"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "hoodie",
+   "episodes": 634,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 600,
+     "examples": [
+      "fold_black_hoodie",
+      "fold black hoodie"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 10,
+     "examples": [
+      "iron_hoodie",
+      "iron_brown_hoodie"
+     ]
+    },
+    {
+     "verb": "unfold",
+     "episodes": 9,
+     "examples": [
+      "unfold_and_fold_black_hoodie"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 8,
+     "examples": [
+      "fold_and_pack_black_hoodie",
+      "fold_and_pack_green_hoodie"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 4,
+     "examples": [
+      "inspect_and_fold_black_hoodie"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 3,
+     "examples": [
+      "package_second_black_hoodie"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "ring",
+   "episodes": 600,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 232,
+     "examples": [
+      "prepare_dough_rings",
+      "Prepare_and_coat_dough_rings"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 90,
+     "examples": [
+      "inspect_and_pack_plastic_rings",
+      "inspect_and_stack_plastic_rings"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 70,
+     "examples": [
+      "inspect_and_pack_plastic_rings",
+      "pack_colorful_rings_into_plastic_bags"
+     ]
+    },
+    {
+     "verb": "coat",
+     "episodes": 39,
+     "examples": [
+      "Prepare_and_coat_dough_rings",
+      "Coat_dough_rings"
+     ]
+    },
+    {
+     "verb": "shape",
+     "episodes": 37,
+     "examples": [
+      "shaping_dough_rings",
+      "Shape_dough_rings"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 22,
+     "examples": [
+      "organize_small_metal_rings",
+      "organize_plastic_rings"
+     ]
+    },
+    {
+     "verb": "stack",
+     "episodes": 19,
+     "examples": [
+      "inspect_and_stack_plastic_rings"
+     ]
+    },
+    {
+     "verb": "form",
+     "episodes": 17,
+     "examples": [
+      "forming_dough_rings"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 15,
+     "examples": [
+      "sorting_metal_rings",
+      "sorting_rings"
+     ]
+    },
+    {
+     "verb": "file",
+     "episodes": 11,
+     "examples": [
+      "filing_rings",
+      "filing_metal_rings"
+     ]
+    },
+    {
+     "verb": "polish",
+     "episodes": 7,
+     "examples": [
+      "polishing_rings"
+     ]
+    },
+    {
+     "verb": "attach",
+     "episodes": 7,
+     "examples": [
+      "attaching_keychain_rings",
+      "attaching_rings"
+     ]
+    },
+    {
+     "verb": "seal",
+     "episodes": 6,
+     "examples": [
+      "prepare_sealing_rings"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 6,
+     "examples": [
+      "inspect_and_clean_metal_rings",
+      "clean_and_organize_metal_rings"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "lentil",
+   "episodes": 584,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 330,
+     "examples": [
+      "prepare_lentils",
+      "prepare lentils"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 78,
+     "examples": [
+      "sort_lentils",
+      "sorting_lentils"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 45,
+     "examples": [
+      "wash_lentils",
+      "wash lentils"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 30,
+     "examples": [
+      "pack_lentils_into_plastic_bags",
+      "pack_orange_lentils_into_bags"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 22,
+     "examples": [
+      "transfer lentils to container",
+      "transfer_lentils_to_container"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 20,
+     "examples": [
+      "cook_lentils_on_stove",
+      "cook_red_lentils"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 19,
+     "examples": [
+      "package_yellow_lentils",
+      "package_lentils_into_containers"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 18,
+     "examples": [
+      "clean_lentils",
+      "clean_and_sort_lentils"
+     ]
+    },
+    {
+     "verb": "drain",
+     "episodes": 5,
+     "examples": [
+      "drain_and_rinse_lentils",
+      "wash_and_drain_lentils"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "zipper",
+   "episodes": 577,
+   "verbs": [
+    {
+     "verb": "seal",
+     "episodes": 572,
+     "examples": [
+      "place_the_food_in_the_zip_top_bag_and_seal_the_zipper"
+     ]
+    },
+    {
+     "verb": "sew",
+     "episodes": 4,
+     "examples": [
+      "sewing_a_zipper",
+      "sewing_zipper_to_fabric"
+     ]
+    },
+    {
+     "verb": "close",
+     "episodes": 1,
+     "examples": [
+      "close_zipper"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "green",
+   "episodes": 565,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 350,
+     "examples": [
+      "prepare_greens",
+      "prepare_leafy_greens"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 104,
+     "examples": [
+      "wash_and_prepare_greens",
+      "wash_and_prepare_beet_greens"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 23,
+     "examples": [
+      "prepare_and_store_greens",
+      "store_greens"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 15,
+     "examples": [
+      "wash_and_trim_greens"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 14,
+     "examples": [
+      "organize_greens",
+      "organize_wrapped_greens_in_container"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 13,
+     "examples": [
+      "package_greens"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 11,
+     "examples": [
+      "cook_greens"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 9,
+     "examples": [
+      "prepare_and_wrap_greens"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 6,
+     "examples": [
+      "wash_and_dry_greens"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 5,
+     "examples": [
+      "clean_greens"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "smoothie",
+   "episodes": 554,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 497,
+     "examples": [
+      "prepare_smoothie",
+      "prepare smoothie"
+     ]
+    },
+    {
+     "verb": "blend",
+     "episodes": 13,
+     "examples": [
+      "blend_smoothie"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 13,
+     "examples": [
+      "prepare_and_store_smoothie"
+     ]
+    },
+    {
+     "verb": "strain",
+     "episodes": 7,
+     "examples": [
+      "strain_and_mix_smoothie"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 7,
+     "examples": [
+      "strain_and_mix_smoothie"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 7,
+     "examples": [
+      "serve_smoothie",
+      "prepare_and_serve_smoothie"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 6,
+     "examples": [
+      "clean_up_and_prepare_smoothie"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 4,
+     "examples": [
+      "make_smoothie"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pizza",
+   "episodes": 529,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 436,
+     "examples": [
+      "prepare_pizza",
+      "prepare pizza"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 20,
+     "examples": [
+      "assemble_mini_pizzas",
+      "assemble_pizza"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 18,
+     "examples": [
+      "cut_pizza",
+      "prepare_and_cut_pizza"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 13,
+     "examples": [
+      "serve_pizza",
+      "cut_and_serve_pizza"
+     ]
+    },
+    {
+     "verb": "bake",
+     "episodes": 10,
+     "examples": [
+      "prepare_and_bake_pizzas",
+      "prepare_and_bake_pizza"
+     ]
+    },
+    {
+     "verb": "remove",
+     "episodes": 9,
+     "examples": [
+      "remove_pizza_from_oven",
+      "remove pizza from oven"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 4,
+     "examples": [
+      "season_and_cut_cooked_pizza"
+     ]
+    },
+    {
+     "verb": "heat",
+     "episodes": 4,
+     "examples": [
+      "prepare_and_heat_pizza",
+      "heat_pizza_in_air_fryer"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "edge",
+   "episodes": 521,
+   "verbs": [
+    {
+     "verb": "sand",
+     "episodes": 167,
+     "examples": [
+      "sand_leather_edges",
+      "sand_and_dye_leather_edges"
+     ]
+    },
+    {
+     "verb": "burnish",
+     "episodes": 111,
+     "examples": [
+      "burnish_leather_edges",
+      "burnish_leather_edge"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 54,
+     "examples": [
+      "trimming_fabric_edges",
+      "trim_fabric_edges"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 39,
+     "examples": [
+      "finish_wood_panel_edges",
+      "sand_and_finish_cabinet_edges"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 23,
+     "examples": [
+      "sand_and_clean_cabinet_edges",
+      "clean_and_finish_cabinet_edges"
+     ]
+    },
+    {
+     "verb": "shave",
+     "episodes": 21,
+     "examples": [
+      "shave_the_edge_of_the_wooden_board"
+     ]
+    },
+    {
+     "verb": "smooth",
+     "episodes": 20,
+     "examples": [
+      "smooth_table_edge"
+     ]
+    },
+    {
+     "verb": "dye",
+     "episodes": 20,
+     "examples": [
+      "sand_and_dye_leather_edges",
+      "dye_leather_bag_edges"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 17,
+     "examples": [
+      "paint_the_edge_of_the_wooden_board",
+      "paint_leather_edges"
+     ]
+    },
+    {
+     "verb": "bevel",
+     "episodes": 8,
+     "examples": [
+      "sand_and_bevel_leather_edges",
+      "Bevel_and_burnish_leather_belt_edges"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 6,
+     "examples": [
+      "iron_board_edge",
+      "iron_blue_fabric_edges"
+     ]
+    },
+    {
+     "verb": "grind",
+     "episodes": 6,
+     "examples": [
+      "grind_stone_edge",
+      "grind_and_polish_stone_edge"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 6,
+     "examples": [
+      "repair_car_roof_edge",
+      "repair_door_edge"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "accessory",
+   "episodes": 501,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 324,
+     "examples": [
+      "organize_hair_accessories",
+      "organize_jewelry_and_accessories"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 49,
+     "examples": [
+      "packaging_accessories",
+      "package_hair_accessories"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 36,
+     "examples": [
+      "clean_fish_bowl_and_accessories",
+      "clean_bird_cage_accessories"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 28,
+     "examples": [
+      "pack_camera_accessories",
+      "pack_hair_accessories_into_gift_bags"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 17,
+     "examples": [
+      "unpack_clothes_and_accessories",
+      "unpack_bicycle_accessories"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 9,
+     "examples": [
+      "assembling_accessories",
+      "Assemble_hair_accessories"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 8,
+     "examples": [
+      "sorting_accessories",
+      "sorting_garment_accessories"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 6,
+     "examples": [
+      "sand_wooden_hair_accessories"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 5,
+     "examples": [
+      "wash_oven_accessories"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "stew",
+   "episodes": 480,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 329,
+     "examples": [
+      "prepare_chicken_stew",
+      "prepare_stew"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 124,
+     "examples": [
+      "cook_stew",
+      "cook stew"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 11,
+     "examples": [
+      "serve_chicken_stew",
+      "serve_stew"
+     ]
+    },
+    {
+     "verb": "stir",
+     "episodes": 8,
+     "examples": [
+      "prepare_flatbread_and_stir_stew",
+      "season_and_stir_stew"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 4,
+     "examples": [
+      "season_the_stew",
+      "season_and_stir_stew"
+     ]
+    },
+    {
+     "verb": "finish",
+     "episodes": 3,
+     "examples": [
+      "finish_stew",
+      "finish_chicken_stew"
+     ]
+    },
+    {
+     "verb": "check",
+     "episodes": 1,
+     "examples": [
+      "check_stew"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "refrigerator",
+   "episodes": 463,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 253,
+     "examples": [
+      "organize_refrigerator",
+      "organize refrigerator"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 133,
+     "examples": [
+      "clean_refrigerator",
+      "clean refrigerator"
+     ]
+    },
+    {
+     "verb": "restock",
+     "episodes": 57,
+     "examples": [
+      "restock_refrigerator",
+      "restock_refrigerator_with_water_bottles"
+     ]
+    },
+    {
+     "verb": "clean out",
+     "episodes": 8,
+     "examples": [
+      "clean_out_refrigerator"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 8,
+     "examples": [
+      "decorate_refrigerator_with_magnets"
+     ]
+    },
+    {
+     "verb": "empty",
+     "episodes": 3,
+     "examples": [
+      "emptying_refrigerator",
+      "empty_refrigerator"
+     ]
+    },
+    {
+     "verb": "wipe",
+     "episodes": 1,
+     "examples": [
+      "wiping_refrigerators"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pipe",
+   "episodes": 443,
+   "verbs": [
+    {
+     "verb": "install",
+     "episodes": 121,
+     "examples": [
+      "install_plumbing_pipes",
+      "assemble_and_install_plumbing_pipes"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 101,
+     "examples": [
+      "cut_white_pipes",
+      "cut_plastic_pipes"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 42,
+     "examples": [
+      "assemble_and_install_plumbing_pipes",
+      "assemble_pvc_pipes"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 39,
+     "examples": [
+      "measure_and_cut_plastic_pipes",
+      "Measure_and_cut_PVC_pipes"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 32,
+     "examples": [
+      "prepare_copper_pipes",
+      "prepare_copper_pipe_for_installation"
+     ]
+    },
+    {
+     "verb": "wipe",
+     "episodes": 31,
+     "examples": [
+      "wipe_pvc_pipe"
+     ]
+    },
+    {
+     "verb": "weld",
+     "episodes": 24,
+     "examples": [
+      "weld_plastic_pipes",
+      "cut_and_weld_plastic_pipes"
+     ]
+    },
+    {
+     "verb": "paint",
+     "episodes": 14,
+     "examples": [
+      "paint_pipe_with_paintbrush_dipping_and_holding_cup",
+      "paint_pvc_pipe_with_paintbrush"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 11,
+     "examples": [
+      "sand_and_clean_wooden_pipe",
+      "sanding_pipes"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 7,
+     "examples": [
+      "cut_and_trim_pipes"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 6,
+     "examples": [
+      "sand_and_clean_wooden_pipe",
+      "cleaning_pipes"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "closet",
+   "episodes": 422,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 421,
+     "examples": [
+      "organize_closet",
+      "organize closet"
+     ]
+    },
+    {
+     "verb": "dust",
+     "episodes": 1,
+     "examples": [
+      "dusting_furniture_and_closet"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "ginger",
+   "episodes": 420,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 265,
+     "examples": [
+      "prepare_ginger",
+      "prepare_ginger_and_garlic"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 85,
+     "examples": [
+      "peel_ginger",
+      "peel_and_cut_ginger"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 39,
+     "examples": [
+      "cut_ginger",
+      "peel_and_cut_ginger"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 22,
+     "examples": [
+      "chop_ginger",
+      "peel_and_chop_ginger"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 3,
+     "examples": [
+      "pack_ginger_in_mesh_bags"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 2,
+     "examples": [
+      "clean_floor_and_store_ginger"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 2,
+     "examples": [
+      "slicing_ginger"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 1,
+     "examples": [
+      "cook_chili_and_ginger"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "fish",
+   "episodes": 391,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 270,
+     "examples": [
+      "prepare_fish",
+      "prepare_fish_for_cooking"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 47,
+     "examples": [
+      "cook_fish_and_prepare_tomatoes",
+      "cook_fish_on_stove"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 27,
+     "examples": [
+      "fry_fish",
+      "prepare_and_fry_fish"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 17,
+     "examples": [
+      "clean_fish",
+      "clean_and_prepare_fish"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 14,
+     "examples": [
+      "wash_fish",
+      "wash_fish_in_pot"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 7,
+     "examples": [
+      "clean_and_season_fish",
+      "season_fish"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 4,
+     "examples": [
+      "serve_baked_fish",
+      "prepare_and_serve_fish"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 2,
+     "examples": [
+      "cut_fish"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "plum",
+   "episodes": 382,
+   "verbs": [
+    {
+     "verb": "pack",
+     "episodes": 259,
+     "examples": [
+      "pack_green_plums",
+      "pack_green_plums_into_containers"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 49,
+     "examples": [
+      "package_green_plums_into_containers",
+      "package_plums_into_containers"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 36,
+     "examples": [
+      "pack_and_weigh_plums",
+      "weigh_and_pack_green_plums"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 20,
+     "examples": [
+      "sort_and_pack_green_plums",
+      "sort_green_plums"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 9,
+     "examples": [
+      "peel_and_pit_plums"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 6,
+     "examples": [
+      "pack_and_label_green_plums",
+      "label_and_sort_green_plums"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 3,
+     "examples": [
+      "prepare_green_plums_for_packaging",
+      "prepare_plums_for_packaging"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "can",
+   "episodes": 371,
+   "verbs": [
+    {
+     "verb": "label",
+     "episodes": 98,
+     "examples": [
+      "labeling_cans",
+      "label_and_pack_cans"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 91,
+     "examples": [
+      "fill_cans_with_food",
+      "fill cans with food"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 46,
+     "examples": [
+      "label_and_organize_cans",
+      "organize_cans_in_drawer"
+     ]
+    },
+    {
+     "verb": "restock",
+     "episodes": 34,
+     "examples": [
+      "restock_soda_cans",
+      "restock_blue_cans"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 23,
+     "examples": [
+      "fill_and_weigh_cans"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 22,
+     "examples": [
+      "label_and_pack_cans"
+     ]
+    },
+    {
+     "verb": "open",
+     "episodes": 16,
+     "examples": [
+      "open_cans",
+      "open_tin_can"
+     ]
+    },
+    {
+     "verb": "decorate",
+     "episodes": 12,
+     "examples": [
+      "decorate_a_metal_can",
+      "Decorate_a_metal_can"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 7,
+     "examples": [
+      "cleaning_cans",
+      "clean_can"
+     ]
+    },
+    {
+     "verb": "water",
+     "episodes": 5,
+     "examples": [
+      "wash_watering_can",
+      "fill_watering_can"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "spice",
+   "episodes": 362,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 120,
+     "examples": [
+      "prepare_spices",
+      "prepare_milk_and_spices"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 76,
+     "examples": [
+      "package_spices",
+      "packaging_spices"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 67,
+     "examples": [
+      "add_spices_to_pot",
+      "add_oil_and_spices_to_pot"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 34,
+     "examples": [
+      "organize_spices",
+      "clean_kitchen_and_organize_spices"
+     ]
+    },
+    {
+     "verb": "grind",
+     "episodes": 20,
+     "examples": [
+      "grinding_spices",
+      "grind_spices"
+     ]
+    },
+    {
+     "verb": "sauté",
+     "episodes": 11,
+     "examples": [
+      "sauté spices and onions",
+      "sauté_spices_and_onions"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 7,
+     "examples": [
+      "prepare_cooking_oil_and_spices",
+      "cook_spices_and_vegetables"
+     ]
+    },
+    {
+     "verb": "retrieve",
+     "episodes": 7,
+     "examples": [
+      "retrieve_spices_and_ingredients",
+      "retrieve_spices_from_cabinet"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pad",
+   "episodes": 350,
+   "verbs": [
+    {
+     "verb": "package",
+     "episodes": 154,
+     "examples": [
+      "package_silicone_breast_pads",
+      "package_silicone_bra_pads"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 83,
+     "examples": [
+      "pack_adhesive_bra_pads",
+      "pack_cotton_pads_and_swabs_into_boxes"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 35,
+     "examples": [
+      "prepare_bra_pads_for_packaging",
+      "Prepare_gauze_pads"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 27,
+     "examples": [
+      "clean_mop_pad",
+      "clean_polishing_pad"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 20,
+     "examples": [
+      "fold_gauze_pads"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 13,
+     "examples": [
+      "organize_bra_pads",
+      "organize_cleaning_pads"
+     ]
+    },
+    {
+     "verb": "polish",
+     "episodes": 12,
+     "examples": [
+      "clean_polishing_pad",
+      "clean_polishing_pads"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 5,
+     "examples": [
+      "unpack_bra_pads"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "dress",
+   "episodes": 316,
+   "verbs": [
+    {
+     "verb": "iron",
+     "episodes": 227,
+     "examples": [
+      "iron_the_dress",
+      "ironing_a_dress"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 40,
+     "examples": [
+      "fold_yellow_dress",
+      "fold_floral_dress"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 11,
+     "examples": [
+      "iron_and_inspect_dress",
+      "inspect_and_prepare_pink_dress"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 10,
+     "examples": [
+      "iron_and_organize_dresses",
+      "organize_dresses_on_rack"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 8,
+     "examples": [
+      "iron_and_pack_dress"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 8,
+     "examples": [
+      "prepare_white_dress_for_sewing",
+      "prepare_pink_dress"
+     ]
+    },
+    {
+     "verb": "sew",
+     "episodes": 5,
+     "examples": [
+      "sew_a_dress",
+      "sewing_white_dress"
+     ]
+    },
+    {
+     "verb": "modify",
+     "episodes": 4,
+     "examples": [
+      "modify_green_dress"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "mirror",
+   "episodes": 307,
+   "verbs": [
+    {
+     "verb": "wipe",
+     "episodes": 255,
+     "examples": [
+      "freeform_wipe_mirror_with_spray"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 37,
+     "examples": [
+      "clean_bathroom_sink_and_mirror",
+      "clean_and_pack_mirror"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 7,
+     "examples": [
+      "repair_pink_mirror",
+      "repair_car_side_mirror"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 4,
+     "examples": [
+      "clean_and_pack_mirror"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 2,
+     "examples": [
+      "organize_desk_and_mirror"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 1,
+     "examples": [
+      "assembling_mirrors"
+     ]
+    },
+    {
+     "verb": "set up",
+     "episodes": 1,
+     "examples": [
+      "set_up_triptych_mirror"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "plank",
+   "episodes": 296,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 83,
+     "examples": [
+      "organize_and_load_wood_planks",
+      "organize and load wood planks"
+     ]
+    },
+    {
+     "verb": "load",
+     "episodes": 58,
+     "examples": [
+      "organize_and_load_wood_planks",
+      "organize and load wood planks"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 49,
+     "examples": [
+      "sand_wooden_plank"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 25,
+     "examples": [
+      "arrange_wooden_planks_on_conveyor",
+      "arranging_wood_planks"
+     ]
+    },
+    {
+     "verb": "process",
+     "episodes": 21,
+     "examples": [
+      "process_wood_planks",
+      "process_wood_planks_through_machine"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 10,
+     "examples": [
+      "prepare_wooden_planks",
+      "prepare_flooring_planks"
+     ]
+    },
+    {
+     "verb": "install",
+     "episodes": 9,
+     "examples": [
+      "install_siding_plank"
+     ]
+    },
+    {
+     "verb": "fit",
+     "episodes": 9,
+     "examples": [
+      "fitting_planks",
+      "fitting_wood_planks"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 8,
+     "examples": [
+      "cutting_wood_planks",
+      "cutting_and_fitting_planks"
+     ]
+    },
+    {
+     "verb": "nail",
+     "episodes": 6,
+     "examples": [
+      "nail_wooden_plank_to_beams",
+      "nail_additional_planks_to_frame"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 5,
+     "examples": [
+      "clean_wooden_planks",
+      "cleaning_planks"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "furniture",
+   "episodes": 288,
+   "verbs": [
+    {
+     "verb": "assemble",
+     "episodes": 173,
+     "examples": [
+      "assemble_furniture",
+      "assembling_furniture"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 40,
+     "examples": [
+      "cleaning_furniture",
+      "clean_clothes_and_furniture"
+     ]
+    },
+    {
+     "verb": "vacuum",
+     "episodes": 11,
+     "examples": [
+      "vacuum_furniture_and_floor",
+      "vacuum furniture and floor"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 10,
+     "examples": [
+      "wrapping_furniture"
+     ]
+    },
+    {
+     "verb": "rearrange",
+     "episodes": 10,
+     "examples": [
+      "rearrange_furniture",
+      "rearrange_furniture_and_equipment"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 8,
+     "examples": [
+      "organize_furniture_and_items",
+      "Move_and_organize_office_furniture_and_boxes"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 7,
+     "examples": [
+      "sand_and_clean_furniture",
+      "sanding_furniture"
+     ]
+    },
+    {
+     "verb": "move",
+     "episodes": 5,
+     "examples": [
+      "Move_furniture_and_clean",
+      "cleaning_and_moving_furniture"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "ribbon",
+   "episodes": 278,
+   "verbs": [
+    {
+     "verb": "tie",
+     "episodes": 112,
+     "examples": [
+      "tying_ribbons",
+      "tie ribbon on box"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 63,
+     "examples": [
+      "prepare_blue_ribbons",
+      "preparing_ribbons"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 32,
+     "examples": [
+      "cut_golden_ribbon",
+      "cutting_ribbons"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 20,
+     "examples": [
+      "wrapping_ribbons",
+      "wrap_decorative_ribbon_around_boxes"
+     ]
+    },
+    {
+     "verb": "attach",
+     "episodes": 11,
+     "examples": [
+      "attaching_ribbons",
+      "prepare_and_attach_ribbon_to_new_book"
+     ]
+    },
+    {
+     "verb": "add",
+     "episodes": 9,
+     "examples": [
+      "adding_ribbons_to_cylinders",
+      "adding_ribbons"
+     ]
+    },
+    {
+     "verb": "weave",
+     "episodes": 7,
+     "examples": [
+      "weaving_ribbons"
+     ]
+    },
+    {
+     "verb": "sew",
+     "episodes": 4,
+     "examples": [
+      "sew_purple_ribbon",
+      "sewing_ribbons"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "jersey",
+   "episodes": 264,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 104,
+     "examples": [
+      "inspect_and_organize_jerseys",
+      "organize_sports_jerseys"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 89,
+     "examples": [
+      "inspect_and_organize_jerseys",
+      "inspect_and_sort_jerseys"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 23,
+     "examples": [
+      "inspect_and_sort_jerseys",
+      "organize_and_sort_jerseys"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 23,
+     "examples": [
+      "fold_and_organize_jerseys",
+      "fold_black_and_white_jersey"
+     ]
+    },
+    {
+     "verb": "tag",
+     "episodes": 20,
+     "examples": [
+      "tagging_jerseys",
+      "tag_blue_jerseys"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 3,
+     "examples": [
+      "iron_and_fold_red_jersey",
+      "iron_black_jersey"
+     ]
+    },
+    {
+     "verb": "store",
+     "episodes": 2,
+     "examples": [
+      "fold_and_store_jersey"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "tag",
+   "episodes": 244,
+   "verbs": [
+    {
+     "verb": "attach",
+     "episodes": 68,
+     "examples": [
+      "attaching_tags",
+      "attach_tags_to_jerseys"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 60,
+     "examples": [
+      "organize_price_tags",
+      "organize_and_label_garment_tags"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 38,
+     "examples": [
+      "cut_paper_price_tags",
+      "cut_price_tags"
+     ]
+    },
+    {
+     "verb": "remove",
+     "episodes": 31,
+     "examples": [
+      "remove_tags_from_clothes",
+      "remove tags from clothes"
+     ]
+    },
+    {
+     "verb": "label",
+     "episodes": 14,
+     "examples": [
+      "organize_and_label_garment_tags",
+      "organize_and_label_tags"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 10,
+     "examples": [
+      "assemble_paper_tags",
+      "assembling_tags"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 7,
+     "examples": [
+      "sorting_tags",
+      "sort_dog_tags"
+     ]
+    },
+    {
+     "verb": "thread",
+     "episodes": 4,
+     "examples": [
+      "threading_tags"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "hand",
+   "episodes": 241,
+   "verbs": [
+    {
+     "verb": "wash",
+     "episodes": 136,
+     "examples": [
+      "wash_hands",
+      "wash hands"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 81,
+     "examples": [
+      "clean_hands_and_dishes",
+      "clean_hands_and_tools"
+     ]
+    },
+    {
+     "verb": "dry",
+     "episodes": 23,
+     "examples": [
+      "dry_hands_and_tidy_room",
+      "wash_and_dry_hands"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 1,
+     "examples": [
+      "continue_cooking_and_clean_hands"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "kibbeh",
+   "episodes": 227,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 135,
+     "examples": [
+      "prepare_kibbeh",
+      "prepare_stuffed_kibbeh"
+     ]
+    },
+    {
+     "verb": "shape",
+     "episodes": 46,
+     "examples": [
+      "Shape_and_fill_kibbeh"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 46,
+     "examples": [
+      "Shape_and_fill_kibbeh"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "nail",
+   "episodes": 223,
+   "verbs": [
+    {
+     "verb": "paint",
+     "episodes": 64,
+     "examples": [
+      "paint the nails",
+      "painting_nails"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 54,
+     "examples": [
+      "bagging_nails",
+      "weighing_and_bagging_nails"
+     ]
+    },
+    {
+     "verb": "remove",
+     "episodes": 27,
+     "examples": [
+      "remove nails from wood",
+      "remove_nails_from_wood"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 19,
+     "examples": [
+      "assemble_nails_and_washers",
+      "assemble_roofing_nails"
+     ]
+    },
+    {
+     "verb": "weigh",
+     "episodes": 17,
+     "examples": [
+      "weighing_nails",
+      "weighing_and_bagging_nails"
+     ]
+    },
+    {
+     "verb": "hammer",
+     "episodes": 12,
+     "examples": [
+      "hammering_nails",
+      "freeform_hammer_the_nail"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 10,
+     "examples": [
+      "packaging_nails",
+      "weighing_and_packaging_nails"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 8,
+     "examples": [
+      "sorting_nails",
+      "sorts_nails"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "spoon",
+   "episodes": 212,
+   "verbs": [
+    {
+     "verb": "wash",
+     "episodes": 46,
+     "examples": [
+      "wash_spoon",
+      "wash_spoons"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 35,
+     "examples": [
+      "pack_plastic_spoons",
+      "packing_spoons"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 34,
+     "examples": [
+      "cleaning_spoons",
+      "clean_wooden_spoon"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 16,
+     "examples": [
+      "packaging_spoons",
+      "packaging_rice_spoons"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 13,
+     "examples": [
+      "organize_plastic_spoons"
+     ]
+    },
+    {
+     "verb": "wipe",
+     "episodes": 13,
+     "examples": [
+      "wiping_spoons"
+     ]
+    },
+    {
+     "verb": "sand",
+     "episodes": 13,
+     "examples": [
+      "sand_and_refine_wooden_spoon",
+      "sand_wooden_spoon"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 11,
+     "examples": [
+      "wrapping_spoons"
+     ]
+    },
+    {
+     "verb": "refine",
+     "episodes": 7,
+     "examples": [
+      "sand_and_refine_wooden_spoon"
+     ]
+    },
+    {
+     "verb": "count",
+     "episodes": 5,
+     "examples": [
+      "count_and_pack_plastic_spoons"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "favor",
+   "episodes": 206,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 86,
+     "examples": [
+      "prepare_party_favors",
+      "prepare_candy_favors"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 46,
+     "examples": [
+      "assemble_decorative_favors",
+      "Assemble_and_pack_party_favors"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 41,
+     "examples": [
+      "package_soap_favors",
+      "package_flower_favors"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 28,
+     "examples": [
+      "pack_party_favors_into_tubes",
+      "Assemble_and_pack_party_favors"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 3,
+     "examples": [
+      "wrap_party_favors"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 2,
+     "examples": [
+      "organize_wedding_favors"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "net",
+   "episodes": 200,
+   "verbs": [
+    {
+     "verb": "mend",
+     "episodes": 71,
+     "examples": [
+      "mend_fishing_net",
+      "mending_nets"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 59,
+     "examples": [
+      "fish_net_repair",
+      "repairing_nets"
+     ]
+    },
+    {
+     "verb": "stitch",
+     "episodes": 25,
+     "examples": [
+      "stitching_fish_net"
+     ]
+    },
+    {
+     "verb": "sew",
+     "episodes": 17,
+     "examples": [
+      "sewing_fish_net"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 10,
+     "examples": [
+      "fishing_net_making"
+     ]
+    },
+    {
+     "verb": "untangle",
+     "episodes": 4,
+     "examples": [
+      "untangling_nets"
+     ]
+    },
+    {
+     "verb": "install",
+     "episodes": 3,
+     "examples": [
+      "Install_bird_net_on_balcony"
+     ]
+    },
+    {
+     "verb": "weave",
+     "episodes": 2,
+     "examples": [
+      "weaving_nets"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "mango",
+   "episodes": 192,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 85,
+     "examples": [
+      "prepare_mango",
+      "prepare_mango_and_garlic"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 59,
+     "examples": [
+      "peel_mango",
+      "peel_and_cut_mangoes"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 17,
+     "examples": [
+      "peel_and_cut_mangoes",
+      "peel_and_cut_mango"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 12,
+     "examples": [
+      "peel_and_slice_mangoes",
+      "clean_up_and_slice_more_mango"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 6,
+     "examples": [
+      "wash_and_peel_mangoes"
+     ]
+    },
+    {
+     "verb": "chop",
+     "episodes": 4,
+     "examples": [
+      "peel_and_chop_mango"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 3,
+     "examples": [
+      "clean_up_and_slice_more_mango"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 2,
+     "examples": [
+      "cleaning_mangoes"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "shape",
+   "episodes": 186,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 60,
+     "examples": [
+      "prepare_dough_shapes"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 32,
+     "examples": [
+      "sort_and_organize_pasta_shapes",
+      "sort and organize pasta shapes"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 32,
+     "examples": [
+      "sort_and_organize_pasta_shapes",
+      "sort and organize pasta shapes"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 32,
+     "examples": [
+      "cut_paper_shape",
+      "cut_paper_shapes"
+     ]
+    },
+    {
+     "verb": "mold",
+     "episodes": 14,
+     "examples": [
+      "mold_soap_shapes"
+     ]
+    },
+    {
+     "verb": "cut out",
+     "episodes": 5,
+     "examples": [
+      "cut_out_shapes_and_characters",
+      "cut_out_paper_shapes"
+     ]
+    },
+    {
+     "verb": "create",
+     "episodes": 2,
+     "examples": [
+      "create_cardboard_shapes"
+     ]
+    },
+    {
+     "verb": "glue",
+     "episodes": 2,
+     "examples": [
+      "glue_paper_shape"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "wax",
+   "episodes": 183,
+   "verbs": [
+    {
+     "verb": "apply",
+     "episodes": 43,
+     "examples": [
+      "apply_wax_to_wallet",
+      "apply_wax_to_mold"
+     ]
+    },
+    {
+     "verb": "melt",
+     "episodes": 30,
+     "examples": [
+      "melting_wax",
+      "melt_wax_in_pot"
+     ]
+    },
+    {
+     "verb": "carve",
+     "episodes": 22,
+     "examples": [
+      "carving_wax"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 18,
+     "examples": [
+      "prepare_wax_for_melting",
+      "preparing_wax"
+     ]
+    },
+    {
+     "verb": "mix",
+     "episodes": 13,
+     "examples": [
+      "mix_wax_and_dye",
+      "mix_candle_wax"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 11,
+     "examples": [
+      "cutting_wax"
+     ]
+    },
+    {
+     "verb": "place",
+     "episodes": 11,
+     "examples": [
+      "placing_wax"
+     ]
+    },
+    {
+     "verb": "shape",
+     "episodes": 9,
+     "examples": [
+      "shaping_dental_wax",
+      "shaping_wax"
+     ]
+    },
+    {
+     "verb": "scrape",
+     "episodes": 7,
+     "examples": [
+      "scraping_wax"
+     ]
+    },
+    {
+     "verb": "stir",
+     "episodes": 7,
+     "examples": [
+      "stirring_wax"
+     ]
+    },
+    {
+     "verb": "pour",
+     "episodes": 5,
+     "examples": [
+      "pouring_wax",
+      "pour_melted_wax"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "device",
+   "episodes": 170,
+   "verbs": [
+    {
+     "verb": "disassemble",
+     "episodes": 69,
+     "examples": [
+      "disassemble_electronic_device",
+      "disassemble_and_clean_electronic_device"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 44,
+     "examples": [
+      "repair_electronic_device",
+      "repair_mechanical_device"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 21,
+     "examples": [
+      "pack_electronic_device",
+      "pack_medical_device"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 12,
+     "examples": [
+      "clean_electronic_device",
+      "clean_electronic_devices"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 9,
+     "examples": [
+      "organize_electronic_devices",
+      "organize_electronic_cables_and_devices"
+     ]
+    },
+    {
+     "verb": "check",
+     "episodes": 3,
+     "examples": [
+      "organize_crates_and_check_device"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 3,
+     "examples": [
+      "assemble_electronic_device",
+      "clean_and_assemble_electronic_device"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 2,
+     "examples": [
+      "prepare_electronic_device",
+      "prepare_medical_device"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "workspace",
+   "episodes": 166,
+   "verbs": [
+    {
+     "verb": "organize",
+     "episodes": 82,
+     "examples": [
+      "organize_workspace",
+      "organize_tools_and_workspace"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 42,
+     "examples": [
+      "clean_workspace",
+      "clean_hands_and_workspace"
+     ]
+    },
+    {
+     "verb": "clean up",
+     "episodes": 28,
+     "examples": [
+      "clean_up_workspace",
+      "Clean_up_workspace"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 14,
+     "examples": [
+      "prepare_workspace",
+      "prepare_workspace_and_organize_items"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "hole",
+   "episodes": 164,
+   "verbs": [
+    {
+     "verb": "punch",
+     "episodes": 101,
+     "examples": [
+      "punch_holes_in_leather",
+      "punch_holes_in_brown_belt"
+     ]
+    },
+    {
+     "verb": "drill",
+     "episodes": 53,
+     "examples": [
+      "drill_holes_in_wood",
+      "drill_holes_in_concrete"
+     ]
+    },
+    {
+     "verb": "create",
+     "episodes": 7,
+     "examples": [
+      "create_holes_in_wood_with_screwdriver"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 2,
+     "examples": [
+      "Mark_and_punch_belt_holes",
+      "mark_and_punch_holes_in_leather_patterns"
+     ]
+    },
+    {
+     "verb": "make",
+     "episodes": 1,
+     "examples": [
+      "making_holes"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "chair",
+   "episodes": 160,
+   "verbs": [
+    {
+     "verb": "repair",
+     "episodes": 79,
+     "examples": [
+      "repair_chair",
+      "repair_wooden_chair"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 38,
+     "examples": [
+      "assemble_office_chair",
+      "assemble_chair"
+     ]
+    },
+    {
+     "verb": "vacuum",
+     "episodes": 16,
+     "examples": [
+      "vacuum_the_chair",
+      "vacuum the chair"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 11,
+     "examples": [
+      "clean_chair_with_lint_roller",
+      "clean_dining_table_and_high_chair"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 6,
+     "examples": [
+      "organize_chairs_around_table",
+      "organize_tables_and_chairs"
+     ]
+    },
+    {
+     "verb": "arrange",
+     "episodes": 4,
+     "examples": [
+      "arrange_chair",
+      "arrange_chairs"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 3,
+     "examples": [
+      "wrap_chairs_with_plastic_film"
+     ]
+    },
+    {
+     "verb": "upholster",
+     "episodes": 2,
+     "examples": [
+      "upholster_chair_with_white_fabric"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "kettle",
+   "episodes": 157,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 44,
+     "examples": [
+      "prepare_kettle",
+      "prepare_tea_kettle"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 42,
+     "examples": [
+      "clean_kettle",
+      "clean_electric_kettle"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 27,
+     "examples": [
+      "fill_kettle",
+      "fill_kettle_with_water"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 15,
+     "examples": [
+      "wash_kettle",
+      "wash_black_kettle"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 10,
+     "examples": [
+      "repairing_kettles",
+      "repair_electric_kettle"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 2,
+     "examples": [
+      "assembling_kettles"
+     ]
+    },
+    {
+     "verb": "disassemble",
+     "episodes": 2,
+     "examples": [
+      "disassembling_kettles"
+     ]
+    },
+    {
+     "verb": "refill",
+     "episodes": 2,
+     "examples": [
+      "refill_kettle"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "banana",
+   "episodes": 150,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 81,
+     "examples": [
+      "prepare_banana",
+      "prepare_bananas"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 24,
+     "examples": [
+      "package_bananas"
+     ]
+    },
+    {
+     "verb": "peel",
+     "episodes": 12,
+     "examples": [
+      "peeling_bananas",
+      "peel_banana"
+     ]
+    },
+    {
+     "verb": "slice",
+     "episodes": 11,
+     "examples": [
+      "slice_banana"
+     ]
+    },
+    {
+     "verb": "mash",
+     "episodes": 4,
+     "examples": [
+      "add_lemon_juice_and_mash_bananas"
+     ]
+    },
+    {
+     "verb": "wash",
+     "episodes": 4,
+     "examples": [
+      "wash_bananas"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 4,
+     "examples": [
+      "pack_bananas_into_plastic_bags",
+      "labeling_and_packing_bananas"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 2,
+     "examples": [
+      "cut_banana"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "cauliflower",
+   "episodes": 145,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 108,
+     "examples": [
+      "prepare_cauliflower",
+      "prepare_cauliflower_and_broccoli"
+     ]
+    },
+    {
+     "verb": "break",
+     "episodes": 12,
+     "examples": [
+      "break_cauliflower_into_florets"
+     ]
+    },
+    {
+     "verb": "pack",
+     "episodes": 8,
+     "examples": [
+      "pack_cauliflower_into_containers"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 6,
+     "examples": [
+      "cook_cauliflower",
+      "cook_cauliflower_and_potatoes"
+     ]
+    },
+    {
+     "verb": "wrap",
+     "episodes": 5,
+     "examples": [
+      "wrap_cauliflower_in_plastic_film"
+     ]
+    },
+    {
+     "verb": "season",
+     "episodes": 2,
+     "examples": [
+      "season_cauliflower"
+     ]
+    },
+    {
+     "verb": "cut",
+     "episodes": 1,
+     "examples": [
+      "cutting_cauliflower"
+     ]
+    },
+    {
+     "verb": "fry",
+     "episodes": 1,
+     "examples": [
+      "fry_cauliflower"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "sweatshirt",
+   "episodes": 142,
+   "verbs": [
+    {
+     "verb": "fold",
+     "episodes": 134,
+     "examples": [
+      "fold_black_sweatshirt",
+      "fold black sweatshirt"
+     ]
+    },
+    {
+     "verb": "iron",
+     "episodes": 3,
+     "examples": [
+      "iron_purple_sweatshirt"
+     ]
+    },
+    {
+     "verb": "steam",
+     "episodes": 3,
+     "examples": [
+      "steam_sweatshirt"
+     ]
+    },
+    {
+     "verb": "unfold",
+     "episodes": 2,
+     "examples": [
+      "unfold_and_refold_sweatshirt"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "filler",
+   "episodes": 140,
+   "verbs": [
+    {
+     "verb": "apply",
+     "episodes": 87,
+     "examples": [
+      "prepare_and_apply_body_filler",
+      "prepare_and_apply_car_body_filler"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 50,
+     "examples": [
+      "prepare_and_apply_body_filler",
+      "prepare_and_apply_car_body_filler"
+     ]
+    },
+    {
+     "verb": "spread",
+     "episodes": 3,
+     "examples": [
+      "spread_floor_filler_into_crack"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "dryer",
+   "episodes": 137,
+   "verbs": [
+    {
+     "verb": "unload",
+     "episodes": 56,
+     "examples": [
+      "unload_dryer",
+      "unload dryer"
+     ]
+    },
+    {
+     "verb": "empty",
+     "episodes": 34,
+     "examples": [
+      "empty_dryer",
+      "Empty_dryer_and_fold_laundry"
+     ]
+    },
+    {
+     "verb": "load",
+     "episodes": 15,
+     "examples": [
+      "load_dryer",
+      "load dryer"
+     ]
+    },
+    {
+     "verb": "operate",
+     "episodes": 10,
+     "examples": [
+      "operate_dryer",
+      "operate_dryer_and_sort_socks"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 9,
+     "examples": [
+      "repair_hair_dryer"
+     ]
+    },
+    {
+     "verb": "maintain",
+     "episodes": 4,
+     "examples": [
+      "maintain_dryer"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 3,
+     "examples": [
+      "clean_dryer"
+     ]
+    },
+    {
+     "verb": "start",
+     "episodes": 3,
+     "examples": [
+      "load and start dryer",
+      "load_and_start_dryer"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "flake",
+   "episodes": 134,
+   "verbs": [
+    {
+     "verb": "pack",
+     "episodes": 61,
+     "examples": [
+      "pack_rice_flakes",
+      "pack_rice_flakes_into_silver_pouch"
+     ]
+    },
+    {
+     "verb": "scoop",
+     "episodes": 19,
+     "examples": [
+      "scoop_and_bag_rice_flakes",
+      "scoop_and_bag_white_flakes"
+     ]
+    },
+    {
+     "verb": "package",
+     "episodes": 15,
+     "examples": [
+      "package_white_flakes",
+      "packaging_rice_flakes"
+     ]
+    },
+    {
+     "verb": "bag",
+     "episodes": 15,
+     "examples": [
+      "scoop_and_bag_rice_flakes",
+      "scoop_and_bag_white_flakes"
+     ]
+    },
+    {
+     "verb": "repackage",
+     "episodes": 10,
+     "examples": [
+      "repackage_white_flakes"
+     ]
+    },
+    {
+     "verb": "measure",
+     "episodes": 6,
+     "examples": [
+      "measure_and_pack_white_flakes"
+     ]
+    },
+    {
+     "verb": "transfer",
+     "episodes": 5,
+     "examples": [
+      "transfer_white_flakes_to_silver_pouch"
+     ]
+    },
+    {
+     "verb": "sort",
+     "episodes": 2,
+     "examples": [
+      "sorting_plastic_flakes"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "adhesive",
+   "episodes": 132,
+   "verbs": [
+    {
+     "verb": "apply",
+     "episodes": 104,
+     "examples": [
+      "apply_adhesive_to_tile",
+      "Apply_adhesive_to_cardboard"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 16,
+     "examples": [
+      "prepare_and_spray_adhesive_on_materials",
+      "prepare_and_apply_adhesive_to_tile"
+     ]
+    },
+    {
+     "verb": "spray",
+     "episodes": 8,
+     "examples": [
+      "prepare_and_spray_adhesive_on_materials"
+     ]
+    },
+    {
+     "verb": "scrape",
+     "episodes": 4,
+     "examples": [
+      "scraping_adhesive"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "porridge",
+   "episodes": 130,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 121,
+     "examples": [
+      "prepare_porridge",
+      "prepare_cornmeal_porridge"
+     ]
+    },
+    {
+     "verb": "cook",
+     "episodes": 6,
+     "examples": [
+      "cook_semolina_porridge",
+      "cook_porridge_and_blueberries"
+     ]
+    },
+    {
+     "verb": "serve",
+     "episodes": 3,
+     "examples": [
+      "prepare_and_serve_porridge"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "packaging",
+   "episodes": 129,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 84,
+     "examples": [
+      "prepare_food_packaging",
+      "prepare food packaging"
+     ]
+    },
+    {
+     "verb": "fill",
+     "episodes": 18,
+     "examples": [
+      "fill_cardboard_packaging"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 14,
+     "examples": [
+      "Assemble_cardboard_packaging",
+      "assemble_cardboard_packaging"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 5,
+     "examples": [
+      "organize_food_packaging",
+      "organize_eclair_packaging"
+     ]
+    },
+    {
+     "verb": "fold",
+     "episodes": 2,
+     "examples": [
+      "folding_paper_packaging"
+     ]
+    },
+    {
+     "verb": "trim",
+     "episodes": 2,
+     "examples": [
+      "trim_plastic_packaging"
+     ]
+    },
+    {
+     "verb": "handle",
+     "episodes": 1,
+     "examples": [
+      "handle_food_packaging"
+     ]
+    },
+    {
+     "verb": "inspect",
+     "episodes": 1,
+     "examples": [
+      "inspect_food_packaging"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "pattern",
+   "episodes": 126,
+   "verbs": [
+    {
+     "verb": "cut",
+     "episodes": 40,
+     "examples": [
+      "cut_and_prepare_fabric_pattern",
+      "cut_fabric_patterns"
+     ]
+    },
+    {
+     "verb": "prepare",
+     "episodes": 19,
+     "examples": [
+      "cut_and_prepare_fabric_pattern",
+      "prepare_pattern_for_sewing"
+     ]
+    },
+    {
+     "verb": "trace",
+     "episodes": 13,
+     "examples": [
+      "tracing_patterns",
+      "trace_leather_patterns"
+     ]
+    },
+    {
+     "verb": "mark",
+     "episodes": 13,
+     "examples": [
+      "marking_and_cutting_pattern",
+      "Marking_pattern_on_leather"
+     ]
+    },
+    {
+     "verb": "organize",
+     "episodes": 11,
+     "examples": [
+      "organize_fabric_patterns",
+      "Review_and_organize_sewing_patterns"
+     ]
+    },
+    {
+     "verb": "retrieve",
+     "episodes": 5,
+     "examples": [
+      "retrieve_and_apply_pattern"
+     ]
+    },
+    {
+     "verb": "apply",
+     "episodes": 5,
+     "examples": [
+      "retrieve_and_apply_pattern"
+     ]
+    },
+    {
+     "verb": "draw",
+     "episodes": 5,
+     "examples": [
+      "draw_a_circle_pattern",
+      "drawing_patterns"
+     ]
+    }
+   ]
+  },
+  {
+   "head": "fryer",
+   "episodes": 122,
+   "verbs": [
+    {
+     "verb": "prepare",
+     "episodes": 51,
+     "examples": [
+      "prepare_air_fryer",
+      "prepare_air_fryer_and_vegetables"
+     ]
+    },
+    {
+     "verb": "clean",
+     "episodes": 24,
+     "examples": [
+      "clean_air_fryer",
+      "clean_deep_fryer"
+     ]
+    },
+    {
+     "verb": "assemble",
+     "episodes": 10,
+     "examples": [
+      "unpack_and_assemble_deep_fryer",
+      "clean_and_assemble_air_fryer"
+     ]
+    },
+    {
+     "verb": "operate",
+     "episodes": 9,
+     "examples": [
+      "operate_air_fryer"
+     ]
+    },
+    {
+     "verb": "unpack",
+     "episodes": 8,
+     "examples": [
+      "unpack_and_assemble_deep_fryer"
+     ]
+    },
+    {
+     "verb": "manage",
+     "episodes": 8,
+     "examples": [
+      "manage_deep_fryer",
+      "manage_oven_and_air_fryer"
+     ]
+    },
+    {
+     "verb": "refill",
+     "episodes": 3,
+     "examples": [
+      "refill_deep_fryer_with_oil"
+     ]
+    },
+    {
+     "verb": "repair",
+     "episodes": 3,
+     "examples": [
+      "repair_deep_fryer"
+     ]
+    }
+   ]
+  }
+ ]
+}

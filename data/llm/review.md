@@ -1,0 +1,368 @@
+# Verb group review
+
+Every merge proposed by the language model, after validation and overrides. Lines marked "rejected" were removed by a rule in `data/llm/overrides.json`.
+343 of 362 proposed groups kept across 383 objects.
+
+
+- dish: wash = clean = do = clean up = scrub
+- dish: put away = store
+- box: pack = package
+- box: assemble = make
+- box: move = transfer
+- tshirt: fold = stack  (rejected: never merge fold/stack)
+- shirt: fold = stack  (rejected: never merge fold/stack)
+- shirt: place = hang
+- shirt: pack = package
+- kitchen: tidy up = clean up = tidy
+- potato: cut = slice = chop
+- potato: pack = package
+- rice: pack = package = bag
+- trousers: fold = stack  (rejected: never merge fold/stack)
+- trousers: place = hang
+- skirt: fold = stack  (rejected: never merge fold/stack)
+- skirt: place = hang
+- leaf: pluck = strip = pick
+- leaf: pack = package
+- leaf: chop = cut
+- leaf: sweep = rake
+- piece: pack = package
+- piece: organize = arrange
+- toy: clean up = tidy up
+- toy: pack = package
+- shelf: stock = restock
+- egg: package = pack
+- egg: clean = wash
+- counter: clean = scrub
+- counter: tidy = clean up
+- machine: repair = fix
+- flower: pack = package
+- gift: pack = package
+- pan: wash = clean = scrub
+- pot: wash = clean = scrub
+- mixture: whisk = stir
+- grain: package = pack = bag
+- pancake: cook = fry
+- pancake: prepare = make
+- cloth: wash = clean
+- cloth: package = pack
+- cloth: organize = arrange
+- cutlery: clean = wash
+- cutlery: package = pack
+- cutlery: put away = store
+- plant: arrange = rearrange
+- pile: fold = stack  (rejected: never merge fold/stack)
+- kitchenware: clean = wash
+- kitchenware: store = put away
+- package: unbox = unpack
+- chily: pack = bag
+- chily: chop = cut
+- powder: package = pack = bag
+- perfume: mix = blend
+- cooky: pack = package
+- cooky: prepare = make
+- pastry: package = pack
+- pastry: prepare = make
+- book: organize = arrange
+- cover: put on = put
+- cover: replace = change
+- wood: cut = saw
+- wood: mark = measure  (rejected: dropped for "wood")
+- milk: heat = boil
+- patty: cook = fry
+- envelope: pack = package
+- trash: take out = dispose
+- trash: pick up = collect
+- gourd: pack = package
+- gourd: cut = chop
+- lollipop: package = pack
+- rack: clean = wash
+- rack: store = put away
+- magnet: assemble = make
+- structure: assemble = build = construct
+- meatball: cook = fry
+- spinach: chop = cut
+- melon: cut = slice
+- grape: pack = package
+- grape: wash = clean
+- bedroom: tidy = tidy up
+- almond: pack = package
+- thread: trim = cut
+- lamp: pack = package
+- inventory: organize = arrange
+- pineapple: cut = chop
+- shaker: pack = package
+- dispenser: refill = fill
+- cooker: wash = clean
+- protector: inspect = examine
+- clothes: wash = hand
+- clothes: put away = put
+- clothes: pack = package
+- clothes: sew = stitch
+- item: pack = package
+- item: unpack = unbox
+- dough: shape = mold = form
+- dough: roll = roll out
+- dough: flatten = stretch
+- bottle: throw = put
+- bottle: pack = package
+- bottle: fill = refill
+- bottle: clean = wash
+- dishwasher: unload = empty
+- dishwasher: operate = start
+- card: pack = package
+- table: clean = wipe
+- table: set = set up
+- meat: pack = package
+- meat: wash = clean
+- coffee: prepare = make
+- coffee: package = pack
+- fabric: pack = package
+- bean: pack = package
+- carrot: cut = chop
+- carrot: grate = shred
+- carrot: pack = package
+- glass: wash = clean
+- ball: shape = form
+- jewelry: pack = package
+- tomato: chop = cut
+- tomato: pack = package
+- bed: organize = tidy
+- candy: pack = package
+- tray: clean = wash
+- sandwich: prepare = make
+- desk: organize = tidy = tidy up = arrange
+- cucumber: pack = package
+- bead: pack = package
+- bead: string = thread
+- drawer: clean = clean out
+- sink: clean = scrub = wash
+- sink: organize = tidy
+- watch: pack = package
+- bangle: pack = package
+- basket: pack = package
+- basket: wash = clean
+- cap: pack = package
+- tube: pack = package
+- mug: wash = clean
+- chickpea: pack = package
+- stove: clean = scrub
+- chocolate: pack = package
+- cake: prepare = make
+- cake: package = pack
+- swab: pack = package
+- apple: pack = package
+- sausage: cut = chop
+- zucchini: cut = chop
+- toilet: clean = scrub
+- walnut: shell = crack
+- keychain: pack = package
+- pen: pack = package
+- lid: wash = clean
+- lid: pack = package
+- leather: stitch = sew
+- charger: unpack = unbox
+- peanut: pack = package
+- peanut: peel = shell
+- instrument: pack = package
+- instrument: wash = clean
+- bin: clean = wash
+- booklet: package = pack
+- model: assemble = create = construct = build
+- craft: make = create
+- olive: pack = package
+- lemon: pack = package
+- lemon: clean = wash
+- glassware: clean = wash
+- cone: package = pack
+- cardigan: package = pack
+- food: package = pack
+- food: cut = chop
+- food: remove = take out
+- food: get = retrieve
+- vegetable: cut = chop = slice
+- vegetable: fry = sauté
+- vegetable: pack = package
+- vegetable: wash = clean
+- onion: chop = slice = dice = cut
+- onion: fry = sauté
+- onion: clean = wash
+- shoe: clean = wash = scrub
+- shoe: place = organize
+- shoe: tie = lace  (rejected: dropped for "shoe")
+- shoe: sew = stitch
+- shoe: pack = package
+- floor: clean = clean up
+- fruit: place = organize
+- fruit: take = take out
+- fruit: pack = package
+- fruit: wash = clean
+- fruit: cut = dice
+- cable: coil = wind
+- cable: organize = arrange = manage
+- component: pack = package
+- beverage: place = organize
+- beverage: prepare = make
+- groceries: bag = pack
+- groceries: put away = put = store
+- product: package = pack
+- earbud: insert = plug
+- plate: clean = wash
+- plate: put away = store
+- bread: cut = slice
+- battery: load = insert = install
+- battery: unload = remove
+- tool: clean = wash
+- tool: pack = package
+- napkin: pack = package
+- napkin: organize = arrange
+- razor: place = organize = shave  (rejected: dropped for "razor")
+- area: clean = clean up
+- area: tidy = tidy up
+- area: prepare = cook  (rejected: never merge cook/prepare)
+- tie: pack = package
+- tea: prepare = make
+- noodle: prepare = make
+- noodle: cook = boil
+- stick: pack = package
+- set: pack = package
+- set: organize = arrange
+- bra: pack = package
+- bra: organize = sort
+- seed: pack = package = bag
+- bar: pack = package
+- pillowcase: put = put on
+- drink: retrieve = get
+- drink: stock = restock
+- surface: clean = wipe
+- surface: prepare = cook  (rejected: never merge cook/prepare)
+- screw: tighten = fasten
+- screw: package = pack
+- jar: wash = clean
+- jar: seal = close
+- jar: fill = refill
+- dumpling: prepare = make
+- dumpling: fill = fold  (rejected: dropped for "dumpling")
+- dumpling: cook = boil
+- strap: roll = roll up
+- plane: fold = make
+- laptop: assemble = reassemble
+- label: apply = attach
+- bouquet: make = prepare = assemble
+- bouquet: tie = bundle
+- strawberry: pack = package
+- juice: prepare = make
+- candle: package = pack = bag
+- sticker: cut = cut out
+- sticker: organize = sort
+- sticker: pack = package
+- slat: organize = load  (rejected: dropped for "slat")
+- soap: pack = package
+- soap: prepare = pour  (rejected: dropped for "soap")
+- bathroom: organize = tidy
+- order: pack = package
+- orange: clean = wipe
+- case: package = pack
+- case: inspect = check
+- eclair: glaze = coat
+- burger: pack = wrap = package
+- tile: clean = scrub
+- leftover: clear = clean up
+- leftover: store = put away
+- scarf: fold = organize  (rejected: dropped for "scarf")
+- salmon: slice = cut
+- stack: organize = reorganize
+- decoration: make = create
+- band: package = pack = bag
+- sachet: pack = package
+- sachet: clean = wipe
+- bicycle: unbox = unpack
+- bicycle: pack = package
+- incense: package = pack
+- broccoli: add = put
+- sofa: tidy = tidy up
+- eggplant: pack = package
+- chili: chop = cut
+- bag: replace = change
+- bag: place = put
+- bag: tie = twist
+- bag: make = assemble
+- pepper: pack = package
+- pepper: cut = chop
+- towel: organize = place
+- ingredient: gather = get = retrieve
+- ingredient: chop = cut
+- ingredient: pack = package
+- utensil: wash = clean
+- utensil: place = roll up = fold  (rejected: dropped for "utensil")
+- utensil: sort = eat  (rejected: dropped for "utensil")
+- snack: pack = package = bag
+- snack: organize = arrange
+- stationery: sort = organize
+- phone: remove = take
+- phone: place = put
+- phone: assemble = reassemble
+- phone: check = inspect
+- sock: pack = package
+- pasta: prepare = make
+- pasta: combine = mix
+- cup: place = put
+- cup: wash = clean
+- cup: pack = package
+- cup: shape = smooth  (rejected: dropped for "cup")
+- container: wash = clean
+- container: pack = package
+- part: clean = wash
+- part: pack = package
+- part: unbox = unpack
+- bowl: clean = wash
+- bowl: package = pack
+- electronics: pack = package
+- garlic: sauté = fry
+- board: clean = wash
+- room: organize = tidy up = tidy
+- room: clean = clean up
+- knot: tie = string  (rejected: dropped for "knot")
+- garment: mark = measure  (rejected: dropped for "garment")
+- garment: pack = package
+- batter: mix = stir
+- herb: clean = wash
+- mushroom: wash = clean
+- mushroom: slice = chop
+- cabbage: cut = chop
+- nut: package = pack
+- block: pack = package
+- equipment: clean = wash
+- knife: clean = wash
+- sweater: pack = package
+- pouch: pack = package
+- hoodie: pack = package
+- ring: shape = form
+- lentil: pack = package
+- lentil: wash = clean
+- green: wash = clean
+- smoothie: prepare = make
+- accessory: package = pack
+- refrigerator: clean = clean out
+- ginger: cut = chop = slice
+- fish: clean = wash
+- plum: pack = package
+- pad: package = pack
+- mirror: wipe = clean
+- hand: wash = clean
+- nail: bag = package
+- spoon: wash = clean
+- spoon: pack = package
+- favor: package = pack
+- net: mend = repair
+- net: stitch = sew
+- mango: cut = slice = chop
+- mango: wash = clean
+- workspace: clean = clean up
+- hole: create = make
+- chair: organize = arrange
+- kettle: clean = wash
+- kettle: fill = refill
+- banana: slice = cut
+- banana: package = pack
+- dryer: unload = empty
+- flake: pack = package = bag

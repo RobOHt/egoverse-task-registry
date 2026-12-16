@@ -45,6 +45,19 @@ describe('normalizeLabel: spelling variants of one task compare equal', () => {
     expect(normalizeLabel('fold_clothes').protocol).toBeNull();
   });
 
+  it('treats egowam as a protocol prefix and strips status words', () => {
+    expect(normalizeLabel('EgoWAM_bag_groceries')).toMatchObject({ key: 'bag groceries', protocol: 'egowam' });
+    expect(normalizeLabel('cup_on_saucer_failure')).toMatchObject({ key: 'cup on saucer', tags: ['failure'] });
+    expect(normalizeLabel('wireless_earbuds_retired')).toMatchObject({ key: 'wireless earbud', tags: ['retired'] });
+    expect(normalizeLabel('test').key).toBe('test');
+  });
+
+  it('drops aspect verbs in front of the real action', () => {
+    expect(key('continue_assembling_pump_bottles')).toBe('assemble pump bottle');
+    expect(key('finish washing the dishes')).toBe('wash dish');
+    expect(key('finish_the_wood')).toBe('finish wood');
+  });
+
   it('keeps a bare protocol word as a label instead of emptying it', () => {
     expect(key('freeform')).toBe('freeform');
   });

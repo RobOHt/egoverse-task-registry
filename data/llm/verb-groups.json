@@ -1,0 +1,3820 @@
+{
+ "heads": {
+  "dish": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "do",
+      "clean up",
+      "scrub"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "store"
+     ]
+    }
+   ]
+  },
+  "box": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "make"
+     ]
+    },
+    {
+     "canonical": "move",
+     "verbs": [
+      "move",
+      "transfer"
+     ]
+    }
+   ]
+  },
+  "tshirt": {
+   "groups": []
+  },
+  "shirt": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "kitchen": {
+   "groups": [
+    {
+     "canonical": "tidy up",
+     "verbs": [
+      "tidy up",
+      "clean up",
+      "tidy"
+     ]
+    }
+   ]
+  },
+  "potato": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "rice": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "salad": {
+   "groups": []
+  },
+  "trousers": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    }
+   ]
+  },
+  "skirt": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "hang"
+     ]
+    }
+   ]
+  },
+  "leaf": {
+   "groups": [
+    {
+     "canonical": "pluck",
+     "verbs": [
+      "pluck",
+      "strip",
+      "pick"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "sweep",
+     "verbs": [
+      "sweep",
+      "rake"
+     ]
+    }
+   ]
+  },
+  "piece": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "key": {
+   "groups": []
+  },
+  "plug": {
+   "groups": []
+  },
+  "toy": {
+   "groups": [
+    {
+     "canonical": "clean up",
+     "verbs": [
+      "clean up",
+      "tidy up"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "shelf": {
+   "groups": [
+    {
+     "canonical": "stock",
+     "verbs": [
+      "stock",
+      "restock"
+     ]
+    }
+   ]
+  },
+  "egg": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "counter": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    },
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "clean up"
+     ]
+    }
+   ]
+  },
+  "machine": {
+   "groups": [
+    {
+     "canonical": "repair",
+     "verbs": [
+      "repair",
+      "fix"
+     ]
+    }
+   ]
+  },
+  "suitcase": {
+   "groups": []
+  },
+  "flower": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "gift": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "pan": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "scrub"
+     ]
+    }
+   ]
+  },
+  "vehicle": {
+   "groups": []
+  },
+  "pot": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean",
+      "scrub"
+     ]
+    }
+   ]
+  },
+  "mixture": {
+   "groups": [
+    {
+     "canonical": "whisk",
+     "verbs": [
+      "whisk",
+      "stir"
+     ]
+    }
+   ]
+  },
+  "grain": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "electrical": {
+   "groups": []
+  },
+  "jacket": {
+   "groups": []
+  },
+  "pancake": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "paper": {
+   "groups": []
+  },
+  "cloth": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "cutlery": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "store"
+     ]
+    }
+   ]
+  },
+  "plant": {
+   "groups": [
+    {
+     "canonical": "arrange",
+     "verbs": [
+      "arrange",
+      "rearrange"
+     ]
+    }
+   ]
+  },
+  "pile": {
+   "groups": []
+  },
+  "kitchenware": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "store",
+     "verbs": [
+      "store",
+      "put away"
+     ]
+    }
+   ]
+  },
+  "supply": {
+   "groups": []
+  },
+  "package": {
+   "groups": [
+    {
+     "canonical": "unbox",
+     "verbs": [
+      "unbox",
+      "unpack"
+     ]
+    }
+   ]
+  },
+  "chily": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "bag"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    }
+   ]
+  },
+  "brooch": {
+   "groups": []
+  },
+  "jeans": {
+   "groups": []
+  },
+  "powder": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "perfume": {
+   "groups": [
+    {
+     "canonical": "mix",
+     "verbs": [
+      "mix",
+      "blend"
+     ]
+    }
+   ]
+  },
+  "curry": {
+   "groups": []
+  },
+  "cooky": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "pastry": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "file": {
+   "groups": []
+  },
+  "book": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "cover": {
+   "groups": [
+    {
+     "canonical": "put on",
+     "verbs": [
+      "put on",
+      "put"
+     ]
+    },
+    {
+     "canonical": "replace",
+     "verbs": [
+      "replace",
+      "change"
+     ]
+    }
+   ]
+  },
+  "wood": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "saw"
+     ]
+    }
+   ]
+  },
+  "lettuce": {
+   "groups": []
+  },
+  "pack": {
+   "groups": []
+  },
+  "milk": {
+   "groups": [
+    {
+     "canonical": "heat",
+     "verbs": [
+      "heat",
+      "boil"
+     ]
+    }
+   ]
+  },
+  "base": {
+   "groups": []
+  },
+  "hanger": {
+   "groups": []
+  },
+  "wrap": {
+   "groups": []
+  },
+  "patty": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    }
+   ]
+  },
+  "bumper": {
+   "groups": []
+  },
+  "envelope": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "trash": {
+   "groups": [
+    {
+     "canonical": "take out",
+     "verbs": [
+      "take out",
+      "dispose"
+     ]
+    },
+    {
+     "canonical": "pick up",
+     "verbs": [
+      "pick up",
+      "collect"
+     ]
+    }
+   ]
+  },
+  "gourd": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "lollipop": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "tape": {
+   "groups": []
+  },
+  "rack": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "store",
+     "verbs": [
+      "store",
+      "put away"
+     ]
+    }
+   ]
+  },
+  "document": {
+   "groups": []
+  },
+  "water": {
+   "groups": []
+  },
+  "magnet": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "make"
+     ]
+    }
+   ]
+  },
+  "structure": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "build",
+      "construct"
+     ]
+    }
+   ]
+  },
+  "meatball": {
+   "groups": [
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "fry"
+     ]
+    }
+   ]
+  },
+  "spinach": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    }
+   ]
+  },
+  "watermelon": {
+   "groups": []
+  },
+  "melon": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice"
+     ]
+    }
+   ]
+  },
+  "rod": {
+   "groups": []
+  },
+  "butter": {
+   "groups": []
+  },
+  "grape": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "produce": {
+   "groups": []
+  },
+  "connector": {
+   "groups": []
+  },
+  "plantain": {
+   "groups": []
+  },
+  "bedroom": {
+   "groups": [
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "tidy up"
+     ]
+    }
+   ]
+  },
+  "almond": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "thread": {
+   "groups": [
+    {
+     "canonical": "trim",
+     "verbs": [
+      "trim",
+      "cut"
+     ]
+    }
+   ]
+  },
+  "coaster": {
+   "groups": []
+  },
+  "lamp": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "pair": {
+   "groups": []
+  },
+  "skewer": {
+   "groups": []
+  },
+  "inventory": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "body": {
+   "groups": []
+  },
+  "pineapple": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "shaker": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "shrimp": {
+   "groups": []
+  },
+  "dispenser": {
+   "groups": [
+    {
+     "canonical": "refill",
+     "verbs": [
+      "refill",
+      "fill"
+     ]
+    }
+   ]
+  },
+  "cooker": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "paratha": {
+   "groups": []
+  },
+  "seedling": {
+   "groups": []
+  },
+  "soil": {
+   "groups": []
+  },
+  "protector": {
+   "groups": [
+    {
+     "canonical": "inspect",
+     "verbs": [
+      "inspect",
+      "examine"
+     ]
+    }
+   ]
+  },
+  "clothes": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "hand"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "put"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "sew",
+     "verbs": [
+      "sew",
+      "stitch"
+     ]
+    }
+   ]
+  },
+  "item": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "unpack",
+     "verbs": [
+      "unpack",
+      "unbox"
+     ]
+    }
+   ]
+  },
+  "dough": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "mold",
+      "form"
+     ]
+    },
+    {
+     "canonical": "roll",
+     "verbs": [
+      "roll",
+      "roll out"
+     ]
+    },
+    {
+     "canonical": "flatten",
+     "verbs": [
+      "flatten",
+      "stretch"
+     ]
+    }
+   ]
+  },
+  "bottle": {
+   "groups": [
+    {
+     "canonical": "throw",
+     "verbs": [
+      "throw",
+      "put"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "fill",
+     "verbs": [
+      "fill",
+      "refill"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "shorts": {
+   "groups": []
+  },
+  "dishwasher": {
+   "groups": [
+    {
+     "canonical": "unload",
+     "verbs": [
+      "unload",
+      "empty"
+     ]
+    },
+    {
+     "canonical": "operate",
+     "verbs": [
+      "operate",
+      "start"
+     ]
+    }
+   ]
+  },
+  "top": {
+   "groups": []
+  },
+  "card": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "table": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wipe"
+     ]
+    },
+    {
+     "canonical": "set",
+     "verbs": [
+      "set",
+      "set up"
+     ]
+    }
+   ]
+  },
+  "meat": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "coffee": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "fabric": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "bean": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "carrot": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "grate",
+     "verbs": [
+      "grate",
+      "shred"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "glass": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "ball": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "form"
+     ]
+    }
+   ]
+  },
+  "jewelry": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "tomato": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "bed": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy"
+     ]
+    }
+   ]
+  },
+  "candy": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "luggage": {
+   "groups": []
+  },
+  "tray": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "sponge": {
+   "groups": []
+  },
+  "sandwich": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "toothpaste": {
+   "groups": []
+  },
+  "desk": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy",
+      "tidy up",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "cucumber": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "spring": {
+   "groups": []
+  },
+  "bead": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "string",
+     "verbs": [
+      "string",
+      "thread"
+     ]
+    }
+   ]
+  },
+  "drawer": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean out"
+     ]
+    }
+   ]
+  },
+  "screwdriver": {
+   "groups": []
+  },
+  "sink": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy"
+     ]
+    }
+   ]
+  },
+  "watch": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "breakfast": {
+   "groups": []
+  },
+  "bangle": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "upside": {
+   "groups": []
+  },
+  "fry": {
+   "groups": []
+  },
+  "underwear": {
+   "groups": []
+  },
+  "basket": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "staple": {
+   "groups": []
+  },
+  "cabinet": {
+   "groups": []
+  },
+  "cap": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "tube": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "mug": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "chickpea": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "stove": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    }
+   ]
+  },
+  "material": {
+   "groups": []
+  },
+  "chocolate": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "cake": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "swab": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "apple": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "sausage": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "zucchini": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "panel": {
+   "groups": []
+  },
+  "cheese": {
+   "groups": []
+  },
+  "pillow": {
+   "groups": []
+  },
+  "slice": {
+   "groups": []
+  },
+  "toilet": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    }
+   ]
+  },
+  "place": {
+   "groups": []
+  },
+  "walnut": {
+   "groups": [
+    {
+     "canonical": "shell",
+     "verbs": [
+      "shell",
+      "crack"
+     ]
+    }
+   ]
+  },
+  "socket": {
+   "groups": []
+  },
+  "keychain": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "oatmeal": {
+   "groups": []
+  },
+  "bulb": {
+   "groups": []
+  },
+  "avocado": {
+   "groups": []
+  },
+  "pen": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "letter": {
+   "groups": []
+  },
+  "lid": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "leather": {
+   "groups": [
+    {
+     "canonical": "stitch",
+     "verbs": [
+      "stitch",
+      "sew"
+     ]
+    }
+   ]
+  },
+  "charger": {
+   "groups": [
+    {
+     "canonical": "unpack",
+     "verbs": [
+      "unpack",
+      "unbox"
+     ]
+    }
+   ]
+  },
+  "peanut": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "peel",
+     "verbs": [
+      "peel",
+      "shell"
+     ]
+    }
+   ]
+  },
+  "glue": {
+   "groups": []
+  },
+  "instrument": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "bin": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "matchstick": {
+   "groups": []
+  },
+  "portion": {
+   "groups": []
+  },
+  "liquid": {
+   "groups": []
+  },
+  "booklet": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "fan": {
+   "groups": []
+  },
+  "headlight": {
+   "groups": []
+  },
+  "car": {
+   "groups": []
+  },
+  "model": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "create",
+      "construct",
+      "build"
+     ]
+    }
+   ]
+  },
+  "screen": {
+   "groups": []
+  },
+  "craft": {
+   "groups": [
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "create"
+     ]
+    }
+   ]
+  },
+  "bun": {
+   "groups": []
+  },
+  "stair": {
+   "groups": []
+  },
+  "steak": {
+   "groups": []
+  },
+  "layer": {
+   "groups": []
+  },
+  "olive": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "bacon": {
+   "groups": []
+  },
+  "dessert": {
+   "groups": []
+  },
+  "lemon": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "glassware": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "film": {
+   "groups": []
+  },
+  "cone": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "button": {
+   "groups": []
+  },
+  "dog": {
+   "groups": []
+  },
+  "cardigan": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "capsicum": {
+   "groups": []
+  },
+  "food": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "remove",
+     "verbs": [
+      "remove",
+      "take out"
+     ]
+    },
+    {
+     "canonical": "get",
+     "verbs": [
+      "get",
+      "retrieve"
+     ]
+    }
+   ]
+  },
+  "vegetable": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop",
+      "slice"
+     ]
+    },
+    {
+     "canonical": "fry",
+     "verbs": [
+      "fry",
+      "sauté"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "onion": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "slice",
+      "dice",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "fry",
+     "verbs": [
+      "fry",
+      "sauté"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "shoe": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash",
+      "scrub"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "organize"
+     ]
+    },
+    {
+     "canonical": "sew",
+     "verbs": [
+      "sew",
+      "stitch"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "floor": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    }
+   ]
+  },
+  "fruit": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "organize"
+     ]
+    },
+    {
+     "canonical": "take",
+     "verbs": [
+      "take",
+      "take out"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "dice"
+     ]
+    }
+   ]
+  },
+  "sauce": {
+   "groups": []
+  },
+  "meal": {
+   "groups": []
+  },
+  "cable": {
+   "groups": [
+    {
+     "canonical": "coil",
+     "verbs": [
+      "coil",
+      "wind"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange",
+      "manage"
+     ]
+    }
+   ]
+  },
+  "component": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "beverage": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "organize"
+     ]
+    },
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "groceries": {
+   "groups": [
+    {
+     "canonical": "bag",
+     "verbs": [
+      "bag",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "put",
+      "store"
+     ]
+    }
+   ]
+  },
+  "product": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "earbud": {
+   "groups": [
+    {
+     "canonical": "insert",
+     "verbs": [
+      "insert",
+      "plug"
+     ]
+    }
+   ]
+  },
+  "plate": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "put away",
+     "verbs": [
+      "put away",
+      "store"
+     ]
+    }
+   ]
+  },
+  "bread": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice"
+     ]
+    }
+   ]
+  },
+  "battery": {
+   "groups": [
+    {
+     "canonical": "load",
+     "verbs": [
+      "load",
+      "insert",
+      "install"
+     ]
+    },
+    {
+     "canonical": "unload",
+     "verbs": [
+      "unload",
+      "remove"
+     ]
+    }
+   ]
+  },
+  "tool": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "object": {
+   "groups": []
+  },
+  "napkin": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "arrange",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "wick": {
+   "groups": []
+  },
+  "razor": {
+   "groups": []
+  },
+  "area": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    },
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "tidy up"
+     ]
+    }
+   ]
+  },
+  "tie": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "strip": {
+   "groups": []
+  },
+  "tea": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "noodle": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "boil"
+     ]
+    }
+   ]
+  },
+  "microphone": {
+   "groups": []
+  },
+  "stick": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "set": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "bra": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "sort"
+     ]
+    }
+   ]
+  },
+  "filter": {
+   "groups": []
+  },
+  "kit": {
+   "groups": []
+  },
+  "motor": {
+   "groups": []
+  },
+  "pants": {
+   "groups": []
+  },
+  "seed": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "bar": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "pillowcase": {
+   "groups": [
+    {
+     "canonical": "put",
+     "verbs": [
+      "put",
+      "put on"
+     ]
+    }
+   ]
+  },
+  "headphones": {
+   "groups": []
+  },
+  "drink": {
+   "groups": [
+    {
+     "canonical": "retrieve",
+     "verbs": [
+      "retrieve",
+      "get"
+     ]
+    },
+    {
+     "canonical": "stock",
+     "verbs": [
+      "stock",
+      "restock"
+     ]
+    }
+   ]
+  },
+  "surface": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wipe"
+     ]
+    }
+   ]
+  },
+  "screw": {
+   "groups": [
+    {
+     "canonical": "tighten",
+     "verbs": [
+      "tighten",
+      "fasten"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "jar": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "seal",
+     "verbs": [
+      "seal",
+      "close"
+     ]
+    },
+    {
+     "canonical": "fill",
+     "verbs": [
+      "fill",
+      "refill"
+     ]
+    }
+   ]
+  },
+  "dumpling": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "cook",
+     "verbs": [
+      "cook",
+      "boil"
+     ]
+    }
+   ]
+  },
+  "wire": {
+   "groups": []
+  },
+  "strap": {
+   "groups": [
+    {
+     "canonical": "roll",
+     "verbs": [
+      "roll",
+      "roll up"
+     ]
+    }
+   ]
+  },
+  "plane": {
+   "groups": [
+    {
+     "canonical": "fold",
+     "verbs": [
+      "fold",
+      "make"
+     ]
+    }
+   ]
+  },
+  "laptop": {
+   "groups": [
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "reassemble"
+     ]
+    }
+   ]
+  },
+  "label": {
+   "groups": [
+    {
+     "canonical": "apply",
+     "verbs": [
+      "apply",
+      "attach"
+     ]
+    }
+   ]
+  },
+  "makeup": {
+   "groups": []
+  },
+  "sheet": {
+   "groups": []
+  },
+  "bouquet": {
+   "groups": [
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "prepare",
+      "assemble"
+     ]
+    },
+    {
+     "canonical": "tie",
+     "verbs": [
+      "tie",
+      "bundle"
+     ]
+    }
+   ]
+  },
+  "sunglasses": {
+   "groups": []
+  },
+  "mold": {
+   "groups": []
+  },
+  "strawberry": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "juice": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "candle": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "tortilla": {
+   "groups": []
+  },
+  "sticker": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "cut out"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "sort"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "hardware": {
+   "groups": []
+  },
+  "slat": {
+   "groups": []
+  },
+  "soap": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "bathroom": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy"
+     ]
+    }
+   ]
+  },
+  "order": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "corn": {
+   "groups": []
+  },
+  "orange": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wipe"
+     ]
+    }
+   ]
+  },
+  "case": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    },
+    {
+     "canonical": "inspect",
+     "verbs": [
+      "inspect",
+      "check"
+     ]
+    }
+   ]
+  },
+  "eclair": {
+   "groups": [
+    {
+     "canonical": "glaze",
+     "verbs": [
+      "glaze",
+      "coat"
+     ]
+    }
+   ]
+  },
+  "burger": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "wrap",
+      "package"
+     ]
+    }
+   ]
+  },
+  "tile": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "scrub"
+     ]
+    }
+   ]
+  },
+  "cleaner": {
+   "groups": []
+  },
+  "leftover": {
+   "groups": [
+    {
+     "canonical": "clear",
+     "verbs": [
+      "clear",
+      "clean up"
+     ]
+    },
+    {
+     "canonical": "store",
+     "verbs": [
+      "store",
+      "put away"
+     ]
+    }
+   ]
+  },
+  "tobacco": {
+   "groups": []
+  },
+  "scarf": {
+   "groups": []
+  },
+  "salmon": {
+   "groups": [
+    {
+     "canonical": "slice",
+     "verbs": [
+      "slice",
+      "cut"
+     ]
+    }
+   ]
+  },
+  "pill": {
+   "groups": []
+  },
+  "stack": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "reorganize"
+     ]
+    }
+   ]
+  },
+  "decoration": {
+   "groups": [
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "create"
+     ]
+    }
+   ]
+  },
+  "band": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "clothing": {
+   "groups": []
+  },
+  "sachet": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wipe"
+     ]
+    }
+   ]
+  },
+  "bicycle": {
+   "groups": [
+    {
+     "canonical": "unbox",
+     "verbs": [
+      "unbox",
+      "unpack"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "incense": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "interior": {
+   "groups": []
+  },
+  "broccoli": {
+   "groups": [
+    {
+     "canonical": "add",
+     "verbs": [
+      "add",
+      "put"
+     ]
+    }
+   ]
+  },
+  "station": {
+   "groups": []
+  },
+  "mix": {
+   "groups": []
+  },
+  "sofa": {
+   "groups": [
+    {
+     "canonical": "tidy",
+     "verbs": [
+      "tidy",
+      "tidy up"
+     ]
+    }
+   ]
+  },
+  "eggplant": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "bedding": {
+   "groups": []
+  },
+  "oil": {
+   "groups": []
+  },
+  "cilantro": {
+   "groups": []
+  },
+  "cereal": {
+   "groups": []
+  },
+  "fitting": {
+   "groups": []
+  },
+  "chili": {
+   "groups": [
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    }
+   ]
+  },
+  "pudding": {
+   "groups": []
+  },
+  "laundry": {
+   "groups": []
+  },
+  "bag": {
+   "groups": [
+    {
+     "canonical": "replace",
+     "verbs": [
+      "replace",
+      "change"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "tie",
+     "verbs": [
+      "tie",
+      "twist"
+     ]
+    },
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "assemble"
+     ]
+    }
+   ]
+  },
+  "pepper": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "towel": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "place"
+     ]
+    }
+   ]
+  },
+  "ingredient": {
+   "groups": [
+    {
+     "canonical": "gather",
+     "verbs": [
+      "gather",
+      "get",
+      "retrieve"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "utensil": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "snack": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "chicken": {
+   "groups": []
+  },
+  "stationery": {
+   "groups": [
+    {
+     "canonical": "sort",
+     "verbs": [
+      "sort",
+      "organize"
+     ]
+    }
+   ]
+  },
+  "phone": {
+   "groups": [
+    {
+     "canonical": "remove",
+     "verbs": [
+      "remove",
+      "take"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "reassemble"
+     ]
+    },
+    {
+     "canonical": "check",
+     "verbs": [
+      "check",
+      "inspect"
+     ]
+    }
+   ]
+  },
+  "sock": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "pasta": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "combine",
+     "verbs": [
+      "combine",
+      "mix"
+     ]
+    }
+   ]
+  },
+  "cup": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "container": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "flatbread": {
+   "groups": []
+  },
+  "part": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "unbox",
+     "verbs": [
+      "unbox",
+      "unpack"
+     ]
+    }
+   ]
+  },
+  "bowl": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "soup": {
+   "groups": []
+  },
+  "electronics": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "garlic": {
+   "groups": [
+    {
+     "canonical": "sauté",
+     "verbs": [
+      "sauté",
+      "fry"
+     ]
+    }
+   ]
+  },
+  "board": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "room": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy up",
+      "tidy"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    }
+   ]
+  },
+  "knot": {
+   "groups": []
+  },
+  "packet": {
+   "groups": []
+  },
+  "garment": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "batter": {
+   "groups": [
+    {
+     "canonical": "mix",
+     "verbs": [
+      "mix",
+      "stir"
+     ]
+    }
+   ]
+  },
+  "toast": {
+   "groups": []
+  },
+  "herb": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "mushroom": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "slice",
+     "verbs": [
+      "slice",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "appliance": {
+   "groups": []
+  },
+  "photo": {
+   "groups": []
+  },
+  "frame": {
+   "groups": []
+  },
+  "cabbage": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ]
+  },
+  "roll": {
+   "groups": []
+  },
+  "nut": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "block": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "equipment": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "knife": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "sweater": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "pouch": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "omelette": {
+   "groups": []
+  },
+  "hoodie": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "ring": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "form"
+     ]
+    }
+   ]
+  },
+  "lentil": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "zipper": {
+   "groups": []
+  },
+  "green": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "smoothie": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ]
+  },
+  "pizza": {
+   "groups": []
+  },
+  "edge": {
+   "groups": []
+  },
+  "accessory": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "stew": {
+   "groups": []
+  },
+  "refrigerator": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean out"
+     ]
+    }
+   ]
+  },
+  "pipe": {
+   "groups": []
+  },
+  "closet": {
+   "groups": []
+  },
+  "ginger": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop",
+      "slice"
+     ]
+    }
+   ]
+  },
+  "fish": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ]
+  },
+  "plum": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "can": {
+   "groups": []
+  },
+  "spice": {
+   "groups": []
+  },
+  "pad": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "dress": {
+   "groups": []
+  },
+  "mirror": {
+   "groups": [
+    {
+     "canonical": "wipe",
+     "verbs": [
+      "wipe",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "plank": {
+   "groups": []
+  },
+  "furniture": {
+   "groups": []
+  },
+  "ribbon": {
+   "groups": []
+  },
+  "jersey": {
+   "groups": []
+  },
+  "tag": {
+   "groups": []
+  },
+  "hand": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "kibbeh": {
+   "groups": []
+  },
+  "nail": {
+   "groups": [
+    {
+     "canonical": "bag",
+     "verbs": [
+      "bag",
+      "package"
+     ]
+    }
+   ]
+  },
+  "spoon": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ]
+  },
+  "favor": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "net": {
+   "groups": [
+    {
+     "canonical": "mend",
+     "verbs": [
+      "mend",
+      "repair"
+     ]
+    },
+    {
+     "canonical": "stitch",
+     "verbs": [
+      "stitch",
+      "sew"
+     ]
+    }
+   ]
+  },
+  "mango": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ]
+  },
+  "shape": {
+   "groups": []
+  },
+  "wax": {
+   "groups": []
+  },
+  "device": {
+   "groups": []
+  },
+  "workspace": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    }
+   ]
+  },
+  "hole": {
+   "groups": [
+    {
+     "canonical": "create",
+     "verbs": [
+      "create",
+      "make"
+     ]
+    }
+   ]
+  },
+  "chair": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ]
+  },
+  "kettle": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "fill",
+     "verbs": [
+      "fill",
+      "refill"
+     ]
+    }
+   ]
+  },
+  "banana": {
+   "groups": [
+    {
+     "canonical": "slice",
+     "verbs": [
+      "slice",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ]
+  },
+  "cauliflower": {
+   "groups": []
+  },
+  "sweatshirt": {
+   "groups": []
+  },
+  "filler": {
+   "groups": []
+  },
+  "dryer": {
+   "groups": [
+    {
+     "canonical": "unload",
+     "verbs": [
+      "unload",
+      "empty"
+     ]
+    }
+   ]
+  },
+  "flake": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    }
+   ]
+  },
+  "adhesive": {
+   "groups": []
+  },
+  "porridge": {
+   "groups": []
+  },
+  "packaging": {
+   "groups": []
+  },
+  "pattern": {
+   "groups": []
+  },
+  "fryer": {
+   "groups": []
+  }
+ }
+}

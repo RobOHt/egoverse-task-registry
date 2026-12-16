@@ -1,0 +1,25 @@
+{
+ "groups": [
+  {
+   "canonical": "clothes",
+   "nouns": [
+    "clothes",
+    "clothing"
+   ]
+  },
+  {
+   "canonical": "trousers",
+   "nouns": [
+    "trousers",
+    "pants"
+   ]
+  },
+  {
+   "canonical": "chily",
+   "nouns": [
+    "chily",
+    "chili"
+   ]
+  }
+ ]
+}

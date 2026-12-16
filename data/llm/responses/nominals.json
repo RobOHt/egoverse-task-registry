@@ -1,0 +1,664 @@
+{
+ "items": {
+  "cup on saucer": {
+   "phrase": "place cup on saucer"
+  },
+  "carpentry": {
+   "activity": "carpentry"
+  },
+  "metalwork": {
+   "activity": "metalwork"
+  },
+  "optical manufacturing": {
+   "activity": "optical manufacturing"
+  },
+  "bakery work": {
+   "activity": "bakery work"
+  },
+  "tailoring": {
+   "activity": "tailoring"
+  },
+  "electrical work": {
+   "activity": "electrical work"
+  },
+  "mechanical work": {
+   "activity": "mechanical work"
+  },
+  "fruit": {
+   "activity": "fruit and vegetable handling"
+  },
+  "goldsmithing": {
+   "activity": "goldsmithing"
+  },
+  "woodworking": {
+   "activity": "woodworking"
+  },
+  "paper craft": {
+   "activity": "paper craft"
+  },
+  "wireless earbud": {
+   "activity": "wireless earbud handling"
+  },
+  "basket weaving basketry": {
+   "activity": "basket weaving"
+  },
+  "embroidery": {
+   "activity": "embroidery"
+  },
+  "laundry": {
+   "activity": "laundry"
+  },
+  "bottling perfume": {
+   "activity": "bottling perfume"
+  },
+  "domestic task": {
+   "activity": "household chores"
+  },
+  "object in container": {
+   "phrase": "put object in container"
+  },
+  "laundry cycle": {
+   "activity": "laundry"
+  },
+  "crafting flower": {
+   "activity": "flower crafting"
+  },
+  "food service": {
+   "activity": "food service"
+  },
+  "crafting": {
+   "activity": "crafting"
+  },
+  "vegetable cut": {
+   "phrase": "cut vegetable"
+  },
+  "manufacturing": {
+   "activity": "manufacturing"
+  },
+  "construction work": {
+   "activity": "construction work"
+  },
+  "snack": {
+   "activity": "shelf stocking"
+  },
+  "cup on saucer failure 1": {
+   "phrase": "place cup on saucer"
+  },
+  "kitchen activity": {
+   "activity": "kitchen work"
+  },
+  "maintenance": {
+   "activity": "maintenance"
+  },
+  "bathroom tidy routine": {
+   "activity": "bathroom tidying"
+  },
+  "handicraft": {
+   "activity": "handicraft"
+  },
+  "shirt": {
+   "activity": "ironing"
+  },
+  "bottling liquid": {
+   "activity": "bottling liquids"
+  },
+  "from cutting fabric by hand to crafting flawless seam with sewing machine": {
+   "activity": "sewing"
+  },
+  "lamination": {
+   "activity": "lamination"
+  },
+  "lamination binding": {
+   "activity": "lamination and binding"
+  },
+  "retail": {
+   "activity": "retail"
+  },
+  "object in container indomain": {
+   "phrase": "put object in container"
+  },
+  "bread zucchini slice": {
+   "activity": "food preparation"
+  },
+  "handloom": {
+   "activity": "handloom weaving"
+  },
+  "beadwork": {
+   "activity": "beadwork"
+  },
+  "shoe cobbler": {
+   "activity": "shoe cobbling"
+  },
+  "apparel specialty good": {
+   "activity": "apparel retail"
+  },
+  "kitchen work": {
+   "activity": "kitchen work"
+  },
+  "cobbler": {
+   "activity": "shoe cobbling"
+  },
+  "from cutting fabric by hand to crafting flawless jeans with sewing machine": {
+   "activity": "sewing"
+  },
+  "crumble cheese": {
+   "phrase": "crumble cheese"
+  },
+  "cup on saucer static cam": {
+   "phrase": "place cup on saucer"
+  },
+  "diagnosing electronics": {
+   "activity": "electronics diagnosis"
+  },
+  "unmold chocolate": {
+   "phrase": "unmold chocolate"
+  },
+  "assembly work": {
+   "activity": "assembly"
+  },
+  "cup on saucer in domain": {
+   "phrase": "place cup on saucer"
+  },
+  "tufting rug": {
+   "phrase": "tuft rug"
+  },
+  "crafting pipe cleaner flower": {
+   "activity": "flower crafting"
+  },
+  "optical work": {
+   "activity": "optical work"
+  },
+  "score bread dough": {
+   "phrase": "score bread dough"
+  },
+  "shoemaking": {
+   "activity": "shoemaking"
+  },
+  "bind paper stack": {
+   "phrase": "bind paper stack"
+  },
+  "embroidery textile work": {
+   "activity": "embroidery"
+  },
+  "lint rolling clothes": {
+   "phrase": "lint roll clothes"
+  },
+  "spectacle": {
+   "activity": "optical work"
+  },
+  "veterinary": {
+   "activity": "veterinary care"
+  },
+  "assembly": {
+   "activity": "assembly"
+  },
+  "collate": {
+   "activity": "collating and stacking"
+  },
+  "crafting candle": {
+   "activity": "candle crafting"
+  },
+  "disassembly": {
+   "activity": "disassembly"
+  },
+  "other kitchen": {
+   "activity": "kitchen work"
+  },
+  "quick service fast food": {
+   "activity": "fast food service"
+  },
+  "vegetable": {
+   "activity": "food preparation"
+  },
+  "wood furniture": {
+   "activity": "furniture woodworking"
+  },
+  "plumbing": {
+   "activity": "plumbing"
+  },
+  "final stir": {
+   "activity": "cooking"
+  },
+  "gardening": {
+   "activity": "gardening"
+  },
+  "moisten dough loaf": {
+   "phrase": "moisten dough loaf"
+  },
+  "other": {
+   "activity": "miscellaneous"
+  },
+  "solve rubik scube": {
+   "phrase": "solve rubik's cube"
+  },
+  "horticulture nursery": {
+   "activity": "horticulture"
+  },
+  "other optical lens worker": {
+   "activity": "optical work"
+  },
+  "cobbling": {
+   "activity": "shoe cobbling"
+  },
+  "crafting bow": {
+   "activity": "bow crafting"
+  },
+  "crafting toy": {
+   "activity": "toy crafting"
+  },
+  "house hold work": {
+   "activity": "household chores"
+  },
+  "quick service fast food cafeteria canteen line": {
+   "activity": "fast food service"
+  },
+  "unpicking stitch": {
+   "phrase": "unpick stitch"
+  },
+  "bread meat": {
+   "phrase": "bread meat"
+  },
+  "agriculture farming": {
+   "activity": "farming"
+  },
+  "embroidery tassel": {
+   "activity": "embroidery"
+  },
+  "nan": {
+   "activity": "unlabeled"
+  },
+  "other optical lens": {
+   "activity": "optical work"
+  },
+  "restringing guitar": {
+   "phrase": "restring guitar"
+  },
+  "sweing cloth": {
+   "activity": "sewing"
+  },
+  "textile apparel sewing tailor": {
+   "activity": "tailoring"
+  },
+  "animal care": {
+   "activity": "animal care"
+  },
+  "braise fish": {
+   "phrase": "braise fish"
+  },
+  "crafting metal wire with pliers": {
+   "phrase": "craft metal wire with pliers"
+  },
+  "crafting pipe cleaner": {
+   "activity": "pipe cleaner crafting"
+  },
+  "crafting wooden object": {
+   "activity": "woodworking"
+  },
+  "household work": {
+   "activity": "household chores"
+  },
+  "shoemaker": {
+   "activity": "shoemaking"
+  },
+  "tassel": {
+   "activity": "tassel making"
+  },
+  "transplanting seedling": {
+   "phrase": "transplant seedling"
+  },
+  "quality control": {
+   "activity": "quality control"
+  },
+  "organization": {
+   "activity": "organizing"
+  },
+  "cushion crafting": {
+   "activity": "cushion crafting"
+  },
+  "edge banding of wooden panel": {
+   "phrase": "edge band wooden panel"
+  },
+  "finely chop garlic": {
+   "phrase": "finely chop garlic"
+  },
+  "hoeing soil": {
+   "phrase": "hoe soil"
+  },
+  "kitchen organize": {
+   "activity": "kitchen organizing"
+  },
+  "reparing ironbox": {
+   "phrase": "repair iron box"
+  },
+  "shuck corn": {
+   "phrase": "shuck corn"
+  },
+  "protect bicycle part with bubble wrap": {
+   "phrase": "protect bicycle part with bubble wrap"
+  },
+  "crafting with red fabric": {
+   "activity": "fabric crafting"
+  },
+  "garment care": {
+   "activity": "garment care"
+  },
+  "it service": {
+   "activity": "IT service"
+  },
+  "kitchen task": {
+   "activity": "kitchen work"
+  },
+  "metal work": {
+   "activity": "metalwork"
+  },
+  "shorten jeans": {
+   "phrase": "shorten jeans"
+  },
+  "assist with packaging": {
+   "activity": "packaging"
+  },
+  "burn leather edge": {
+   "phrase": "burn leather edge"
+  },
+  "collating paper": {
+   "phrase": "collate paper"
+  },
+  "doing laundry": {
+   "activity": "laundry"
+  },
+  "insulate copper coil": {
+   "phrase": "insulate copper coil"
+  },
+  "interview": {
+   "activity": "interview"
+  },
+  "joint wood plank": {
+   "phrase": "joint wood plank"
+  },
+  "lint roll clothing": {
+   "phrase": "lint roll clothes"
+  },
+  "mixer operation": {
+   "activity": "mixer operation"
+  },
+  "nursering": {
+   "activity": "nursing care"
+  },
+  "shorten pants": {
+   "phrase": "shorten pants"
+  },
+  "stich sandal": {
+   "phrase": "stitch sandal"
+  },
+  "person fill container with packing peanut using both hand": {
+   "phrase": "fill container with packing peanut using both hands"
+  },
+  "work with hand tool": {
+   "activity": "hand tool work"
+  },
+  "working on dental mold": {
+   "activity": "dental mold work"
+  },
+  "care for plant": {
+   "activity": "plant care"
+  },
+  "unclog sink": {
+   "phrase": "unclog sink"
+  },
+  "accessorizing bouquet": {
+   "activity": "floral arrangement"
+  },
+  "airbrushing model": {
+   "phrase": "airbrush model"
+  },
+  "assembly lock mechanism": {
+   "phrase": "assemble lock mechanism"
+  },
+  "bottling beverage": {
+   "activity": "bottling beverages"
+  },
+  "browsing clothes": {
+   "activity": "clothes shopping"
+  },
+  "crafting model": {
+   "activity": "model crafting"
+  },
+  "crafting ribbon": {
+   "activity": "ribbon crafting"
+  },
+  "crafting with plastic strip": {
+   "activity": "crafting"
+  },
+  "destemming chily": {
+   "phrase": "destem chili"
+  },
+  "destemming pepper": {
+   "phrase": "destem pepper"
+  },
+  "electric work": {
+   "activity": "electrical work"
+  },
+  "mechanic": {
+   "activity": "mechanical work"
+  },
+  "mechanical": {
+   "activity": "mechanical work"
+  },
+  "milking": {
+   "activity": "milking"
+  },
+  "mincing garlic": {
+   "phrase": "mince garlic"
+  },
+  "stick red dot on paper": {
+   "phrase": "stick red dot on paper"
+  },
+  "stow vacuum cleaner": {
+   "phrase": "stow vacuum cleaner"
+  },
+  "table": {
+   "activity": "cleaning"
+  },
+  "unwinding wire": {
+   "phrase": "unwind wire"
+  },
+  "machine operation": {
+   "activity": "machine operation"
+  },
+  "arrenging clothes": {
+   "phrase": "arrange clothes"
+  },
+  "binding calendar": {
+   "phrase": "bind calendar"
+  },
+  "bread chicken": {
+   "phrase": "bread chicken"
+  },
+  "bubble wrap yellow box": {
+   "phrase": "bubble wrap yellow box"
+  },
+  "carpenter": {
+   "activity": "carpentry"
+  },
+  "configure": {
+   "activity": "welding assistance"
+  },
+  "continue edge banding wood panel": {
+   "phrase": "edge band wooden panel"
+  },
+  "demold pink candle piece": {
+   "phrase": "demold candle piece"
+  },
+  "duplicate key": {
+   "phrase": "duplicate key"
+  },
+  "edge banding wooden board": {
+   "phrase": "edge band wooden board"
+  },
+  "final fabric adjustment": {
+   "activity": "sewing"
+  },
+  "finalize order": {
+   "activity": "order packing"
+  },
+  "floding cloth": {
+   "phrase": "fold cloth"
+  },
+  "froth milk": {
+   "phrase": "froth milk"
+  },
+  "laser mark metal component": {
+   "phrase": "laser mark metal component"
+  },
+  "pet care": {
+   "activity": "pet care"
+  },
+  "power drill": {
+   "activity": "power drill use"
+  },
+  "quality check": {
+   "activity": "quality control"
+  },
+  "quality check tube": {
+   "phrase": "quality check tube"
+  },
+  "re seal package": {
+   "phrase": "reseal package"
+  },
+  "refurbish metal shelf": {
+   "phrase": "refurbish metal shelf"
+  },
+  "retail clothing": {
+   "activity": "clothing retail"
+  },
+  "sculpting clay": {
+   "phrase": "sculpt clay"
+  },
+  "shoe cobling": {
+   "activity": "shoe cobbling"
+  },
+  "tailoring clothes": {
+   "activity": "tailoring"
+  },
+  "tilling soil": {
+   "phrase": "till soil"
+  },
+  "top pizza with vegetable": {
+   "phrase": "top pizza with vegetable"
+  },
+  "treat stain on clothes": {
+   "phrase": "treat stain on clothes"
+  },
+  "tuning guitar": {
+   "phrase": "tune guitar"
+  },
+  "update price tag": {
+   "phrase": "update price tag"
+  },
+  "watch disassembly": {
+   "phrase": "disassemble watch"
+  },
+  "work at desk": {
+   "activity": "desk work"
+  },
+  "inventory": {
+   "activity": "inventory"
+  },
+  "record": {
+   "activity": "record keeping and inspection"
+  },
+  "unwind cable": {
+   "phrase": "unwind cable"
+  },
+  "bread": {
+   "activity": "food preparation"
+  },
+  "box": {
+   "activity": "packaging"
+  },
+  "administer medicine to children": {
+   "phrase": "administer medicine to children"
+  },
+  "ball of dough by filling folding sealing": {
+   "activity": "dough preparation"
+  },
+  "barista": {
+   "activity": "barista work"
+  },
+  "bind book with thread": {
+   "phrase": "bind book with thread"
+  },
+  "bread food item": {
+   "phrase": "bread food item"
+  },
+  "butter flatbread": {
+   "phrase": "butter flatbread"
+  },
+  "chisel hole in wall": {
+   "phrase": "chisel hole in wall"
+  },
+  "chisel wall for pipe installation": {
+   "phrase": "chisel wall for pipe installation"
+  },
+  "crafting artificial flower": {
+   "activity": "flower crafting"
+  },
+  "crafting flower stem": {
+   "activity": "flower crafting"
+  },
+  "crafting jewelry": {
+   "activity": "jewelry crafting"
+  },
+  "crafting paper star": {
+   "activity": "paper craft"
+  },
+  "crafting with pipe cleaner": {
+   "activity": "pipe cleaner crafting"
+  },
+  "crafting with styrofoam": {
+   "activity": "crafting"
+  },
+  "deep clean kitchen counter": {
+   "phrase": "deep clean kitchen counter"
+  },
+  "detailing model": {
+   "activity": "model crafting"
+  },
+  "doughing": {
+   "activity": "dough preparation"
+  },
+  "final sanding pass": {
+   "activity": "sanding"
+  },
+  "final sauce adjustment": {
+   "activity": "cooking"
+  },
+  "final tandoor check": {
+   "activity": "cooking"
+  },
+  "husk corn": {
+   "phrase": "shuck corn"
+  },
+  "inventory book": {
+   "activity": "inventory"
+  },
+  "photograph watch": {
+   "phrase": "photograph watch"
+  },
+  "preheat oven": {
+   "phrase": "preheat oven"
+  },
+  "quality check cup": {
+   "phrase": "quality check cup"
+  },
+  "reinstall air filter cover": {
+   "phrase": "reinstall air filter cover"
+  },
+  "reinstalling motherboard": {
+   "phrase": "reinstall motherboard"
+  },
+  "restaurant service": {
+   "activity": "restaurant service"
+  }
+ }
+}

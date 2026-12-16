@@ -1,0 +1,1022 @@
+{
+ "heads": {
+  "laundry": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "bag": {
+   "groups": [
+    {
+     "canonical": "replace",
+     "verbs": [
+      "replace",
+      "change"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "tie",
+     "verbs": [
+      "tie",
+      "twist"
+     ]
+    },
+    {
+     "canonical": "make",
+     "verbs": [
+      "make",
+      "assemble"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pepper": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "towel": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "place"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "ingredient": {
+   "groups": [
+    {
+     "canonical": "gather",
+     "verbs": [
+      "gather",
+      "get",
+      "retrieve"
+     ]
+    },
+    {
+     "canonical": "chop",
+     "verbs": [
+      "chop",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "utensil": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "roll up",
+      "fold"
+     ]
+    },
+    {
+     "canonical": "sort",
+     "verbs": [
+      "sort",
+      "eat"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "snack": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    },
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "chicken": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "stationery": {
+   "groups": [
+    {
+     "canonical": "sort",
+     "verbs": [
+      "sort",
+      "organize"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "phone": {
+   "groups": [
+    {
+     "canonical": "remove",
+     "verbs": [
+      "remove",
+      "take"
+     ]
+    },
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "assemble",
+     "verbs": [
+      "assemble",
+      "reassemble"
+     ]
+    },
+    {
+     "canonical": "check",
+     "verbs": [
+      "check",
+      "inspect"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "sock": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pasta": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    },
+    {
+     "canonical": "combine",
+     "verbs": [
+      "combine",
+      "mix"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "cup": {
+   "groups": [
+    {
+     "canonical": "place",
+     "verbs": [
+      "place",
+      "put"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "smooth"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "container": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "flatbread": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "part": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "unbox",
+     "verbs": [
+      "unbox",
+      "unpack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "bowl": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "soup": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "electronics": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "garlic": {
+   "groups": [
+    {
+     "canonical": "sauté",
+     "verbs": [
+      "sauté",
+      "fry"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "board": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "room": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "tidy up",
+      "tidy"
+     ]
+    },
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "knot": {
+   "groups": [
+    {
+     "canonical": "tie",
+     "verbs": [
+      "tie",
+      "string"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "packet": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "garment": {
+   "groups": [
+    {
+     "canonical": "mark",
+     "verbs": [
+      "mark",
+      "measure"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "batter": {
+   "groups": [
+    {
+     "canonical": "mix",
+     "verbs": [
+      "mix",
+      "stir"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "toast": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "herb": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "mushroom": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "slice",
+     "verbs": [
+      "slice",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "appliance": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "photo": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "frame": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "cabbage": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "roll": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "nut": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "block": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "equipment": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "knife": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "sweater": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pouch": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "omelette": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "hoodie": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "ring": {
+   "groups": [
+    {
+     "canonical": "shape",
+     "verbs": [
+      "shape",
+      "form"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "lentil": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "zipper": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "green": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "smoothie": {
+   "groups": [
+    {
+     "canonical": "prepare",
+     "verbs": [
+      "prepare",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pizza": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "edge": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "accessory": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "stew": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "refrigerator": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean out"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pipe": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "closet": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "ginger": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "chop",
+      "slice"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "fish": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "plum": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "can": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "spice": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pad": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "dress": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "mirror": {
+   "groups": [
+    {
+     "canonical": "wipe",
+     "verbs": [
+      "wipe",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "plank": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "furniture": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "ribbon": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "jersey": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "tag": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "hand": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "kibbeh": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "nail": {
+   "groups": [
+    {
+     "canonical": "bag",
+     "verbs": [
+      "bag",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "spoon": {
+   "groups": [
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    },
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "favor": {
+   "groups": [
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "net": {
+   "groups": [
+    {
+     "canonical": "mend",
+     "verbs": [
+      "mend",
+      "repair"
+     ]
+    },
+    {
+     "canonical": "stitch",
+     "verbs": [
+      "stitch",
+      "sew"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "mango": {
+   "groups": [
+    {
+     "canonical": "cut",
+     "verbs": [
+      "cut",
+      "slice",
+      "chop"
+     ]
+    },
+    {
+     "canonical": "wash",
+     "verbs": [
+      "wash",
+      "clean"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "shape": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "wax": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "device": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "workspace": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "clean up"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "hole": {
+   "groups": [
+    {
+     "canonical": "create",
+     "verbs": [
+      "create",
+      "make"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "chair": {
+   "groups": [
+    {
+     "canonical": "organize",
+     "verbs": [
+      "organize",
+      "arrange"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "kettle": {
+   "groups": [
+    {
+     "canonical": "clean",
+     "verbs": [
+      "clean",
+      "wash"
+     ]
+    },
+    {
+     "canonical": "fill",
+     "verbs": [
+      "fill",
+      "refill"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "banana": {
+   "groups": [
+    {
+     "canonical": "slice",
+     "verbs": [
+      "slice",
+      "cut"
+     ]
+    },
+    {
+     "canonical": "package",
+     "verbs": [
+      "package",
+      "pack"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "cauliflower": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "sweatshirt": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "filler": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "dryer": {
+   "groups": [
+    {
+     "canonical": "unload",
+     "verbs": [
+      "unload",
+      "empty"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "flake": {
+   "groups": [
+    {
+     "canonical": "pack",
+     "verbs": [
+      "pack",
+      "package",
+      "bag"
+     ]
+    }
+   ],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "adhesive": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "porridge": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "packaging": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "pattern": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  },
+  "fryer": {
+   "groups": [],
+   "notes": "conservative; load/unload, place/take, prepare/cook, etc. kept apart"
+  }
+ }
+}

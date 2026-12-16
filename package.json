@@ -18,7 +18,9 @@
     "dev": "vite --config web/vite.config.ts",
     "build": "vite build --config web/vite.config.ts",
     "preview": "vite preview --config web/vite.config.ts",
-    "e2e": "playwright test"
+    "e2e": "playwright test",
+    "llm:requests": "tsx src/pipeline/llm-requests.ts",
+    "llm:merge": "tsx src/pipeline/llm-merge.ts"
   },
   "dependencies": {
     "@huggingface/transformers": "^3.8.1",

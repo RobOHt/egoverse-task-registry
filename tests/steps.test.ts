@@ -55,3 +55,30 @@ describe('parseSteps', () => {
     expect(parseSteps('')).toEqual([]);
   });
 });
+
+describe('destinations', () => {
+  it('only treats place phrases as destinations', async () => {
+    const { destinationHead, taskKeyForStep, EMPTY_DECISIONS } = await import('../src/core/registry');
+    expect(destinationHead('into card holder')).toBe('holder');
+    expect(destinationHead('out of canvas bag')).toBe('bag');
+    expect(destinationHead('by color')).toBeNull();
+    expect(destinationHead('with cloth')).toBeNull();
+    const [s] = parseSteps(normalizeLabel('Sort LEGOs into containers by color').key);
+    expect(taskKeyForStep(s, EMPTY_DECISIONS)).toBe('sort|lego|container');
+  });
+});
+
+describe('generic heads and compatible destinations', () => {
+  it('reads the noun before a generic head', () => {
+    expect(parseSteps('clean kitchen area')[0].head).toBe('kitchen');
+    expect(parseSteps('clean area')[0].head).toBe('area');
+  });
+
+  it('never lets a missing destination conflict with one', async () => {
+    const { compatibleTaskIds } = await import('../src/core/registry');
+    const ids = new Map([['hang|laundry', 1], ['hang|laundry|rack', 2], ['hang|laundry|line', 3], ['hang|shirt|hanger', 4], ['sort|stationery', 5], ['sort|stationery|container', 6], ['sort|stationery|bin', 7]]);
+    expect(compatibleTaskIds(['hang|laundry'], ids).sort()).toEqual([1, 2, 3]);
+    expect(compatibleTaskIds(['sort|stationery|container'], ids).sort()).toEqual([5, 6]);
+    expect(compatibleTaskIds(['hang|shirt'], ids)).toEqual([4]);
+  });
+});
