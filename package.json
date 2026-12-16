@@ -20,7 +20,8 @@
     "preview": "vite preview --config web/vite.config.ts",
     "e2e": "playwright test",
     "llm:requests": "tsx src/pipeline/llm-requests.ts",
-    "llm:merge": "tsx src/pipeline/llm-merge.ts"
+    "llm:merge": "tsx src/pipeline/llm-merge.ts",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "@huggingface/transformers": "^3.8.1",

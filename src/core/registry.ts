@@ -113,8 +113,8 @@ export function analyzeLabel(raw: string, decisions: Decisions = EMPTY_DECISIONS
 /** Readable text for a task key, used until a member label gives a better name. */
 export function describeTaskKey(key: string): string {
   const [verb, head, dest] = key.split('|');
-  if (verb === 'activity') return head;
-  return [verb, head, dest ? `→ ${dest}` : ''].filter(Boolean).join(' ');
+  const text = verb === 'activity' ? head : [verb, head, dest ? `(${dest})` : ''].filter(Boolean).join(' ');
+  return text ? text[0].toUpperCase() + text.slice(1) : text;
 }
 
 /** Display name from the most used raw label: "wash_dishes" → "Wash dishes". */

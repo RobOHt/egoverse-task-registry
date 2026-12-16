@@ -2,7 +2,7 @@
 
 One name per task for EgoVerse. A canonical task registry built from the task labels people actually typed, a search that finds every spelling of a task, and an ingest mapper that does step 2 of the EgoVerse ingest runbook ("map each vendor-proposed task_name to an existing task") as code that explains every decision.
 
-**Live demo: https://robohot.github.io/egoverse-task-registry/**
+**Live demo: https://roboht.github.io/egoverse-task-registry/**
 
 ![Overview of the registry](docs/uat/01-overview.png)
 
@@ -23,7 +23,7 @@ I used the public [Research Workbench](https://egoverse-research-workbench.verce
 |---|---|
 | **Registry** | 30,712 labels in this snapshot map to 11,239 tasks; 3,410 tasks have several spellings. Each label is normalized, split into steps (verb, object, destination), and mapped through reviewed verb groups, so `clean_table_and_wash_dishes` is two tasks and `freeform_do_dishes` is washing dishes. |
 | **Side by side search** | Runs the workbench's own semantic search in the browser (its index file, fetched live from its URL, the same model and scoring) next to the registry, and marks which returned labels are the task, which are other tasks, and which labels of the task it cannot see. |
-| **Ingest mapper** | Paste a delivery's proposed task names. Each one is known, a new spelling of a known task, a known task by the reviewed rules, a compound that is partly new, new (with the nearest tasks for review), or rejected by the contract, with the reason. Exports a mapping CSV. |
+| **Ingest mapper** | Paste a delivery's proposed task names. Each one is known, a new spelling of a known task, a known task by the reviewed rules, a compound that is partly new, new (with the nearest tasks for review), or rejected by the contract, with the reason. Exports a mapping CSV. An "October index only" mode replays the labels that arrived after the semantic index was built: of the 40 most common, 32 map to known tasks automatically, 1 compound maps partly, and 7 are genuinely new tasks for review. |
 | **Contract audit** | Counts placeholder scenes, source-as-operator values, non-lowercase and trial-description task names, status words such as `_failure` inside task names, and missing licenses. |
 
 ## Results
@@ -36,7 +36,7 @@ Thirty common tasks, chosen from the most frequent live labels before any result
 | Registry v1, exact task keys | 93.8% | 99.4% |
 | Registry v2, a missing destination never conflicts with one | **96.6%** | **99.0%** |
 
-The v2 rule was added after reading the v1 misses ("hang laundry on drying rack" was split from "hang laundry"). It is a general rule rather than a per task fix, and both runs are kept in [`data/eval`](data/eval). Per task numbers, examples of misses and the remaining weak spots are on the [Method page](https://robohot.github.io/egoverse-task-registry/#/method).
+The v2 rule was added after reading the v1 misses ("hang laundry on drying rack" was split from "hang laundry"). It is a general rule rather than a per task fix, and both runs are kept in [`data/eval`](data/eval). Per task numbers, examples of misses and the remaining weak spots are on the [Method page](https://roboht.github.io/egoverse-task-registry/#/method).
 
 ## How it works
 
@@ -59,7 +59,15 @@ Everything after step 4 is plain code, so a new label at ingest is mapped withou
 ## How it was tested
 
 - **Unit tests** (`npm test`, Vitest): 71 tests over the normalizer, the step parser, destinations, the contract checks and the mapper, using real labels from the dataset.
-- **End to end acceptance test** on the live GitHub Pages URL in a real browser, through every main flow (overview, the side by side search with the live workbench index, a task page, the ingest mapper with both samples and the CSV export, and the method page). Screenshots are in [`docs/uat`](docs/uat).
+- **End to end tests** (`npm run e2e`, Playwright with the installed Chrome): 5 tests that drive the deployed site over the real network, including the live workbench index and the model download. They check the overview, the side by side search for "wash the dishes" (the workbench returns its 256 labels and misses `wash dishes`), a task page with contract badges, the ingest mapper's decisions and CSV export, and the October simulation. All 5 pass against https://roboht.github.io/egoverse-task-registry/.
+- **Acceptance test by hand** on the live URL in a real browser, through every flow and on a phone sized viewport, with the bugs it found fixed and redeployed (a worker resolving data paths against its own URL, "by color" read as a destination, placeholders queued as new tasks instead of rejected, stale cached data after a deploy, and a layout overflow on phones). Screenshots:
+
+| | |
+|---|---|
+| ![Overview](docs/uat/01-overview.png) | ![Search](docs/uat/02-search-wash-the-dishes.png) |
+| ![Task page](docs/uat/03-task-wash-dishes.png) | ![Ingest mapper](docs/uat/04-ingest-messy-delivery.png) |
+| ![October simulation](docs/uat/05-ingest-after-october-index.png) | ![Method](docs/uat/06-method-and-evaluation.png) |
+
 - **Evaluation** (`npm run eval`): the pooled, independently judged comparison above, reproducible from [`data/eval`](data/eval). The workbench baseline is reproduced exactly (same model, same int8 vectors, same scoring): "wash the dishes" returns the same 256 labels as the live workbench UI.
 
 ## Run it
@@ -73,6 +81,8 @@ npm run llm:merge        # validate the answers, apply overrides, write data/llm
 npm run build:data       # build the registry and the task vectors into web/public/data
 npm run eval             # score both systems against the judgments
 npm run dev              # local app on http://localhost:5173
+npm run e2e              # end to end tests against the deployed site (E2E_BASE_URL to override)
+npm run deploy           # build and publish to the gh-pages branch
 ```
 
 The deployed snapshot is from 16 December 2026; the overview shows the age of every source.

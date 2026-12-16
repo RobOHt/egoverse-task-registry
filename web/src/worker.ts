@@ -9,6 +9,8 @@ import { prepareIndex, scoreIndex, WORKBENCH_INDEX_URL, WORKBENCH_VECTORS_URL, w
 import { cosineAll, table, topK, type VectorTable } from '../../src/core/vectors';
 
 env.allowLocalModels = false;
+declare const __BUILD_ID__: string;
+const BUILD_ID = typeof __BUILD_ID__ === 'string' ? __BUILD_ID__ : 'dev';
 const MODEL = 'Xenova/all-MiniLM-L6-v2';
 
 export type WorkerRequest =
@@ -53,8 +55,8 @@ function workbenchIndex(id: number) {
 function taskVectors(base: string) {
   tasks ??= (async () => {
     const [meta, bin] = await Promise.all([
-      fetch(`${base}data/task-vectors.json`).then((r) => r.json()),
-      fetch(`${base}data/task-vectors.bin`).then((r) => r.arrayBuffer()),
+      fetch(`${base}data/task-vectors.json?v=${BUILD_ID}`).then((r) => r.json()),
+      fetch(`${base}data/task-vectors.bin?v=${BUILD_ID}`).then((r) => r.arrayBuffer()),
     ]);
     return { t: table(new Int8Array(bin), meta.dimensions), ids: meta.taskIds as number[] };
   })();

@@ -126,3 +126,16 @@ footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 13px
 .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 9px 16px; border-radius: 8px; font-size: 14px; z-index: 50; }
 details > summary { cursor: pointer; color: var(--ink-2); font-weight: 550; }
 .why { font-size: 12.5px; color: var(--muted); }
+
+/* Grid and comparison children may shrink below their content width, so long labels wrap instead of overflowing. */
+.grid > *, .compare > *, .steps > * { min-width: 0; }
+.scroll table { min-width: 0; }
+@media (max-width: 700px) {
+  header.top .shell { flex-wrap: wrap; height: auto; padding-top: 10px; padding-bottom: 6px; gap: 6px 16px; }
+  nav.tabs { width: 100%; }
+  header.top .spacer, header.top .gh { display: none; }
+  h1 { font-size: 24px; }
+  .lede { font-size: 15.5px; }
+  .panel { padding: 14px 14px; }
+  main { padding-top: 18px; }
+}

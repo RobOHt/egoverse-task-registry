@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { mapLabel, parsePasted, type Decision, type MapResult } from '../../../src/core/mapper';
+import { buildIndex, mapLabel, parsePasted, type Decision, type MapResult } from '../../../src/core/mapper';
 import { describeTaskKey } from '../../../src/core/registry';
 import { ask, BASE_ABS, FLAG, fmt, type Data } from '../data';
 import type { WorkerResponse } from '../worker';
@@ -29,20 +29,33 @@ export function Ingest({ data }: { data: Data }) {
     .slice(0, 40)
     .map((l) => `${l[0]}\t${l[1]}`).join('\n'), [data]);
   const [text, setText] = useState(MESSY);
+  const [october, setOctober] = useState(false);
+  // What the registry knew from the October semantic index alone: its labels and the tasks they define.
+  const octoberIndex = useMemo(() => {
+    const labels = data.labels.filter((l) => l[2] & FLAG.indexed);
+    const ids = new Set(labels.flatMap((l) => l[3]));
+    return buildIndex(labels, data.tasks.filter((t) => ids.has(t.id)));
+  }, [data]);
   const [rows, setRows] = useState<(MapResult & { episodes: number | null })[] | null>(null);
   const [near, setNear] = useState<Map<string, { taskId: number; score: number }[]>>(new Map());
   const [nearStatus, setNearStatus] = useState<string | null>(null);
 
   const run = () => {
     const items = parsePasted(text);
-    const mapped = items.map((i) => ({ ...mapLabel(i.label, data.index, data.decisions), episodes: i.episodes }));
+    const index = october ? octoberIndex : data.index;
+    const mapped = items.map((i) => ({ ...mapLabel(i.label, index, data.decisions), episodes: i.episodes }));
     setRows(mapped);
     setNear(new Map());
     const open = [...new Set(mapped.filter((r) => r.decision === 'new' || r.decision === 'partial').map((r) => r.key || r.raw))];
     if (open.length) {
       setNearStatus('Finding the nearest known tasks for review');
-      ask<Nearest>({ type: 'nearest', texts: open, base: BASE_ABS, k: 3 }, setNearStatus)
-        .then((r) => { setNear(new Map(open.map((t, i) => [t, r.results[i]]))); setNearStatus(null); })
+      // In the October simulation, only tasks the October index already knew can be suggested.
+      const known = october ? new Set(octoberIndex.taskIds.values()) : null;
+      ask<Nearest>({ type: 'nearest', texts: open, base: BASE_ABS, k: 12 }, setNearStatus)
+        .then((r) => {
+          setNear(new Map(open.map((t, i) => [t, r.results[i].filter((x) => !known || known.has(x.taskId)).slice(0, 3)])));
+          setNearStatus(null);
+        })
         .catch(() => setNearStatus(null));
     }
   };
@@ -80,11 +93,15 @@ export function Ingest({ data }: { data: Data }) {
         <div className="row" style={{ justifyContent: 'space-between' }}>
           <label htmlFor="names"><b>Proposed task names</b></label>
           <div className="row" style={{ gap: 6 }}>
-            <button type="button" className="chip" onClick={() => setText(MESSY)}>Sample: a messy delivery</button>
-            <button type="button" className="chip" onClick={() => setText(liveOnlySample)}>Sample: live labels the semantic index lacks</button>
+            <button type="button" className="chip" onClick={() => { setText(MESSY); setOctober(false); }}>Sample: a messy delivery</button>
+            <button type="button" className="chip" onClick={() => { setText(liveOnlySample); setOctober(true); }}>Sample: labels that arrived after the October index</button>
           </div>
         </div>
         <textarea id="names" value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
+        <label className="row small" style={{ gap: 8 }}>
+          <input type="checkbox" checked={october} onChange={(e) => setOctober(e.target.checked)} />
+          Map against the October semantic index only, as if these names were arriving at ingest after {data.meta.index.generatedAt.slice(0, 10)}
+        </label>
         <div className="row">
           <button className="primary" type="button" onClick={run}>Map task names</button>
           {rows && <button type="button" onClick={csv}>Download mapping CSV</button>}

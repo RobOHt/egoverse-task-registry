@@ -6,6 +6,8 @@ import type { WorkerRequest, WorkerResponse } from './worker';
 export const BASE = import.meta.env.BASE_URL;
 /** Absolute base URL for the worker: a worker resolves relative paths against its own script, not the page. */
 export const BASE_ABS = new URL(BASE, window.location.href).href;
+declare const __BUILD_ID__: string;
+export const BUILD_ID = typeof __BUILD_ID__ === 'string' ? __BUILD_ID__ : 'dev';
 export const REPO_URL = 'https://github.com/RobOHt/egoverse-task-registry';
 export const FLAG = { live: 1, indexed: 2, single: 4, activity: 8 } as const;
 
@@ -80,9 +82,9 @@ let cache: Promise<Data> | null = null;
 export function loadData(): Promise<Data> {
   cache ??= (async () => {
     const [registry, decisions, evaluation] = await Promise.all([
-      fetch(`${BASE}data/registry.json`).then((r) => r.json()),
-      fetch(`${BASE}data/decisions.json`).then((r) => r.json()),
-      fetch(`${BASE}data/eval.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
+      fetch(`${BASE}data/registry.json?v=${BUILD_ID}`).then((r) => r.json()),
+      fetch(`${BASE}data/decisions.json?v=${BUILD_ID}`).then((r) => r.json()),
+      fetch(`${BASE}data/eval.json?v=${BUILD_ID}`).then((r) => (r.ok ? r.json() : null)).catch(() => null),
     ]);
     const labels = registry.labels as LabelRow[];
     return {
