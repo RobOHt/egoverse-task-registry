@@ -94,13 +94,13 @@ export function Ingest({ data }: { data: Data }) {
           <label htmlFor="names"><b>Proposed task names</b></label>
           <div className="row" style={{ gap: 6 }}>
             <button type="button" className="chip" onClick={() => { setText(MESSY); setOctober(false); }}>Sample: a messy delivery</button>
-            <button type="button" className="chip" onClick={() => { setText(liveOnlySample); setOctober(true); }}>Sample: labels that arrived after the October index</button>
+            <button type="button" className="chip" onClick={() => { setText(liveOnlySample); setOctober(true); }}>Sample: live labels the October index lacks</button>
           </div>
         </div>
         <textarea id="names" value={text} onChange={(e) => setText(e.target.value)} spellCheck={false} />
         <label className="row small" style={{ gap: 8 }}>
           <input type="checkbox" checked={october} onChange={(e) => setOctober(e.target.checked)} />
-          Map against the October semantic index only, as if these names were arriving at ingest after {data.meta.index.generatedAt.slice(0, 10)}
+          Map against only what the semantic index of {data.meta.index.generatedAt.slice(0, 10)} held, as if these names were new at ingest
         </label>
         <div className="row">
           <button className="primary" type="button" onClick={run}>Map task names</button>

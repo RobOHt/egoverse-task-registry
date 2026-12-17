@@ -42,9 +42,9 @@ test('the ingest mapper explains each decision and exports a CSV', async ({ page
   expect((await download).suggestedFilename()).toBe('task-name-mapping.csv');
 });
 
-test('the October simulation maps labels that arrived after the index', async ({ page }) => {
+test('the October simulation maps the live labels the index lacks', async ({ page }) => {
   await page.goto('./#/ingest');
-  await page.getByRole('button', { name: 'Sample: labels that arrived after the October index' }).click();
+  await page.getByRole('button', { name: 'Sample: live labels the October index lacks' }).click();
   await expect(page.getByRole('checkbox')).toBeChecked();
   await page.getByRole('button', { name: 'Map task names' }).click();
   await expect(page.locator('tbody tr', { hasText: '"wash dishes"' })).toContainText('same normalized form as "wash_dishes"');
